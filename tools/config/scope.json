@@ -2032,6 +2032,36 @@
       "binary": "divodvc-2.4-6.5.11m/usr/cpu/sysgen/IP35boot/divo_al.o",
       "names": ["divo_start_subsys"],
       "why": "the scan finds it reaching a register window, a token or an ioctl; the object was in scope before the video option trees left the base platform"
+    },
+    {
+      "binary": "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/divofw",
+      "names": ["prom_user_init", "rpc_prom_program", "vidif_prom_program", "vidif_prom_program_in", "vip2_apacker_init", "vip2_vpacker_init", "vip_apacker_init", "vip_vpacker_init"],
+      "why": "reads the DIVO board PROM, which the config names BEDROCK-BOOT"
+    },
+    {
+      "binary": "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/divofw.2925",
+      "names": ["prom_user_init", "rpc_prom_program", "vidif_prom_program", "vip_apacker_init", "vip_vpacker_init"],
+      "why": "reads the DIVO board PROM, which the config names BEDROCK-BOOT"
+    },
+    {
+      "binary": "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/divofw.dvc.log",
+      "names": ["prom_user_init", "rpc_prom_program", "vidif_prom_program", "vidif_prom_program_in", "vip2_apacker_init", "vip2_vpacker_init", "vip_apacker_init", "vip_vpacker_init"],
+      "why": "reads the DIVO board PROM, which the config names BEDROCK-BOOT"
+    },
+    {
+      "binary": "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/lincprom",
+      "names": ["prom_fhdr", "prommain"],
+      "why": "reads the DIVO board PROM, which the config names BEDROCK-BOOT"
+    },
+    {
+      "binary": "dmediapro-dm2-1.1.3ml/usr/cpu/sysgen/IP27boot/xtdigvid.o",
+      "names": ["xtdigvid_init_hub"],
+      "why": "accesses the Hub IO registers"
+    },
+    {
+      "binary": "dmediapro-dm2-1.1.3ml/usr/cpu/sysgen/IP30boot/xtdigvid.o",
+      "names": ["xtdigvid_init_board"],
+      "why": "accesses the Crossbow registers"
     }
   ]
 }

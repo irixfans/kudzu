@@ -1406,7 +1406,7 @@
       ],
       "reason": "video-option-products: DM2 and DIVO video option software, read for the DM2 contract and not part of the base platform. Listed before kernel-other-objects so their platform boot objects leave the in-scope set; their functions are out of scope for now, not excluded.",
       "patterns": [
-        ".+"
+        "(?!(?:prom_fhdr|prom_user_init|prommain|rpc_prom_program|vidif_prom_program|vidif_prom_program_in|vip2_apacker_init|vip2_vpacker_init|vip_apacker_init|vip_vpacker_init|xtdigvid_init_board|xtdigvid_init_hub)$).+"
       ]
     },
     {
