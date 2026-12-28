@@ -54,7 +54,7 @@
 | [ip35-pci-interrupt-repost.md](kernel/ip35-pci-interrupt-repost.md) | IP35 kernel: how a PCI interrupt is re-posted after its handlers finish | How the IRIX 6.5.30 IP35 kernel (`6.5.30/unix.IP35`, linked 64-bit image with a symbol table) makes sure a PCI... |
 | [ip35-pcibr-registers.md](kernel/ip35-pcibr-registers.md) | Bridge register accessors in the IP35 pcibr object | Register accessor routines of the PCI bridge driver, read from the object `6.5.30/usr/cpu/sysgen/IP35boot/pcibr.o`... |
 | [ip35-pciio.md](kernel/ip35-pciio.md) | Generic PCI layer routines of the IP35 kernel | Routines of the machine-independent PCI layer (`pciio`) in the IRIX 6.5.30 IP35 kernel (`6.5.30/unix.IP35`, a linked... |
-| [ip35-router.md](kernel/ip35-router.md) | Router driver routines of the IP35 kernel | Routines of the NUMAlink router code in the IRIX 6.5.30 IP35 kernel (`6.5.30/unix.IP35`, a linked 64-bit image with... |
+| [ip35-router.md](kernel/ip35-router.md) | Router driver routines of the IP35 kernel | Also called: the NUMAlink router, the SN1 router, the Origin 3000 R-brick router, the router with part number... |
 | [ip35-rtc-and-cycle-counter.md](kernel/ip35-rtc-and-cycle-counter.md) | IP35: how the kernel reads the real-time counter's period and exposes the cycle counter | Scope. |
 | [ip35-tg-driver.md](kernel/ip35-tg-driver.md) | IP35: what the gigabit Ethernet driver (`tg`) expects of its controller at attach and open | Scope. |
 | [ip35-tod-clock.md](kernel/ip35-tod-clock.md) | IP35: the kernel's time-of-day clock reader and writer | Scope. |

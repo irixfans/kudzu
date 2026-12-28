@@ -23796,7 +23796,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":40824,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":40825,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":40826,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"located","row":40827,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Partial"}
+{"doc":"software/kernel/ip35-router.md#polling-error-counts-and-the-leds","grade":"understood","row":40827,"section":"Polling, error counts and the LEDs","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":40828,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":40829,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"","grade":"named-only","row":40830,"section":"","state":"To do"}
@@ -24006,7 +24006,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41037,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41038,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41039,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/hwgraph-names.md#ip27-onyx2-origin-2000-class","grade":"named-only","row":41040,"section":"IP27 (Onyx2, Origin 2000 class)","state":"To do"}
+{"doc":"software/kernel/ip35-router.md#who-calls-in-and-interrupts","grade":"located","row":41040,"section":"Who calls in, and interrupts","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41041,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41042,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41043,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -28875,7 +28875,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"named-only","row":46317,"section":"Readings: `6.5.22/unix.IP35`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"named-only","row":46318,"section":"Readings: `6.5.22/unix.IP35`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":46319,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":46320,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-router.md#polling-error-counts-and-the-leds","grade":"named-only","row":46320,"section":"Polling, error counts and the LEDs","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":46322,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":46323,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":46324,"section":"","state":"To do"}
@@ -49934,7 +49934,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":76486,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":76487,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":76488,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/hwgraph-names.md#ip27-onyx2-origin-2000-class","grade":"named-only","row":76489,"section":"IP27 (Onyx2, Origin 2000 class)","state":"To do"}
+{"doc":"software/kernel/ip35-router.md#who-calls-in-and-interrupts","grade":"located","row":76489,"section":"Who calls in, and interrupts","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":76490,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":76491,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":76492,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -85027,7 +85027,7 @@
 {"doc":"software/kernel/process-model.md#job-ids","grade":"named-only","row":125937,"section":"Job IDs","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125938,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/process-model.md#job-ids","grade":"named-only","row":125939,"section":"Job IDs","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":125940,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-router.md#polling-error-counts-and-the-leds","grade":"named-only","row":125940,"section":"Polling, error counts and the LEDs","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":125942,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":125943,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":125944,"section":"","state":"To do"}
@@ -85234,7 +85234,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":126327,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":126328,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":126329,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"located","row":126330,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Partial"}
+{"doc":"software/kernel/ip35-router.md#polling-error-counts-and-the-leds","grade":"understood","row":126330,"section":"Polling, error counts and the LEDs","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":126331,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":126332,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"named-only","row":126333,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"To do"}
@@ -85444,7 +85444,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":126540,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":126541,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":126542,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/hwgraph-names.md#ip27-onyx2-origin-2000-class","grade":"named-only","row":126543,"section":"IP27 (Onyx2, Origin 2000 class)","state":"To do"}
+{"doc":"software/kernel/ip35-router.md#who-calls-in-and-interrupts","grade":"located","row":126543,"section":"Who calls in, and interrupts","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":126544,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":126545,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":126546,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -100675,7 +100675,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":194452,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":194453,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":194454,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/hwgraph-names.md#ip27-onyx2-origin-2000-class","grade":"named-only","row":194455,"section":"IP27 (Onyx2, Origin 2000 class)","state":"To do"}
+{"doc":"software/kernel/ip35-router.md#who-calls-in-and-interrupts","grade":"located","row":194455,"section":"Who calls in, and interrupts","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":194456,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":194457,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":194458,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -121945,18 +121945,18 @@
 {"doc":"software/kernel/ip35-router.md#vector-unit-register-access","grade":"understood","row":220815,"section":"Vector unit register access","state":"Done"}
 {"doc":"software/kernel/ip35-router.md#vector-unit-register-access","grade":"understood","row":220816,"section":"Vector unit register access","state":"Done"}
 {"doc":"software/kernel/ip35-router.md#vector-unit-register-access","grade":"understood","row":220817,"section":"Vector unit register access","state":"Done"}
-{"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"located","row":220818,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Partial"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":220819,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":220820,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
+{"doc":"software/kernel/ip35-router.md#polling-error-counts-and-the-leds","grade":"understood","row":220818,"section":"Polling, error counts and the LEDs","state":"Done"}
+{"doc":"software/kernel/ip35-router.md#polling-error-counts-and-the-leds","grade":"understood","row":220819,"section":"Polling, error counts and the LEDs","state":"Done"}
+{"doc":"software/kernel/ip35-router.md#polling-error-counts-and-the-leds","grade":"understood","row":220820,"section":"Polling, error counts and the LEDs","state":"Done"}
 {"doc":"","grade":"named-only","row":220821,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":220822,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
-{"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":220823,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
+{"doc":"software/kernel/ip35-router.md#polling-error-counts-and-the-leds","grade":"understood","row":220823,"section":"Polling, error counts and the LEDs","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":220824,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-router.md#port-register-fences-and-history","grade":"understood","row":220825,"section":"Port register fences and history","state":"Done"}
 {"doc":"software/kernel/ip35-router.md#port-register-fences-and-history","grade":"understood","row":220826,"section":"Port register fences and history","state":"Done"}
-{"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":220827,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
+{"doc":"software/kernel/ip35-router.md#polling-error-counts-and-the-leds","grade":"understood","row":220827,"section":"Polling, error counts and the LEDs","state":"Done"}
 {"doc":"software/kernel/ip35-router.md#port-register-fences-and-history","grade":"understood","row":220828,"section":"Port register fences and history","state":"Done"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":220829,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-router.md#polling-error-counts-and-the-leds","grade":"understood","row":220829,"section":"Polling, error counts and the LEDs","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":220830,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#ioc3-serial-and-router-set-up","grade":"named-only","row":220831,"section":"IOC3 serial and router set-up","state":"To do"}
 {"doc":"software/kernel/ip35-router.md#router-driver-routines-of-the-ip35-kernel","grade":"understood","row":220832,"section":"Router driver routines of the IP35 kernel","state":"Done"}
@@ -122148,7 +122148,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221043,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221044,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221045,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/hwgraph-names.md#ip27-onyx2-origin-2000-class","grade":"named-only","row":221046,"section":"IP27 (Onyx2, Origin 2000 class)","state":"To do"}
+{"doc":"software/kernel/ip35-router.md#who-calls-in-and-interrupts","grade":"located","row":221046,"section":"Who calls in, and interrupts","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221047,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221048,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221049,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -127047,7 +127047,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"named-only","row":226651,"section":"Readings: `6.5.22/unix.IP35`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"named-only","row":226652,"section":"Readings: `6.5.22/unix.IP35`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":226653,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":226654,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-router.md#polling-error-counts-and-the-leds","grade":"named-only","row":226654,"section":"Polling, error counts and the LEDs","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":226656,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":226657,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":226658,"section":"","state":"To do"}
@@ -137821,7 +137821,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":242544,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":242545,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":242546,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/hwgraph-names.md#ip27-onyx2-origin-2000-class","grade":"named-only","row":242547,"section":"IP27 (Onyx2, Origin 2000 class)","state":"To do"}
+{"doc":"software/kernel/ip35-router.md#who-calls-in-and-interrupts","grade":"located","row":242547,"section":"Who calls in, and interrupts","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":242548,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":242549,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":242550,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -174396,7 +174396,7 @@
 {"doc":"software/kernel/process-model.md#job-ids","grade":"named-only","row":297074,"section":"Job IDs","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":297075,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/process-model.md#job-ids","grade":"named-only","row":297076,"section":"Job IDs","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":297077,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-router.md#polling-error-counts-and-the-leds","grade":"named-only","row":297077,"section":"Polling, error counts and the LEDs","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":297079,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":297080,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":297081,"section":"","state":"To do"}
@@ -174603,7 +174603,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":297464,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":297465,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":297466,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"located","row":297467,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Partial"}
+{"doc":"software/kernel/ip35-router.md#polling-error-counts-and-the-leds","grade":"understood","row":297467,"section":"Polling, error counts and the LEDs","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":297468,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":297469,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip35bootkernelo","grade":"named-only","row":297470,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/kernel.o`","state":"To do"}
@@ -174806,7 +174806,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":297692,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":297693,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":297694,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/hwgraph-names.md#ip27-onyx2-origin-2000-class","grade":"named-only","row":297695,"section":"IP27 (Onyx2, Origin 2000 class)","state":"To do"}
+{"doc":"software/kernel/ip35-router.md#who-calls-in-and-interrupts","grade":"located","row":297695,"section":"Who calls in, and interrupts","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":297696,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":297697,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":297698,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
