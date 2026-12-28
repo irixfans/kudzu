@@ -4321,7 +4321,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":17203,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":17204,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":17205,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":17206,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":17206,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"understood","row":17207,"section":"Readings: `6.5.22/unix.IP27`","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":17208,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":17209,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -4346,7 +4346,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":17228,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":17229,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"understood","row":17230,"section":"Readings: `6.5.22/unix.IP27`","state":"Done"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":17231,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":17231,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"understood","row":17232,"section":"Readings: `6.5.22/unix.IP27`","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"understood","row":17233,"section":"Readings: `6.5.22/unix.IP27`","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":17234,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -15181,7 +15181,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-pciio.o.md#readings-6522usrcpusysgenip27bootpciioo","grade":"located","row":30201,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pciio.o`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"located","row":30202,"section":"Readings: `6.5.22/unix.IP30`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"located","row":30203,"section":"Readings: `6.5.22/unix.IP30`","state":"Partial"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":30204,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":30204,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":30205,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":30206,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":30207,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -15203,7 +15203,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":30223,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-bring-up-xbridge-and-crossbar-registration-and-bridge-helpers","grade":"named-only","row":30224,"section":"IOC3 bring-up, Xbridge and crossbar registration, and Bridge helpers","state":"To do"}
 {"doc":"","grade":"named-only","row":30225,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":30226,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":30226,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":30227,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":30228,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":30229,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -26023,7 +26023,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":43105,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43106,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43107,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":43108,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":43108,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":43109,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":43110,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":43111,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -26048,7 +26048,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":43130,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-bring-up-xbridge-and-crossbar-registration-and-bridge-helpers","grade":"named-only","row":43131,"section":"IOC3 bring-up, Xbridge and crossbar registration, and Bridge helpers","state":"To do"}
 {"doc":"","grade":"named-only","row":43132,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":43133,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":43133,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43134,"section":"","state":"To do"}
 {"doc":"software/kernel/ioconfig.md#who-sets-it-in-the-kernel","grade":"named-only","row":43135,"section":"Who sets it in the kernel","state":"To do"}
 {"doc":"","grade":"named-only","row":43142,"section":"","state":"To do"}
@@ -49306,7 +49306,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-io.a-hwcopy.o.md#readings-6522usrcpusysgenip27bootioahwcopyo","grade":"located","row":75482,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/io.a(hwcopy.o)`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-io6.o.md#readings-6522usrcpusysgenip27bootio6o","grade":"located","row":75483,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/io6.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-io6.o.md#readings-6522usrcpusysgenip27bootio6o","grade":"located","row":75484,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/io6.o`","state":"Partial"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":75485,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":75485,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":75486,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3.o.md#readings-6522usrcpusysgenip27bootioc3o","grade":"located","row":75487,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75488,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -49331,7 +49331,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75507,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-bring-up-xbridge-and-crossbar-registration-and-bridge-helpers","grade":"named-only","row":75508,"section":"IOC3 bring-up, Xbridge and crossbar registration, and Bridge helpers","state":"To do"}
 {"doc":"software/kernel/ip35-ioc3.md#the-same-routines-in-the-6522-builds","grade":"understood","row":75509,"section":"The same routines in the 6.5.22 builds","state":"Done"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":75510,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":75510,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":75511,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75512,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":75513,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -62958,7 +62958,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-io.a-hwcopy.o.md#readings-6522usrcpusysgenip27bootioahwcopyo","grade":"located","row":94339,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/io.a(hwcopy.o)`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-io6.o.md#readings-6522usrcpusysgenip30bootio6o","grade":"located","row":94340,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/io6.o`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-io6.o.md#readings-6522usrcpusysgenip30bootio6o","grade":"located","row":94341,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/io6.o`","state":"Partial"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":94342,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":94342,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":94343,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94344,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94345,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -62980,7 +62980,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94361,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-bring-up-xbridge-and-crossbar-registration-and-bridge-helpers","grade":"named-only","row":94362,"section":"IOC3 bring-up, Xbridge and crossbar registration, and Bridge helpers","state":"To do"}
 {"doc":"software/kernel/ip35-ioc3.md#the-same-routines-in-the-6522-builds","grade":"understood","row":94363,"section":"The same routines in the 6.5.22 builds","state":"Done"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":94364,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":94364,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":94365,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94366,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":94367,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -84732,7 +84732,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-io.a-hwcopy.o.md#readings-6522usrcpusysgenip27bootioahwcopyo","grade":"located","row":125440,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/io.a(hwcopy.o)`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-io6.o.md#readings-6522usrcpusysgenip30bootio6o","grade":"located","row":125441,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/io6.o`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-io6.o.md#readings-6522usrcpusysgenip30bootio6o","grade":"located","row":125442,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/io6.o`","state":"Partial"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":125443,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":125443,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":125444,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-ioc3.o.md#readings-6522usrcpusysgenip35bootioc3o","grade":"located","row":125445,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/ioc3.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125446,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -84757,7 +84757,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125465,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-bring-up-xbridge-and-crossbar-registration-and-bridge-helpers","grade":"named-only","row":125466,"section":"IOC3 bring-up, Xbridge and crossbar registration, and Bridge helpers","state":"To do"}
 {"doc":"software/kernel/ip35-ioc3.md#the-same-routines-in-the-6522-builds","grade":"understood","row":125467,"section":"The same routines in the 6.5.22 builds","state":"Done"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":125468,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":125468,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":125469,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125470,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":125471,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -102695,7 +102695,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":196536,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":196537,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":196538,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":196539,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":196539,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":196540,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":196541,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#ioc3-serial-and-router-set-up","grade":"understood","row":196542,"section":"IOC3 serial and router set-up","state":"Done"}
@@ -102720,7 +102720,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":196561,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"understood","row":196562,"section":"Hub address checks, error counters and kick set-up","state":"Done"}
 {"doc":"","grade":"named-only","row":196563,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":196564,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":196564,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":196565,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"understood","row":196566,"section":"Hub address checks, error counters and kick set-up","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":196567,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -113028,7 +113028,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-pciio.o.md#readings-6522usrcpusysgenip27bootpciioo","grade":"located","row":209329,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pciio.o`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.30-unix.IP30.md#readings-6530unixip30","grade":"located","row":209330,"section":"Readings: `6.5.30/unix.IP30`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.30-unix.IP30.md#readings-6530unixip30","grade":"located","row":209331,"section":"Readings: `6.5.30/unix.IP30`","state":"Partial"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":209332,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":209332,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-bring-up-xbridge-and-crossbar-registration-and-bridge-helpers","grade":"understood","row":209333,"section":"IOC3 bring-up, Xbridge and crossbar registration, and Bridge helpers","state":"Done"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"understood","row":209334,"section":"IOC3 serial ports: the `ioc3` driver","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":209335,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -113050,7 +113050,7 @@
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-bring-up-xbridge-and-crossbar-registration-and-bridge-helpers","grade":"understood","row":209351,"section":"IOC3 bring-up, Xbridge and crossbar registration, and Bridge helpers","state":"Done"}
 {"doc":"software/kernel/ip30-kernel-functions.md#heart-bridge-gio-bridge-and-cache-error-routines","grade":"understood","row":209352,"section":"Heart, Bridge, GIO bridge and cache-error routines","state":"Done"}
 {"doc":"","grade":"named-only","row":209353,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":209354,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":209354,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-bring-up-xbridge-and-crossbar-registration-and-bridge-helpers","grade":"understood","row":209355,"section":"IOC3 bring-up, Xbridge and crossbar registration, and Bridge helpers","state":"Done"}
 {"doc":"software/kernel/ip30-kernel-functions.md#heart-bridge-gio-bridge-and-cache-error-routines","grade":"understood","row":209356,"section":"Heart, Bridge, GIO bridge and cache-error routines","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":209357,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -124136,7 +124136,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223127,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-ioc4_ei.o.md#readings-6522usrcpusysgenip35bootioc4_eio","grade":"named-only","row":223128,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/ioc4_ei.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223129,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":223130,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":223130,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":223131,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223132,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223133,"section":"","state":"To do"}
@@ -124148,33 +124148,33 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":223139,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223140,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223141,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":223142,"section":"Keyboard and mouse aliases","state":"Done"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":223143,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":223142,"section":"Sub-devices, console and driver helpers","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":223143,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":223144,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-ioc3.md#ioc3-driver-routines-of-the-ip35-kernel","grade":"understood","row":223145,"section":"IOC3 driver routines of the IP35 kernel","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":223146,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":223147,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":223147,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":223148,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":223149,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-ioc3.md#ioc3-driver-routines-of-the-ip35-kernel","grade":"understood","row":223150,"section":"IOC3 driver routines of the IP35 kernel","state":"Done"}
 {"doc":"software/kernel/ip35-ioc3.md#ioc3-driver-routines-of-the-ip35-kernel","grade":"understood","row":223151,"section":"IOC3 driver routines of the IP35 kernel","state":"Done"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":223152,"section":"Keyboard and mouse aliases","state":"Done"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":223153,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":223152,"section":"Sub-devices, console and driver helpers","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":223153,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip35-ioc3.md#ioc3-driver-routines-of-the-ip35-kernel","grade":"understood","row":223154,"section":"IOC3 driver routines of the IP35 kernel","state":"Done"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":223155,"section":"Keyboard and mouse aliases","state":"Done"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":223156,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":223155,"section":"Sub-devices, console and driver helpers","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":223156,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":223157,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":223158,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":223159,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":223160,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":223160,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":223161,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":223162,"section":"Keyboard and mouse aliases","state":"Done"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":223163,"section":"Keyboard and mouse aliases","state":"Done"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":223164,"section":"Keyboard and mouse aliases","state":"Done"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":223165,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":223162,"section":"Sub-devices, console and driver helpers","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":223163,"section":"Sub-devices, console and driver helpers","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":223164,"section":"Sub-devices, console and driver helpers","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":223165,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"","grade":"named-only","row":223166,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":223167,"section":"Keyboard and mouse aliases","state":"Done"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":223168,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":223167,"section":"Sub-devices, console and driver helpers","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":223168,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ioconfig.md#who-sets-it-in-the-kernel","grade":"named-only","row":223169,"section":"Who sets it in the kernel","state":"To do"}
 {"doc":"","grade":"named-only","row":223176,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":223177,"section":"","state":"To do"}
@@ -124213,7 +124213,7 @@
 {"doc":"","grade":"named-only","row":223229,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":223230,"section":"","state":"To do"}
 {"doc":"software/kernel/ioconfig.md#who-sets-it-in-the-kernel","grade":"named-only","row":223231,"section":"Who sets it in the kernel","state":"To do"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":223232,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":223232,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":223233,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":223234,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#pcireg_intr_addr_addr_set-in-6530unixip35-at-0xc0000000000b3458","grade":"located","row":223235,"section":"`pcireg_intr_addr_addr_set` in `6.5.30/unix.IP35` at 0xc0000000000b3458","state":"Partial"}
@@ -127383,7 +127383,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":227016,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":227017,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":227018,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":227019,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":227019,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#ioc3-serial-ports-ip27","grade":"named-only","row":227020,"section":"IOC3 serial ports (IP27)","state":"To do"}
 {"doc":"","grade":"named-only","row":227021,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#pcireg_intr_addr_addr_set-in-6530unixip35-at-0xc0000000000b3458","grade":"named-only","row":227022,"section":"`pcireg_intr_addr_addr_set` in `6.5.30/unix.IP35` at 0xc0000000000b3458","state":"To do"}
@@ -137172,7 +137172,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-io.a-hwcopy.o.md#readings-6522usrcpusysgenip27bootioahwcopyo","grade":"located","row":241534,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/io.a(hwcopy.o)`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-io6.o.md#readings-6522usrcpusysgenip27bootio6o","grade":"located","row":241535,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/io6.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-io6.o.md#readings-6522usrcpusysgenip27bootio6o","grade":"located","row":241536,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/io6.o`","state":"Partial"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":241537,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":241537,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":241538,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3.o.md#readings-6522usrcpusysgenip27bootioc3o","grade":"located","row":241539,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241540,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -137197,7 +137197,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241559,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-bring-up-xbridge-and-crossbar-registration-and-bridge-helpers","grade":"named-only","row":241560,"section":"IOC3 bring-up, Xbridge and crossbar registration, and Bridge helpers","state":"To do"}
 {"doc":"software/kernel/ip35-ioc3.md#the-same-routines-in-the-6522-builds","grade":"understood","row":241561,"section":"The same routines in the 6.5.22 builds","state":"Done"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":241562,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":241562,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":241563,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241564,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":241565,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -150858,7 +150858,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-io.a-hwcopy.o.md#readings-6522usrcpusysgenip27bootioahwcopyo","grade":"located","row":261299,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/io.a(hwcopy.o)`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-io6.o.md#readings-6522usrcpusysgenip30bootio6o","grade":"located","row":261300,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/io6.o`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-io6.o.md#readings-6522usrcpusysgenip30bootio6o","grade":"located","row":261301,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/io6.o`","state":"Partial"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":261302,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":261302,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":261303,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261304,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261305,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -150880,7 +150880,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261321,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-bring-up-xbridge-and-crossbar-registration-and-bridge-helpers","grade":"named-only","row":261322,"section":"IOC3 bring-up, Xbridge and crossbar registration, and Bridge helpers","state":"To do"}
 {"doc":"software/kernel/ip35-ioc3.md#the-same-routines-in-the-6522-builds","grade":"understood","row":261323,"section":"The same routines in the 6.5.22 builds","state":"Done"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":261324,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":261324,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":261325,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261326,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":261327,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -174084,7 +174084,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-io.a-hwcopy.o.md#readings-6522usrcpusysgenip27bootioahwcopyo","grade":"located","row":296542,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/io.a(hwcopy.o)`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-io6.o.md#readings-6522usrcpusysgenip30bootio6o","grade":"located","row":296543,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/io6.o`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-io6.o.md#readings-6522usrcpusysgenip30bootio6o","grade":"located","row":296544,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/io6.o`","state":"Partial"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":296545,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":296545,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":296546,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-ioc3.o.md#readings-6522usrcpusysgenip35bootioc3o","grade":"located","row":296547,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/ioc3.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296548,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -174103,13 +174103,13 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296561,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296562,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"COVERAGE.md#what-the-moved-gp-slots-name","grade":"named-only","row":296563,"section":"What the moved gp slots name","state":"To do"}
-{"doc":"software/kernel/ip35-ioc3.md#the-same-routines-in-the-6522-builds","grade":"located","row":296564,"section":"The same routines in the 6.5.22 builds","state":"Partial"}
+{"doc":"software/kernel/ip35-ioc3.md#the-same-routines-in-the-6522-builds","grade":"understood","row":296564,"section":"The same routines in the 6.5.22 builds","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":296565,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3.o.md#readings-6522usrcpusysgenip27bootioc3o","grade":"named-only","row":296566,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296567,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-bring-up-xbridge-and-crossbar-registration-and-bridge-helpers","grade":"named-only","row":296568,"section":"IOC3 bring-up, Xbridge and crossbar registration, and Bridge helpers","state":"To do"}
 {"doc":"software/kernel/ip35-ioc3.md#the-same-routines-in-the-6522-builds","grade":"understood","row":296569,"section":"The same routines in the 6.5.22 builds","state":"Done"}
-{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"understood","row":296570,"section":"Keyboard and mouse aliases","state":"Done"}
+{"doc":"software/kernel/ip35-ioc3.md#sub-devices-console-and-driver-helpers","grade":"understood","row":296570,"section":"Sub-devices, console and driver helpers","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":296571,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296572,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":296573,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}

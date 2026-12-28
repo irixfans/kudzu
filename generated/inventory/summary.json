@@ -98544,7 +98544,7 @@
       "templated": 1382,
       "to_do": 13222,
       "understood_distinct": 405,
-      "understood_with_open": 58
+      "understood_with_open": 51
     },
     {
       "done": 0,
@@ -165071,18 +165071,18 @@
     },
     {
       "address_unknown": 0,
-      "done": 3,
+      "done": 4,
       "grades": {
-        "located": 5,
+        "located": 4,
         "named-only": 19,
         "no-software-dependency": 0,
-        "understood": 3,
+        "understood": 4,
         "undocumented": 0
       },
       "multi_unit": 0,
       "out_of_scope": 0,
-      "partial": 5,
-      "pct_done": "11.1",
+      "partial": 4,
+      "pct_done": "14.8",
       "pct_mentioned": "100.0",
       "pct_partial_or_done": "29.6",
       "reused": 0,
@@ -165091,7 +165091,7 @@
       "table": "functions in 6.5.30/usr/cpu/sysgen/IP35boot/ioc3.o",
       "templated": 4,
       "to_do": 19,
-      "understood_distinct": 3,
+      "understood_distinct": 4,
       "understood_with_open": 0
     },
     {
@@ -185194,18 +185194,18 @@
       "audited_real_pct": "100.0",
       "audited_sample": 6,
       "copies": 328262,
-      "copies_done": 3069,
-      "done": 2021,
+      "copies_done": 3070,
+      "done": 2022,
       "grades": {
-        "located": 13220,
+        "located": 13219,
         "named-only": 91853,
         "no-software-dependency": 0,
-        "understood": 2021,
+        "understood": 2022,
         "undocumented": 92331
       },
       "multi_unit": 735,
       "out_of_scope": 29507,
-      "partial": 13220,
+      "partial": 13219,
       "pct_done": "1.0",
       "pct_done_copies": "0.9",
       "pct_mentioned": "53.7",
@@ -185216,20 +185216,20 @@
       "table": "functions",
       "templated": 27213,
       "to_do": 184184,
-      "understood_distinct": 1969,
-      "understood_with_open": 164
+      "understood_distinct": 1970,
+      "understood_with_open": 157
     },
     {
-      "done": 1008,
+      "done": 1009,
       "grades": {
-        "located": 7235,
+        "located": 7234,
         "named-only": 7441,
         "no-software-dependency": 0,
-        "understood": 1008,
+        "understood": 1009,
         "undocumented": 20212
       },
       "out_of_scope": 14273,
-      "partial": 7235,
+      "partial": 7234,
       "pct_done": "2.8",
       "pct_mentioned": "43.7",
       "pct_partial_or_done": "23.0",
@@ -185238,7 +185238,7 @@
       "table": "functions (distinct names)",
       "templated": 6827,
       "to_do": 27653,
-      "understood_distinct": 966,
+      "understood_distinct": 967,
       "understood_with_open": 69
     },
     {

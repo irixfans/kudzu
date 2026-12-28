@@ -1,6 +1,6 @@
 # IOC3 driver routines of the IP35 kernel
 
-Routines of the IOC3 PCI I/O controller code in the IRIX 6.5.30 IP35 kernel (`6.5.30/unix.IP35`, a linked 64-bit image with DWARF): the base driver (`ioc3.o`) and the serial port attach and shutdown code (`sduart.a(sio_ioc3.o)`). The IOC3 appears to the system as a PCI device with vendor ID 0x10a9 and device ID 3, which is the word 0x000310a9 that the console check below tests for. Its sub-devices are numbered; the serial attach code uses sub-devices 4 and 5 for the two serial ports.
+Routines of the IOC3 PCI I/O controller code in the IRIX 6.5.30 IP35 kernel (`6.5.30/unix.IP35`, a linked 64-bit image with DWARF): the base driver (`ioc3.o`) and the serial port attach and shutdown code (`sduart.a(sio_ioc3.o)`). Also asked for as: IOC3, `ioc3_attach`, `sio_ioc3`, `pckm` (PS/2 keyboard and mouse), `ei` and external interrupts, the SuperIO serial block, BaseIO, IO7 of the I-brick, IO8 of the Origin 300 and the Fuel I/O. The chip itself (registers, DMA rings, Ethernet, interrupt bits, board wiring) is on [the IOC3 device page](https://github.com/jamesbraid/chips/blob/main/devices/ioc3/README.md); this page is what the IP35 kernel does with it. The IOC3 appears to the system as a PCI device with vendor ID 0x10a9 and device ID 3, which is the word 0x000310a9 that the console check below tests for. Its sub-devices are numbered; the serial attach code uses sub-devices 4 and 5 for the two serial ports.
 
 - `ioc3_serial_attach` (`6.5.30/unix.IP35`, address 0xc000000000221394, 1300 bytes, 176-byte frame): attaches the two
   serial ports of an IOC3 and makes one of them the console. `a0` is the IOC3's vertex. It returns -1 (address
@@ -19,7 +19,7 @@ Routines of the IOC3 PCI I/O controller code in the IRIX 6.5.30 IP35 kernel (`6.
   record to the vertex (`hwgraph_fastinfo_set`), runs
   `sio_initport(record, vertex, 0x1ff, 1 when this is the console's port 0 else 0)` and allocates a 40-byte lock block
   (`kmem_zalloc(0x28)`, byte +29 set to 3 for the console port and 2 otherwise, `sio_init_locks`), whose pointer goes
-  in record +32. The record's baud word at +128 starts at 0x2580 (9600); for the console it records the port's "d"
+  in record +32. The word tested against 0x000310a9 is the console type: the doubleword at (node base | 0x2000) + 0x48 locates the node's KLCONFIG header, the header word at +16 the console record, and the record's word at +28 holds the PCI identification word of the console chip. Established (IRIX 6.5.7 source for the record layout). The record's baud word at +128 starts at 0x2580 (9600); for the console it records the port's "d"
   edge in the `cons_devs` array (`hwgraph_edge_get`), and reads the kernel option "dbaud" (port 0) or "rbaud" (port 1)
   with `kopt_find` and `atoi`, replacing the baud word when the value is positive and, for port 1, printing "Setting
   rbaud to %d" with `printf`; the pointer `the_kdbx_port` is kept or set to this port.
@@ -54,8 +54,9 @@ Routines of the IOC3 PCI I/O controller code in the IRIX 6.5.30 IP35 kernel (`6.
   clear it writes the mask unchanged to R +0x20. Operation 1: clears the mask bits from the word at +2880. When flag
   bit 0 is set: if flag bit 1 is set and no bit of 0x7fffff remains it clears flag bit 1; if no bit of 0x18000000
   remains it clears flag bits 0 and 1 and writes the whole soft word to R +0x20. In every operation-1 case it then
-  writes the mask to R +0x24. The routine returns nothing. Which registers the words at +0x20 and +0x24 are: unknown
-  here (a set port and a clear port are likely from the use). Established.
+  writes the mask to R +0x24. The routine returns nothing. +0x20 is the interrupt enable set register and +0x24 the enable clear register
+  ([interrupts](https://github.com/jamesbraid/chips/blob/main/devices/ioc3/interrupts.md#two-outputs-not-one)); bits 27 and 28 are the real-time output and input pulses, so
+  an external-interrupt user moves the low 23 sources to a timer poll. Established.
 - `ioc3_intr_connect` (`6.5.30/unix.IP35`, address 0xc0000000000c57b4, 632 bytes, 128-byte frame): registers a handler
   for a set of IOC3 interrupt bits and starts a thread to run it. `a0` is the IOC3 vertex, `a1` the interrupt bit
   mask, `a2` the handler, `a3` its argument, `a4` the connecting device's vertex,
@@ -112,8 +113,11 @@ Routines of the IOC3 PCI I/O controller code in the IRIX 6.5.30 IP35 kernel (`6.
   processor the descriptor wanted into +42; if they differ it logs "Request to target IOC3 interrupts to CPU %d could
   not be satisfied" at level 4. Otherwise it calls `ioc3_serial_attach(guest)`, and when bits 15:12 of the doubleword
   at 0x9000000014000000 equal 0x4000 also `pckm_attach(guest)` and sets `console_device_attached` to 1 unless the
-  console controller recorded above is this one. It returns 0. Which chip fields the bits written to the configuration
-  and register words set: unknown here. Inferred.
+  console controller recorded above is this one. It returns 0. The written values are: PCI command (configuration +4) bus master, memory space, parity response, system-error
+  enable and drop-on-parity-error; configuration +12 the latency timer 0xff; +0x28 the SuperIO control register
+  (both UART DMA poll addresses and the byte-bus strobe length); +0x34 sets GPIO pins 6 and 7, the two serial
+  mode-select pins, as outputs; and the write of all ones to +0x1c acknowledges every latched interrupt status bit
+  ([register map](https://github.com/jamesbraid/chips/blob/main/devices/ioc3/README.md#register-map)). Inferred.
 - `ioc3_handle_intr` (`6.5.30/unix.IP35`, address 0xc0000000000c5bac, 468 bytes): services the pending interrupts of
   an IOC3 by calling the handlers registered with `ioc3_intr_connect`. `a0` is the controller's soft state, or 0 to
   use the console controller recorded in the doubleword at gp+0x1668 (0xc000000001644dd8), and `a1` selects which
@@ -141,11 +145,11 @@ Routines of the IOC3 PCI I/O controller code in the IRIX 6.5.30 IP35 kernel (`6.
   nonzero, the word that pointer addresses equals 0xfeeddead (sign-extended) and the entry at +128 of that table is
   nonzero, it raises the interrupt level (`spl7`, address 0xc00000000006201c), saves the old level in the word at
   gp+8220 and calls the table entry at +128 with 0. It then stores 0 in the word whose address is held at record +64
-  (the port's interrupt enable register, from how `ioc3_serial_attach` sets it up; that is inferred). For the console
+  (the port's interrupt enable register, from how `ioc3_serial_attach` sets it up; that is inferred). The table is the symmon debugger's block (magic 0xfeeddead) and its entry at +128 the
+  console lock shared with the debugger: 0 takes it, 1 releases it (IRIX 6.5.7 source). For the console
   under the same test it calls the table entry at +128 with 1 and restores the interrupt level from the word at
   gp+8220 with `splx` (address 0xc000000000062054). It ends by storing 0 in the record word at +148 and returns
-  nothing. The table entry at +128 has no name; the 0 and 1 arguments suggest it turns the firmware console off and
-  on, which is inferred only from the two calls. Inferred.
+  nothing. With no debugger loaded the pointer test fails and the lock is skipped. Inferred.
 
 ## Keyboard and mouse aliases
 
@@ -161,8 +165,11 @@ Routines of the IOC3 PCI I/O controller code in the IRIX 6.5.30 IP35 kernel (`6.
   `mutex_lock(element + 0x48, 25)`, stores -1 as the word at record +0x54, calls
   `device_controller_num_set(the first word of the record, -1)` and releases the lock with `mutex_unlock(element + 0x48)`, and
   returns; it stops after the first such record. The lock address is held at 16(sp) across the calls. Established.
+
+## Sub-devices, console and driver helpers
+
 - `ioc3_subdev_enabled` (`6.5.30/unix.IP35`, address 0xc0000000000c62a8, 96 bytes, 16-byte frame): says whether one
-  of an IOC3 chip's subdevices (serial, keyboard and so on, numbered by bit) is enabled. `a0` is the PCI vertex and
+  of an IOC3 chip's subdevices (serial, keyboard and so on, numbered by bit: 0 Ethernet, 1 generic pins, 2 one-wire, 3 keyboard and mouse, 4 serial A, 5 serial B, 6 parallel, 7 real-time and external interrupt, from the IRIX 6.5.7 IOC3 header) is enabled. `a0` is the PCI vertex and
   `a1` the subdevice number; it returns `mask & (1 << a1)` as a 32-bit value, zero or the bit (single exit,
   0xc0000000000c6300, the final `sll v0,v0,0` is the sign-extension). Its callers are `eiattach`, `ioc3_attach`, `pckm_attach`, `if_efattach` and `ioc3_serial_attach`. The mask
   comes from the static routine at 0xc0000000000c61ec (it has no symbol), called with the vertex and a second argument of 0. That routine finds the host vertex with
@@ -175,7 +182,8 @@ Routines of the IOC3 PCI I/O controller code in the IRIX 6.5.30 IP35 kernel (`6.
   is not the one it just allocated. It returns the record
   pointer. When the pointer is nonzero `ioc3_subdev_enabled` uses the doubleword at its start as the mask. When it is
   zero the mask is 0xdf, unless bits 12 to 15 of the doubleword read from the address 0x9000000014000000 (pool word
-  0xc000000001644068) equal 4, in which case it is 0xff. Which hardware register the address 0x9000000014000000 is: unknown here. Established.
+  0xc000000001644068) equal 4, in which case it is 0xff. 0x9000000014000000 is the node class register ([ip35-node-class-and-link-checks.md](ip35-node-class-and-link-checks.md)),
+  where class 4 is the Fuel (inferred there); so on every other class serial B (bit 5) is off by default. Established.
 - `ioc3_intr_disconnect` (`6.5.30/unix.IP35`, address 0xc0000000000c5a2c, 356 bytes, 48-byte frame): undoes
   `ioc3_intr_connect` for a handler and a set of IOC3 interrupt bits, releasing each handler slot whose bits have all gone.
   `a0` is the IOC3 vertex, `a1` the bit mask (saved at 8(sp)), `a2` the handler, `a3` its argument and `a4` the connecting
@@ -192,8 +200,8 @@ Routines of the IOC3 PCI I/O controller code in the IRIX 6.5.30 IP35 kernel (`6.
   0 in the doubleword at +64 and 0 in the doubleword at +56, and sets bit i of the word at soft +2872 with a third
   load-linked and store-conditional loop (retry branch 0xc0000000000c5b68, branch-likely). The scan does not stop at the
   first taken slot. The word at soft +2872 is the free-slot bitmask that `ioc3_intr_connect` takes
-  the lowest set bit from, and the word at +2864 is its slot counter. What else uses the word at soft +2868:
-  unknown here. Established.
+  the lowest set bit from, and the word at +2864 is its slot counter. The word at soft +2868 is the used-bits word: the only other access in `ioc3.o` is the sharing test
+  and OR in `ioc3_intr_connect` (0xc0000000000c58c0). Established.
 - `ioc3_console_vhdl_get` (`6.5.30/unix.IP35`, address 0xc0000000000c61d4, 24 bytes, no stack frame): returns the vertex
   of the console IOC3. It loads the doubleword at 0xc000000001644dd8 (gp+5736), the global that `ioc3_attach` sets to
   the console controller's soft state. When that is zero the branch at 0xc0000000000c61d8 skips the load and the
@@ -213,8 +221,13 @@ Routines of the IOC3 PCI I/O controller code in the IRIX 6.5.30 IP35 kernel (`6.
   0xc000000000223d88 at sp+0 (pool word at 0xc000000001640a50) and the address 0xc000000000223c34 at sp+8 (pool word at
   0xc000000001640a58), and calls `sio_console_register` with the block's address. That routine copies the two
   doublewords to +1160 and +1168 of the structure `cn` and returns nothing; this routine then returns whatever `v0`
-  holds. Both addresses are unnamed static routines inside the address range of `ioc3_serial_kill`; their bodies were
-  not read for this entry, so what the console layer uses them for is unknown here. Established.
+  holds. Both are unnamed static routines. The second (0xc000000000223c34, stored at `cn` +1168) is the polled console
+  write: with `a0` the buffer, `a1` the length and `a2` where to store the count written, it writes the bytes to
+  port A's transmit register (window +0x20178), waiting before each for line status bit 5 at +0x2017d. When port A's
+  control register (+0xb8) has ring DMA enable set and is not already paused (bits 28 and 30), it first sets pause
+  (bit 29) and spins until bit 30 reads set. The first (0xc000000000223d88, at `cn` +1160) applies the same pause
+  when DMA is on, then reads one byte if line status bit 0 is set and calls `debug("ring")` when it is 1, the
+  console's Ctrl-A break into the kernel debugger. Neither clears the pause. Established.
 - `ioc3_subdev_enable` (`6.5.30/unix.IP35`, address 0xc0000000000c6334, 68 bytes, 16-byte frame): turns on one
   sub-device bit in an IOC3's sub-device mask. `a0` is the IOC3 vertex and `a1` the bit number. It saves `a1` at sp+8
   and calls the unnamed static routine at 0xc0000000000c61ec with `a0` and 1. That routine finds the mask: it runs
@@ -261,8 +274,9 @@ Routines of the IOC3 PCI I/O controller code in the IRIX 6.5.30 IP35 kernel (`6.
   shifted left 33 plus 0x9600000000000000. It reads the doubleword at (B | 0x2000) + 72, keeps its low 40 bits and ORs
   them into B to get X. It reads the word at X + 16, adds it to X and reads the word at +28 from the sum, the word that
   `ioc3_serial_attach` compares with 0x000310a9. When that word equals 0x0300fafa or 0x0300fafb the routine returns at
-  once. Otherwise it calls `ioc3_sio_mlreset` and returns. What the two other identifiers belong to is unknown here.
-  There is no return value. Established.
+  once. Otherwise it calls `ioc3_sio_mlreset` and returns. 0x0300fafa means the PROM's console is the system controller (ELSC, the `e` console) and 0x0300fafb its on-board
+  "junk" UART (the `j` console), per the [IP35 PROM console codes](https://github.com/jamesbraid/chips/blob/main/software/firmware/ip35/prom-console-and-progress-codes.md);
+  0x000310a9 is an IOC3 console and 0x100a10a9 an IOC4. There is no return value. Established.
 - `ioc3_ei_intr` (`6.5.30/unix.IP35`, occupies 308 bytes at address 0xc0000000000c42a0): the handler for the external interrupts of the IOC3, which
   `eiattach` connects with `ioc3_intr_connect` for the interrupt mask 0x18000000, with its own state record as the argument. `a0`
   is that record (56 bytes, from `eiattach`'s `kmem_zalloc`). The offsets used are the register window pointer at +8
@@ -280,17 +294,22 @@ Routines of the IOC3 PCI I/O controller code in the IRIX 6.5.30 IP35 kernel (`6.
   nonzero it calls `sigtopid` with the node's first word, that same word 20 bytes in, 18 and three zeros. It then calls
   `nested_spinlock(node+24)`, `sv_signal(node+32)` and `nested_spinunlock(node+24)`. After the list it calls
   `mutex_spinunlock` for the record lock with the level `mutex_spinlock` returned. All three paths end by calling
-  `ioc3_write_ireg` with the soft state from +48, the word at +16 and operation 0, and the routine returns nothing. What
-  the kernel treats these external interrupts as: unknown here. Established.
+  `ioc3_write_ireg` with the soft state from +48, the word at +16 and operation 0, and the routine returns nothing. These are the machine's external interrupt input,
+  sub-device 7, offered to programs as the `ei` device (counter page, user-level interrupt or signal and waiters, in
+  the order above); the store to +0x1c acknowledges the two pulse bits
+  ([interrupts](https://github.com/jamesbraid/chips/blob/main/devices/ioc3/interrupts.md#writing-the-status-register-acknowledges); that the part clears bits 27 and 28 on a
+  write is inferred there). Established.
 - `ioc3_init` (`6.5.30/unix.IP35`, occupies 88 bytes at address 0xc0000000000c51e8): registers the IOC3 driver
   with the PCI layer and three part-number prefixes with the NIC code. It calls `pciio_driver_register(4265, 3, S + 48,
   1)`: 4265 is 0x10a9, the vendor, and 3 the device that `ioc3_serial_attach` also tests; S is the pool word at gp-19704
   (0xc00000000049d080, the string "030-1155-") and S + 48 is the string "ioc3_" at 0xc00000000049d0b0. It then calls
   `nic_vmc_add` three times, each with a string and a routine address: S and 0xc0000000000c5240 (pool word at
   gp-19696), S + 16 ("030-1657-") and 0xc0000000000c525c (pool word at gp-19688), and S + 32 ("030-1664-") with the
-  same 0xc0000000000c525c. `ioc3_attach` tests the NIC string of its guest against the last two prefixes. The return
+  same 0xc0000000000c525c. `ioc3_attach` tests the NIC string of its guest against the last two prefixes. The routine at
+  0xc0000000000c5240 sets the board's sub-device mask to 0x09 (Ethernet, keyboard and mouse: the CadDuo card) and the one at
+  0xc0000000000c525c to 0x30 (the two serial ports: the dual-serial card), both through `ioc3_subdev_enables`. The return
   value is whatever the last `nic_vmc_add` leaves in `v0`. The frame is 16 bytes, there is no branch of any kind and no
-  instruction is branch-likely. What the two routines do is not read here. Established.
+  instruction is branch-likely. Established.
 - `ioc3_pckm_mlreset` (`6.5.30/unix.IP35`, address 0xc0000000000cb808, 76 bytes, 64-byte frame): registers six routine
   addresses for the console keyboard with the console layer. It loads six pool words and stores them in a block on the
   stack, in the order issued: the word at gp-19448, 0xc0000000000cb854, at sp+0; gp-19440, 0xc0000000000cd074, at
@@ -298,8 +317,12 @@ Routines of the IOC3 PCI I/O controller code in the IRIX 6.5.30 IP35 kernel (`6.
   at sp+16; and gp-19408, 0xc0000000000cd160, at sp+40 (in the delay slot of the call). It calls
   `pckm_console_register` with the block's address; that routine copies the six doublewords in order to +1112, +1120,
   +1128, +1136, +1144 and +1152 of the structure `cn` and returns nothing, and this routine returns what `v0` holds. All
-  six are unnamed static routines; the first, 0xc0000000000cb854, is only `jr ra` with a `nop` delay slot. The other
-  five were not read for this entry. Established.
+  six are unnamed static routines that act on the console keyboard record: +1112 does nothing (0xc0000000000cb854);
+  +1120 returns bit 0 of the keyboard port's state word, keyboard present (0xc0000000000cd074); +1128 sets the LEDs
+  to `a0` under the controller's lock (0xc0000000000cd0b0); +1136 rings the bell by setting LED bit 8 on the current
+  state (0xc0000000000cd0f0); +1144 stores `a1` at +0x18 of the port record as its input handler
+  (0xc0000000000cd134); +1152 returns -1 (0xc0000000000cd160). They do nothing when no console keyboard is recorded.
+  The roles match the console routines of the IRIX 6.5.7 PS/2 driver. Established.
 
 ### The same routines in the 6.5.22 builds
 
@@ -309,5 +332,37 @@ The 6.5.22 copies of the routines above. Each row is a routine whose bytes match
 |---|---|---|---|---|---|
 | `ioc3_intr_cpu_get` | `6.5.22/unix.IP35` | `0xc0000000000c7294` | 8 | returns the halfword at +40 of `a0`, sign-extended (`lh` in the delay slot of the return); same bytes as the 6.5.30 linked kernel (SHA-256 prefix e03406f826de), at a different address; no calls, address constants or gp accesses in the body | Established |
 | `ioc3_mem_ptr` | `6.5.22/unix.IP35` | `0xc0000000000c8788` | 8 | returns the doubleword at +24 of `a0`, loaded in the delay slot of the return; same bytes as the 6.5.30 linked kernel (SHA-256 prefix 402de11c1126), at a different address; no calls, address constants or gp accesses in the body | Established |
-- `ioc3_intb_needed` (`6.5.30/usr/cpu/sysgen/IP35boot/ioc3.o`, occupies 60 bytes at address 0x14d4): reports whether an IOC3 interrupt record needs the interrupt-B path. It calls a relocated lookup with the incoming argument and zero. A null result returns 1. Otherwise it loads the doubleword at the returned record, tests the low-byte mask 0xfa, and returns 1 when any masked bit is set and 0 otherwise. The frame is 16 bytes and no store is made. Established.
-- `ioc3_subdev_ptr` (`6.5.30/usr/cpu/sysgen/IP35boot/ioc3.o`, occupies 188 bytes at address 0x1300): looks up an IOC3 sub-device record and optionally creates one. It first passes the device argument and a stack result slot to two relocated helpers. When the caller's second argument is nonzero and the lookup result is nonzero, it allocates an 8-byte record, stores 0xff in it, installs it through a relocated helper, then repeats the lookup. If the resulting pointer differs from the allocated pointer it frees the allocation. It returns the lookup result saved in the stack slot. The frame is 48 bytes. The lookup, install and free effects are relocated and their hardware meaning is unknown here. Established.
+- `ioc3_intb_needed` (`6.5.30/usr/cpu/sysgen/IP35boot/ioc3.o`, occupies 60 bytes at address 0x14d4): reports whether an IOC3 interrupt record needs the interrupt-B path. It calls a relocated lookup with the incoming argument and zero. A null result returns 1. Otherwise it loads the doubleword at the returned record, tests the low-byte mask 0xfa (every sub-device except Ethernet and one-wire, the ones that need the second interrupt), and returns 1 when any masked bit is set and 0 otherwise. The linked IP35 kernel's copy is the unnamed routine at 0xc0000000000c63c0. The frame is 16 bytes and no store is made. Established.
+- `ioc3_subdev_ptr` (`6.5.30/usr/cpu/sysgen/IP35boot/ioc3.o`, occupies 188 bytes at address 0x1300): looks up an IOC3 sub-device record and optionally creates one. It first passes the device argument and a stack result slot to two relocated helpers. When the caller's second argument is nonzero and the lookup result is nonzero, it allocates an 8-byte record, stores 0xff in it, installs it through a relocated helper, then repeats the lookup. If the resulting pointer differs from the allocated pointer it frees the allocation. It returns the lookup result saved in the stack slot. The frame is 48 bytes. The record is the sub-device mask of `ioc3_subdev_enable` above; none of the helpers touches the chip. Established.
+
+## Behaviour checklist
+
+The chip's behaviour is on the IOC3 device page in the chips repository; this page holds the IP35 kernel's side.
+
+| Section | Answer |
+|---|---|
+| register map | [IOC3 register map](https://github.com/jamesbraid/chips/blob/main/devices/ioc3/README.md#register-map) |
+| reset values | [IOC3 reset expectations](https://github.com/jamesbraid/chips/blob/main/devices/ioc3/README.md#reset-expectations) |
+| bring-up sequence | [Attach and serial set-up](#ioc3-driver-routines-of-the-ip35-kernel) and [IOC3 bring-up](https://github.com/jamesbraid/chips/blob/main/devices/ioc3/README.md#bring-up-sequence) |
+| interrupts | [Enable, connect and dispatch](#ioc3-driver-routines-of-the-ip35-kernel) and [the per-bit acknowledge contract](https://github.com/jamesbraid/chips/blob/main/devices/ioc3/interrupts.md) |
+| DMA and descriptor formats | [IOC3 DMA and descriptor formats](https://github.com/jamesbraid/chips/blob/main/devices/ioc3/README.md#dma-and-descriptor-formats) |
+| byte order | [IOC3 byte order](https://github.com/jamesbraid/chips/blob/main/devices/ioc3/README.md#byte-order) |
+| error behaviour | [IOC3 error behaviour](https://github.com/jamesbraid/chips/blob/main/devices/ioc3/README.md#error-behaviour) |
+| timing and ordering | [IOC3 timing and ordering](https://github.com/jamesbraid/chips/blob/main/devices/ioc3/README.md#timing-and-ordering) |
+| revision differences | [6.5.22 builds](#the-same-routines-in-the-6522-builds) and [IOC3 revision differences](https://github.com/jamesbraid/chips/blob/main/devices/ioc3/README.md#revision-differences) |
+| software expectations | [Driver routines](#ioc3-driver-routines-of-the-ip35-kernel) |
+| pixel formats and arithmetic | Not applicable: the chip handles no pixel data |
+| algorithms | [IOC3 algorithms](https://github.com/jamesbraid/chips/blob/main/devices/ioc3/README.md#algorithms) |
+| errata and driver workarounds | [IOC3 errata and driver workarounds](https://github.com/jamesbraid/chips/blob/main/devices/ioc3/README.md#errata-and-driver-workarounds) |
+| board wiring | [Sub-device sets](#sub-devices-console-and-driver-helpers) and [IOC3 boards](https://github.com/jamesbraid/chips/blob/main/devices/ioc3/boards.md) |
+
+Checklist: complete
+
+## Cold read
+
+Last read at 60f23a3479f1 on 2026-12-28: 14 gaps fixed, 1 hardware-only, 1 model approximations listed below.
+
+The hardware-only item is whether the chip clears the real-time pulse bits 27 and 28 of +0x1c on a written one, as
+`ioc3_ei_intr` assumes; a write and read-back on a chip with a pulse latched would settle it.
+
+- QEMU never raises the interrupt input pulse (bit 28), so the external-interrupt input of the `ei` device never fires.
