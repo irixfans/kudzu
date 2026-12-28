@@ -173,7 +173,6 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-scsiha.o.md#readings-6522usrcpusysgenip27bootscsihao","grade":"named-only","row":1526,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/scsiha.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-sio_i2c.o.md#readings-6522usrcpusysgenip27bootsio_i2co","grade":"named-only","row":1542,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/sio_i2c.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-sn0drv.o.md#readings-6522usrcpusysgenip27bootsn0drvo","grade":"named-only","row":1544,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/sn0drv.o`","state":"To do"}
-{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#evidence","grade":"named-only","row":1615,"section":"Evidence","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-xbow.o.md#readings-6522usrcpusysgenip27bootxbowo","grade":"named-only","row":1663,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/xbow.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-xbridge.o.md#readings-6522usrcpusysgenip27bootxbridgeo","grade":"named-only","row":1664,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/xbridge.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-xconn.o.md#readings-6522usrcpusysgenip27bootxconno","grade":"named-only","row":1665,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/xconn.o`","state":"To do"}

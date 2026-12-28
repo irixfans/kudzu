@@ -12850,11 +12850,12 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":27210,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":27211,"section":"","state":"To do"}
 {"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":27215,"section":"Console selection (all four machines)","state":"To do"}
-{"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":27216,"section":"Console selection (all four machines)","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"located","row":27216,"section":"Textport and console","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.30-ioc3_pckm.o.md#readings-6530usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":27217,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":27218,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":27219,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#18-how-streams-modules-are-pushed","grade":"named-only","row":27221,"section":"1.8 How STREAMS modules are pushed","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":27231,"section":"Textport and console","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":27238,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":27239,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":27241,"section":"","state":"To do"}
@@ -14983,7 +14984,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":30000,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":30001,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":30002,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":30003,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#which-ioc3s-get-the-driver","grade":"named-only","row":30003,"section":"Which IOC3s get the driver","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":30004,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-io6.o.md#readings-6522usrcpusysgenip27bootio6o","grade":"named-only","row":30005,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/io6.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":30006,"section":"","state":"To do"}
@@ -15212,9 +15213,9 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":30229,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":30230,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"understood","row":30231,"section":"Readings: `6.5.22/unix.IP30`","state":"Done"}
-{"doc":"","grade":"named-only","row":30232,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":30233,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":30234,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":30232,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":30233,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":30234,"section":"Traffic after the probe","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":30235,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":30236,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":30237,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -23188,11 +23189,12 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":39685,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":39686,"section":"","state":"To do"}
 {"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":39690,"section":"Console selection (all four machines)","state":"To do"}
-{"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":39691,"section":"Console selection (all four machines)","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"located","row":39691,"section":"Textport and console","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.30-ioc3_pckm.o.md#readings-6530usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":39692,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":39693,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":39694,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#18-how-streams-modules-are-pushed","grade":"named-only","row":39696,"section":"1.8 How STREAMS modules are pushed","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":39706,"section":"Textport and console","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":39713,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":39714,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":39716,"section":"","state":"To do"}
@@ -25685,7 +25687,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":42753,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":42754,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":42755,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":42756,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#which-ioc3s-get-the-driver","grade":"named-only","row":42756,"section":"Which IOC3s get the driver","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":42757,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-io6.o.md#readings-6522usrcpusysgenip27bootio6o","grade":"named-only","row":42758,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/io6.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":42759,"section":"","state":"To do"}
@@ -34990,11 +34992,12 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":53927,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":53928,"section":"","state":"To do"}
 {"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":53929,"section":"Console selection (all four machines)","state":"To do"}
-{"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":53930,"section":"Console selection (all four machines)","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"located","row":53930,"section":"Textport and console","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.30-ioc3_pckm.o.md#readings-6530usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":53931,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":53932,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":53933,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#18-how-streams-modules-are-pushed","grade":"named-only","row":53935,"section":"1.8 How STREAMS modules are pushed","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":53945,"section":"Textport and console","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":53952,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":53953,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":53955,"section":"","state":"To do"}
@@ -43266,9 +43269,9 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-pciio.o.md#readings-6522usrcpusysgenip27bootpciioo","grade":"named-only","row":65984,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pciio.o`","state":"To do"}
 {"doc":"software/kernel/headless-keyboard-ip22-ip32.md#ip22--ip24--ip28-hpc3-keyboard-and-mouse-controller","grade":"named-only","row":65985,"section":"IP22 / IP24 / IP28 (HPC3 keyboard and mouse controller)","state":"To do"}
 {"doc":"software/kernel/headless-keyboard-ip22-ip32.md#ip22--ip24--ip28-hpc3-keyboard-and-mouse-controller","grade":"named-only","row":65986,"section":"IP22 / IP24 / IP28 (HPC3 keyboard and mouse controller)","state":"To do"}
-{"doc":"","grade":"named-only","row":65987,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":65988,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":65989,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":65987,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":65988,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":65989,"section":"Traffic after the probe","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":65990,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65991,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":65992,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -44514,11 +44517,12 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":67979,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":67986,"section":"","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#18-how-streams-modules-are-pushed","grade":"named-only","row":67995,"section":"1.8 How STREAMS modules are pushed","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":68005,"section":"Textport and console","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":68012,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":68013,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":68015,"section":"","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":68017,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
-{"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":68018,"section":"Console selection (all four machines)","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"located","row":68018,"section":"Textport and console","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.30-ioc3_pckm.o.md#readings-6530usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":68019,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":68020,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":68021,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -46880,7 +46884,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":72150,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":72151,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":72152,"section":"","state":"To do"}
-{"doc":"software/kernel/headless-keyboard-ip22-ip32.md#ip22--ip24--ip28-hpc3-keyboard-and-mouse-controller","grade":"named-only","row":72153,"section":"IP22 / IP24 / IP28 (HPC3 keyboard and mouse controller)","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"understood","row":72153,"section":"Textport and console","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":72154,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":72155,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":72156,"section":"","state":"To do"}
@@ -49343,9 +49347,9 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":75513,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":75514,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"understood","row":75515,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"Done"}
-{"doc":"","grade":"named-only","row":75516,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":75517,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":75518,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":75516,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":75517,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":75518,"section":"Traffic after the probe","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75519,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":75520,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75521,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -49359,7 +49363,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":75529,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75530,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":75531,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
-{"doc":"","grade":"named-only","row":75532,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":75532,"section":"Textport and console","state":"To do"}
 {"doc":"","grade":"named-only","row":75533,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":75534,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":75535,"section":"","state":"To do"}
@@ -52405,7 +52409,7 @@
 {"doc":"software/kernel/input-path.md#why-a-pointer-record-moves-no-cursor-onyx2-impact","grade":"named-only","row":79455,"section":"Why a pointer record moves no cursor (Onyx2, IMPACT)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime_i2c.o.md#readings-6522usrcpusysgenip32bootcrimeacrime_i2co","grade":"located","row":79542,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime_i2c.o)`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":79572,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":79573,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#which-ioc3s-get-the-driver","grade":"named-only","row":79573,"section":"Which IOC3s get the driver","state":"To do"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootmloadidbgo","grade":"located","row":79574,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/mloadidbg.o`","state":"Partial"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootmloadidbgo","grade":"located","row":79575,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/mloadidbg.o`","state":"Partial"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootmloadidbgo","grade":"located","row":79576,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/mloadidbg.o`","state":"Partial"}
@@ -58148,12 +58152,13 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":87140,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":87147,"section":"","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#18-how-streams-modules-are-pushed","grade":"named-only","row":87156,"section":"1.8 How STREAMS modules are pushed","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":87166,"section":"Textport and console","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":87173,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":87174,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":87176,"section":"","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":87177,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
 {"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":87178,"section":"Console selection (all four machines)","state":"To do"}
-{"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":87179,"section":"Console selection (all four machines)","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"located","row":87179,"section":"Textport and console","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.30-ioc3_pckm.o.md#readings-6530usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":87180,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":87181,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":87182,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -60861,7 +60866,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":91544,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":91545,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":91546,"section":"","state":"To do"}
-{"doc":"software/kernel/headless-keyboard-ip22-ip32.md#ip22--ip24--ip28-hpc3-keyboard-and-mouse-controller","grade":"named-only","row":91547,"section":"IP22 / IP24 / IP28 (HPC3 keyboard and mouse controller)","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"understood","row":91547,"section":"Textport and console","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":91548,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":91549,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":91550,"section":"","state":"To do"}
@@ -62993,9 +62998,9 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":94367,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":94368,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"understood","row":94369,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"Done"}
-{"doc":"","grade":"named-only","row":94370,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":94371,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":94372,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":94370,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":94371,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":94372,"section":"Traffic after the probe","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94373,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":94374,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94375,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -63009,7 +63014,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":94383,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94384,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":94385,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
-{"doc":"","grade":"named-only","row":94386,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":94386,"section":"Textport and console","state":"To do"}
 {"doc":"","grade":"named-only","row":94387,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":94388,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":94389,"section":"","state":"To do"}
@@ -65110,7 +65115,7 @@
 {"doc":"software/kernel/input-path.md#why-a-pointer-record-moves-no-cursor-onyx2-impact","grade":"named-only","row":97171,"section":"Why a pointer record moves no cursor (Onyx2, IMPACT)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime_i2c.o.md#readings-6522usrcpusysgenip32bootcrimeacrime_i2co","grade":"located","row":97258,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime_i2c.o)`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":97287,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":97288,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#which-ioc3s-get-the-driver","grade":"named-only","row":97288,"section":"Which IOC3s get the driver","state":"To do"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootmloadidbgo","grade":"located","row":97289,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/mloadidbg.o`","state":"Partial"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootmloadidbgo","grade":"located","row":97290,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/mloadidbg.o`","state":"Partial"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootmloadidbgo","grade":"located","row":97291,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/mloadidbg.o`","state":"Partial"}
@@ -70234,6 +70239,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":104164,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":104171,"section":"","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#18-how-streams-modules-are-pushed","grade":"named-only","row":104180,"section":"1.8 How STREAMS modules are pushed","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":104190,"section":"Textport and console","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":104197,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":104198,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":104200,"section":"","state":"To do"}
@@ -75991,9 +75997,9 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":112847,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":112848,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip32/readings/6.5.22-mhpckm.o.md#readings-6522usrcpusysgenip32bootmhpckmo","grade":"understood","row":112849,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/mhpckm.o`","state":"Done"}
-{"doc":"","grade":"named-only","row":112850,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":112851,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":112852,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":112850,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":112851,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":112852,"section":"Traffic after the probe","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":112853,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":112854,"section":"","state":"To do"}
 {"doc":"software/kernel/input-path.md#1-path-to-xsgi-wakeup-and-any-wait-that-needs-a-ps2-event","grade":"named-only","row":112855,"section":"1. Path to Xsgi, wakeup, and any wait that needs a PS/2 event","state":"To do"}
@@ -80457,12 +80463,13 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":118898,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":118905,"section":"","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#18-how-streams-modules-are-pushed","grade":"named-only","row":118914,"section":"1.8 How STREAMS modules are pushed","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":118924,"section":"Textport and console","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":118931,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":118932,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":118934,"section":"","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":118935,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
 {"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":118936,"section":"Console selection (all four machines)","state":"To do"}
-{"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":118937,"section":"Console selection (all four machines)","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"located","row":118937,"section":"Textport and console","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.30-ioc3_pckm.o.md#readings-6530usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":118938,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":118939,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":118940,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -82350,7 +82357,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122067,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":122068,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122069,"section":"","state":"To do"}
-{"doc":"software/kernel/headless-keyboard-ip22-ip32.md#ip22--ip24--ip28-hpc3-keyboard-and-mouse-controller","grade":"named-only","row":122070,"section":"IP22 / IP24 / IP28 (HPC3 keyboard and mouse controller)","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"understood","row":122070,"section":"Textport and console","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122071,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122072,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122073,"section":"","state":"To do"}
@@ -84784,9 +84791,9 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":125471,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":125472,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip35bootioc3_pckmo","grade":"located","row":125473,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/ioc3_pckm.o`","state":"Partial"}
-{"doc":"","grade":"named-only","row":125474,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":125475,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":125476,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":125474,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":125475,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":125476,"section":"Traffic after the probe","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125477,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":125478,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125479,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -84800,7 +84807,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":125487,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125488,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":125489,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
-{"doc":"","grade":"named-only","row":125490,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":125490,"section":"Textport and console","state":"To do"}
 {"doc":"","grade":"named-only","row":125491,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":125492,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":125493,"section":"","state":"To do"}
@@ -84870,9 +84877,9 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":125564,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-ioc4_pckm.o.md#readings-6522usrcpusysgenip35bootioc4_pckmo","grade":"named-only","row":125565,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/ioc4_pckm.o`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-ioc4_pckm.o.md#readings-6530usrcpusysgenip35bootioc4_pckmo","grade":"understood","row":125568,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/ioc4_pckm.o`","state":"Done"}
-{"doc":"","grade":"named-only","row":125569,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":125570,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":125571,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":125569,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":125570,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":125571,"section":"Traffic after the probe","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125572,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":125573,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125574,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -87881,7 +87888,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":129205,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":129206,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":129212,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":129213,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#which-ioc3s-get-the-driver","grade":"named-only","row":129213,"section":"Which IOC3s get the driver","state":"To do"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootmloadidbgo","grade":"located","row":129214,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/mloadidbg.o`","state":"Partial"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootmloadidbgo","grade":"located","row":129215,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/mloadidbg.o`","state":"Partial"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootmloadidbgo","grade":"located","row":129216,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/mloadidbg.o`","state":"Partial"}
@@ -93479,6 +93486,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":136806,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":136813,"section":"","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#18-how-streams-modules-are-pushed","grade":"named-only","row":136822,"section":"1.8 How STREAMS modules are pushed","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":136832,"section":"Textport and console","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":136839,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":136840,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":136842,"section":"","state":"To do"}
@@ -93862,9 +93870,9 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137767,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137768,"section":"","state":"To do"}
 {"doc":"software/kernel/ioconfig.md#who-sets-it-in-the-kernel","grade":"named-only","row":137769,"section":"Who sets it in the kernel","state":"To do"}
-{"doc":"","grade":"named-only","row":137776,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":137777,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":137778,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":137776,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":137777,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":137778,"section":"Traffic after the probe","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":137779,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137780,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":137781,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -102406,7 +102414,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":196220,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":196221,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":196222,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":196223,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#which-ioc3s-get-the-driver","grade":"named-only","row":196223,"section":"Which IOC3s get the driver","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":196224,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-io6.o.md#readings-6522usrcpusysgenip27bootio6o","grade":"named-only","row":196225,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/io6.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":196226,"section":"","state":"To do"}
@@ -102753,9 +102761,9 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":196567,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":196568,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"located","row":196569,"section":"Readings: `6.5.30/unix.IP27`","state":"Partial"}
-{"doc":"","grade":"named-only","row":196570,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":196571,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":196572,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":196570,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":196571,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":196572,"section":"Traffic after the probe","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":196573,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":196574,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":196575,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -110697,11 +110705,12 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":206064,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":206065,"section":"","state":"To do"}
 {"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":206069,"section":"Console selection (all four machines)","state":"To do"}
-{"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":206070,"section":"Console selection (all four machines)","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"located","row":206070,"section":"Textport and console","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.30-ioc3_pckm.o.md#readings-6530usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":206071,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":206072,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":206073,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#18-how-streams-modules-are-pushed","grade":"named-only","row":206075,"section":"1.8 How STREAMS modules are pushed","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":206085,"section":"Textport and console","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":206092,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":206093,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":206095,"section":"","state":"To do"}
@@ -112855,7 +112864,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":209129,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":209130,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":209131,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":209132,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#which-ioc3s-get-the-driver","grade":"named-only","row":209132,"section":"Which IOC3s get the driver","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":209133,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-io6.o.md#readings-6522usrcpusysgenip27bootio6o","grade":"named-only","row":209134,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/io6.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":209135,"section":"","state":"To do"}
@@ -113083,9 +113092,9 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":209357,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":209358,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.30-unix.IP30.md#readings-6530unixip30","grade":"located","row":209359,"section":"Readings: `6.5.30/unix.IP30`","state":"Partial"}
-{"doc":"","grade":"named-only","row":209360,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":209361,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":209362,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":209360,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":209361,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":209362,"section":"Traffic after the probe","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":209363,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":209364,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":209365,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -121158,11 +121167,12 @@
 {"doc":"software/kernel/hwgraph-names.md#ip30-octane","grade":"named-only","row":219150,"section":"IP30 (Octane)","state":"To do"}
 {"doc":"software/kernel/hwgraph-names.md#ip30-octane","grade":"named-only","row":219163,"section":"IP30 (Octane)","state":"To do"}
 {"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":219308,"section":"Console selection (all four machines)","state":"To do"}
-{"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":219309,"section":"Console selection (all four machines)","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"located","row":219309,"section":"Textport and console","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.30-ioc3_pckm.o.md#readings-6530usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":219310,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":219311,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":219312,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#18-how-streams-modules-are-pushed","grade":"named-only","row":219314,"section":"1.8 How STREAMS modules are pushed","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":219324,"section":"Textport and console","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":219331,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":219332,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":219334,"section":"","state":"To do"}
@@ -123834,7 +123844,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":222777,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":222778,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":222779,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":222780,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#which-ioc3s-get-the-driver","grade":"named-only","row":222780,"section":"Which IOC3s get the driver","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":222781,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-io6.o.md#readings-6522usrcpusysgenip27bootio6o","grade":"named-only","row":222782,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/io6.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":222783,"section":"","state":"To do"}
@@ -133133,11 +133143,12 @@
 {"doc":"software/kernel/hwgraph-names.md#ip30-octane","grade":"named-only","row":234384,"section":"IP30 (Octane)","state":"To do"}
 {"doc":"software/kernel/hwgraph-names.md#ip30-octane","grade":"named-only","row":234397,"section":"IP30 (Octane)","state":"To do"}
 {"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":234542,"section":"Console selection (all four machines)","state":"To do"}
-{"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":234543,"section":"Console selection (all four machines)","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"located","row":234543,"section":"Textport and console","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.30-ioc3_pckm.o.md#readings-6530usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":234544,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":234545,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":234546,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#18-how-streams-modules-are-pushed","grade":"named-only","row":234548,"section":"1.8 How STREAMS modules are pushed","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":234558,"section":"Textport and console","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":234565,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":234566,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":234568,"section":"","state":"To do"}
@@ -134736,7 +134747,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":238181,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":238182,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":238183,"section":"","state":"To do"}
-{"doc":"software/kernel/headless-keyboard-ip22-ip32.md#ip22--ip24--ip28-hpc3-keyboard-and-mouse-controller","grade":"named-only","row":238184,"section":"IP22 / IP24 / IP28 (HPC3 keyboard and mouse controller)","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"understood","row":238184,"section":"Textport and console","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":238185,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":238186,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":238187,"section":"","state":"To do"}
@@ -137229,9 +137240,9 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":241565,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":241566,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"understood","row":241567,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"Done"}
-{"doc":"","grade":"named-only","row":241568,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":241569,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":241570,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":241568,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":241569,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":241570,"section":"Traffic after the probe","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241571,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":241572,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241573,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -137245,7 +137256,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":241581,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241582,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":241583,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
-{"doc":"","grade":"named-only","row":241584,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":241584,"section":"Textport and console","state":"To do"}
 {"doc":"","grade":"named-only","row":241585,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":241586,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":241587,"section":"","state":"To do"}
@@ -140287,7 +140298,7 @@
 {"doc":"software/kernel/input-path.md#why-a-pointer-record-moves-no-cursor-onyx2-impact","grade":"named-only","row":245538,"section":"Why a pointer record moves no cursor (Onyx2, IMPACT)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime_i2c.o.md#readings-6522usrcpusysgenip32bootcrimeacrime_i2co","grade":"located","row":245625,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime_i2c.o)`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":245655,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":245656,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#which-ioc3s-get-the-driver","grade":"named-only","row":245656,"section":"Which IOC3s get the driver","state":"To do"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootmloadidbgo","grade":"located","row":245657,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/mloadidbg.o`","state":"Partial"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootmloadidbgo","grade":"located","row":245658,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/mloadidbg.o`","state":"Partial"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootmloadidbgo","grade":"located","row":245659,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/mloadidbg.o`","state":"Partial"}
@@ -145984,12 +145995,13 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":253600,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":253607,"section":"","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#18-how-streams-modules-are-pushed","grade":"named-only","row":253616,"section":"1.8 How STREAMS modules are pushed","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":253626,"section":"Textport and console","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":253633,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":253634,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":253636,"section":"","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":253637,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
 {"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":253638,"section":"Console selection (all four machines)","state":"To do"}
-{"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":253639,"section":"Console selection (all four machines)","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"located","row":253639,"section":"Textport and console","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.30-ioc3_pckm.o.md#readings-6530usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":253640,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":253641,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":253642,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -148741,7 +148753,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":258296,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":258297,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":258298,"section":"","state":"To do"}
-{"doc":"software/kernel/headless-keyboard-ip22-ip32.md#ip22--ip24--ip28-hpc3-keyboard-and-mouse-controller","grade":"named-only","row":258299,"section":"IP22 / IP24 / IP28 (HPC3 keyboard and mouse controller)","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"understood","row":258299,"section":"Textport and console","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":258300,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":258301,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":258302,"section":"","state":"To do"}
@@ -150912,9 +150924,9 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":261327,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":261328,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"understood","row":261329,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"Done"}
-{"doc":"","grade":"named-only","row":261330,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":261331,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":261332,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":261330,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":261331,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":261332,"section":"Traffic after the probe","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261333,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":261334,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261335,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -150928,7 +150940,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":261343,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261344,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":261345,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
-{"doc":"","grade":"named-only","row":261346,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":261346,"section":"Textport and console","state":"To do"}
 {"doc":"","grade":"named-only","row":261347,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":261348,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":261349,"section":"","state":"To do"}
@@ -153023,7 +153035,7 @@
 {"doc":"software/kernel/input-path.md#why-a-pointer-record-moves-no-cursor-onyx2-impact","grade":"named-only","row":264160,"section":"Why a pointer record moves no cursor (Onyx2, IMPACT)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime_i2c.o.md#readings-6522usrcpusysgenip32bootcrimeacrime_i2co","grade":"located","row":264247,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime_i2c.o)`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":264276,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":264277,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#which-ioc3s-get-the-driver","grade":"named-only","row":264277,"section":"Which IOC3s get the driver","state":"To do"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootmloadidbgo","grade":"located","row":264278,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/mloadidbg.o`","state":"Partial"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootmloadidbgo","grade":"located","row":264279,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/mloadidbg.o`","state":"Partial"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootmloadidbgo","grade":"located","row":264280,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/mloadidbg.o`","state":"Partial"}
@@ -158228,6 +158240,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":271670,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":271677,"section":"","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#18-how-streams-modules-are-pushed","grade":"named-only","row":271686,"section":"1.8 How STREAMS modules are pushed","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":271696,"section":"Textport and console","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":271703,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":271704,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":271706,"section":"","state":"To do"}
@@ -164425,9 +164438,9 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":281541,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":281542,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip32/readings/6.5.22-mhpckm.o.md#readings-6522usrcpusysgenip32bootmhpckmo","grade":"understood","row":281543,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/mhpckm.o`","state":"Done"}
-{"doc":"","grade":"named-only","row":281544,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":281545,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":281546,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":281544,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":281545,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":281546,"section":"Traffic after the probe","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":281547,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":281548,"section":"","state":"To do"}
 {"doc":"software/kernel/input-path.md#1-path-to-xsgi-wakeup-and-any-wait-that-needs-a-ps2-event","grade":"named-only","row":281549,"section":"1. Path to Xsgi, wakeup, and any wait that needs a PS/2 event","state":"To do"}
@@ -169299,12 +169312,13 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":288538,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":288545,"section":"","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#18-how-streams-modules-are-pushed","grade":"named-only","row":288554,"section":"1.8 How STREAMS modules are pushed","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":288564,"section":"Textport and console","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":288571,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":288572,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":288574,"section":"","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":288575,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
 {"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":288576,"section":"Console selection (all four machines)","state":"To do"}
-{"doc":"software/kernel/headless-keyboard-ip22-ip32.md#console-selection-all-four-machines","grade":"named-only","row":288577,"section":"Console selection (all four machines)","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"located","row":288577,"section":"Textport and console","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.30-ioc3_pckm.o.md#readings-6530usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":288578,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":288579,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":288580,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -171692,7 +171706,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":292770,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":292771,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":292772,"section":"","state":"To do"}
-{"doc":"software/kernel/headless-keyboard-ip22-ip32.md#ip22--ip24--ip28-hpc3-keyboard-and-mouse-controller","grade":"named-only","row":292773,"section":"IP22 / IP24 / IP28 (HPC3 keyboard and mouse controller)","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"understood","row":292773,"section":"Textport and console","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":292774,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":292775,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":292776,"section":"","state":"To do"}
@@ -174154,9 +174168,9 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":296573,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":296574,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip35bootioc3_pckmo","grade":"located","row":296575,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/ioc3_pckm.o`","state":"Partial"}
-{"doc":"","grade":"named-only","row":296576,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":296577,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":296578,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":296576,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":296577,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":296578,"section":"Traffic after the probe","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296579,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":296580,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296581,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -174170,7 +174184,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":296589,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296590,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":296591,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
-{"doc":"","grade":"named-only","row":296592,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":296592,"section":"Textport and console","state":"To do"}
 {"doc":"","grade":"named-only","row":296593,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":296594,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":296595,"section":"","state":"To do"}
@@ -174240,9 +174254,9 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":296666,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-ioc4_pckm.o.md#readings-6522usrcpusysgenip35bootioc4_pckmo","grade":"named-only","row":296667,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/ioc4_pckm.o`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-ioc4_pckm.o.md#readings-6530usrcpusysgenip35bootioc4_pckmo","grade":"understood","row":296670,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/ioc4_pckm.o`","state":"Done"}
-{"doc":"","grade":"named-only","row":296671,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":296672,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":296673,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":296671,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":296672,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":296673,"section":"Traffic after the probe","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296674,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":296675,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296676,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -177245,7 +177259,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":300538,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":300539,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":300545,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":300546,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#which-ioc3s-get-the-driver","grade":"named-only","row":300546,"section":"Which IOC3s get the driver","state":"To do"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootmloadidbgo","grade":"located","row":300547,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/mloadidbg.o`","state":"Partial"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootmloadidbgo","grade":"located","row":300548,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/mloadidbg.o`","state":"Partial"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootmloadidbgo","grade":"located","row":300549,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/mloadidbg.o`","state":"Partial"}
@@ -182796,6 +182810,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":308394,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":308401,"section":"","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#18-how-streams-modules-are-pushed","grade":"named-only","row":308410,"section":"1.8 How STREAMS modules are pushed","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#textport-and-console","grade":"named-only","row":308420,"section":"Textport and console","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":308427,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-cn.o.md#readings-6522usrcpusysgenip22bootcno","grade":"named-only","row":308428,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/cn.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":308430,"section":"","state":"To do"}
@@ -183179,9 +183194,9 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309370,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309371,"section":"","state":"To do"}
 {"doc":"software/kernel/ioconfig.md#who-sets-it-in-the-kernel","grade":"named-only","row":309372,"section":"Who sets it in the kernel","state":"To do"}
-{"doc":"","grade":"named-only","row":309379,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":309380,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":309381,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":309379,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":309380,"section":"Traffic after the probe","state":"To do"}
+{"doc":"software/kernel/ip27-ip30-ioc3-pckm-absent-device.md#traffic-after-the-probe","grade":"named-only","row":309381,"section":"Traffic after the probe","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":309382,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309383,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":309384,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
