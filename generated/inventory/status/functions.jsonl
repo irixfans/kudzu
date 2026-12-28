@@ -8747,7 +8747,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":21717,"section":"","state":"To do"}
 {"doc":"software/kernel/page-migration.md#tunables","grade":"named-only","row":21719,"section":"Tunables","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":21720,"section":"","state":"To do"}
-{"doc":"software/kernel/numa-text-replication.md#run-time-rewriting-of-kernel-text-6522","grade":"named-only","row":21721,"section":"Run-time rewriting of kernel text (6.5.22)","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":21721,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27-pda-mapping-and-entrylo.md#which-kernel-the-addresses-belong-to","grade":"named-only","row":21722,"section":"Which kernel the addresses belong to","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":21723,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":21724,"section":"","state":"To do"}
@@ -13676,7 +13676,7 @@
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"located","row":28648,"section":"Readings: `6.5.22/unix.IP30`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"understood","row":28649,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-graph.a-hwgraph.o.md#readings-6522usrcpusysgenip27bootgraphahwgrapho","grade":"named-only","row":28650,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/graph.a(hwgraph.o)`","state":"To do"}
-{"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":28651,"section":"What the binaries show","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":28651,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":28652,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":28654,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":28655,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -19817,7 +19817,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35047,"section":"","state":"To do"}
 {"doc":"software/kernel/page-migration.md#tunables","grade":"named-only","row":35049,"section":"Tunables","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35050,"section":"","state":"To do"}
-{"doc":"software/kernel/numa-text-replication.md#run-time-rewriting-of-kernel-text-6522","grade":"named-only","row":35051,"section":"Run-time rewriting of kernel text (6.5.22)","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":35051,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27-pda-mapping-and-entrylo.md#which-kernel-the-addresses-belong-to","grade":"named-only","row":35052,"section":"Which kernel the addresses belong to","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":35053,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35054,"section":"","state":"To do"}
@@ -24493,7 +24493,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41532,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41533,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41534,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":41535,"section":"What the binaries show","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":41535,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":41536,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":41537,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41538,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -30870,7 +30870,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":48436,"section":"","state":"To do"}
 {"doc":"software/kernel/page-migration.md#tunables","grade":"named-only","row":48438,"section":"Tunables","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":48439,"section":"","state":"To do"}
-{"doc":"software/kernel/numa-text-replication.md#run-time-rewriting-of-kernel-text-6522","grade":"named-only","row":48440,"section":"Run-time rewriting of kernel text (6.5.22)","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":48440,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27-pda-mapping-and-entrylo.md#which-kernel-the-addresses-belong-to","grade":"named-only","row":48441,"section":"Which kernel the addresses belong to","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":48442,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":48443,"section":"","state":"To do"}
@@ -38675,7 +38675,7 @@
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"understood","row":59926,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":59928,"section":"","state":"To do"}
 {"doc":"software/kernel/hwgraph-names.md#ip30-octane","grade":"named-only","row":59929,"section":"IP30 (Octane)","state":"To do"}
-{"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":59930,"section":"What the binaries show","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":59930,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":59931,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"located","row":59932,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"Partial"}
 {"doc":"","grade":"named-only","row":59935,"section":"","state":"To do"}
@@ -42492,7 +42492,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65031,"section":"","state":"To do"}
 {"doc":"software/kernel/page-migration.md#tunables","grade":"named-only","row":65033,"section":"Tunables","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65034,"section":"","state":"To do"}
-{"doc":"software/kernel/numa-text-replication.md#run-time-rewriting-of-kernel-text-6522","grade":"named-only","row":65035,"section":"Run-time rewriting of kernel text (6.5.22)","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":65035,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27-pda-mapping-and-entrylo.md#which-kernel-the-addresses-belong-to","grade":"named-only","row":65036,"section":"Which kernel the addresses belong to","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":65037,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65038,"section":"","state":"To do"}
@@ -50550,7 +50550,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":77106,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":77107,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":77108,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":77109,"section":"What the binaries show","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":77109,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":77110,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":77111,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":77112,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -55076,7 +55076,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82754,"section":"","state":"To do"}
 {"doc":"software/kernel/page-migration.md#tunables","grade":"named-only","row":82756,"section":"Tunables","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82757,"section":"","state":"To do"}
-{"doc":"software/kernel/numa-text-replication.md#run-time-rewriting-of-kernel-text-6522","grade":"named-only","row":82758,"section":"Run-time rewriting of kernel text (6.5.22)","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":82758,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27-pda-mapping-and-entrylo.md#which-kernel-the-addresses-belong-to","grade":"named-only","row":82759,"section":"Which kernel the addresses belong to","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":82760,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82761,"section":"","state":"To do"}
@@ -63367,7 +63367,7 @@
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"located","row":95108,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"understood","row":95109,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-graph.a-hwgraph.o.md#readings-6522usrcpusysgenip27bootgraphahwgrapho","grade":"named-only","row":95110,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/graph.a(hwgraph.o)`","state":"To do"}
-{"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":95111,"section":"What the binaries show","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":95111,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":95112,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":95114,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":95115,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -67459,7 +67459,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100275,"section":"","state":"To do"}
 {"doc":"software/kernel/page-migration.md#tunables","grade":"named-only","row":100277,"section":"Tunables","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100278,"section":"","state":"To do"}
-{"doc":"software/kernel/numa-text-replication.md#run-time-rewriting-of-kernel-text-6522","grade":"named-only","row":100279,"section":"Run-time rewriting of kernel text (6.5.22)","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":100279,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27-pda-mapping-and-entrylo.md#which-kernel-the-addresses-belong-to","grade":"named-only","row":100280,"section":"Which kernel the addresses belong to","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":100281,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100282,"section":"","state":"To do"}
@@ -74490,7 +74490,7 @@
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":111106,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":111107,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/hwgraph-names.md#ip30-octane","grade":"named-only","row":111108,"section":"IP30 (Octane)","state":"To do"}
-{"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":111109,"section":"What the binaries show","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":111109,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":111110,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"formats/klconfig/README.md#memory-sizing","grade":"named-only","row":111111,"section":"Memory sizing","state":"To do"}
 {"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":111113,"section":"DMA on a non-coherent O2","state":"To do"}
@@ -78187,7 +78187,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":115670,"section":"","state":"To do"}
 {"doc":"software/kernel/page-migration.md#tunables","grade":"named-only","row":115672,"section":"Tunables","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":115673,"section":"","state":"To do"}
-{"doc":"software/kernel/numa-text-replication.md#run-time-rewriting-of-kernel-text-6522","grade":"named-only","row":115674,"section":"Run-time rewriting of kernel text (6.5.22)","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":115674,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27-pda-mapping-and-entrylo.md#which-kernel-the-addresses-belong-to","grade":"named-only","row":115675,"section":"Which kernel the addresses belong to","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":115676,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":115677,"section":"","state":"To do"}
@@ -85954,7 +85954,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":127035,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127036,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127037,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":127038,"section":"What the binaries show","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":127038,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":127039,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":127040,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127041,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -90540,7 +90540,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":132648,"section":"","state":"To do"}
 {"doc":"software/kernel/page-migration.md#tunables","grade":"named-only","row":132650,"section":"Tunables","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":132651,"section":"","state":"To do"}
-{"doc":"software/kernel/numa-text-replication.md#run-time-rewriting-of-kernel-text-6522","grade":"named-only","row":132652,"section":"Run-time rewriting of kernel text (6.5.22)","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":132652,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27-pda-mapping-and-entrylo.md#which-kernel-the-addresses-belong-to","grade":"named-only","row":132653,"section":"Which kernel the addresses belong to","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":132654,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":132655,"section":"","state":"To do"}
@@ -101315,7 +101315,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":195076,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195077,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195078,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":195079,"section":"What the binaries show","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":195079,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":195080,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":195081,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195082,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -107121,7 +107121,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201105,"section":"","state":"To do"}
 {"doc":"software/kernel/page-migration.md#tunables","grade":"named-only","row":201107,"section":"Tunables","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201108,"section":"","state":"To do"}
-{"doc":"software/kernel/numa-text-replication.md#run-time-rewriting-of-kernel-text-6522","grade":"named-only","row":201109,"section":"Run-time rewriting of kernel text (6.5.22)","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":201109,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27-pda-mapping-and-entrylo.md#which-kernel-the-addresses-belong-to","grade":"named-only","row":201110,"section":"Which kernel the addresses belong to","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":201111,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201112,"section":"","state":"To do"}
@@ -111569,7 +111569,7 @@
 {"doc":"software/kernel/ip30/readings/6.5.30-unix.IP30.md#readings-6530unixip30","grade":"located","row":207766,"section":"Readings: `6.5.30/unix.IP30`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"understood","row":207767,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-graph.a-hwgraph.o.md#readings-6522usrcpusysgenip27bootgraphahwgrapho","grade":"named-only","row":207768,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/graph.a(hwgraph.o)`","state":"To do"}
-{"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":207769,"section":"What the binaries show","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":207769,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":207770,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":207772,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":207773,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -117854,7 +117854,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214452,"section":"","state":"To do"}
 {"doc":"software/kernel/page-migration.md#tunables","grade":"named-only","row":214454,"section":"Tunables","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214455,"section":"","state":"To do"}
-{"doc":"software/kernel/numa-text-replication.md#run-time-rewriting-of-kernel-text-6522","grade":"named-only","row":214456,"section":"Run-time rewriting of kernel text (6.5.22)","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":214456,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27-pda-mapping-and-entrylo.md#which-kernel-the-addresses-belong-to","grade":"named-only","row":214457,"section":"Which kernel the addresses belong to","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":214458,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214459,"section":"","state":"To do"}
@@ -122314,7 +122314,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":221181,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":221182,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":221183,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
-{"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":221184,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
+{"doc":"software/kernel/ip35-cache-error.md#records","grade":"understood","row":221184,"section":"Records","state":"Done"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":221185,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":221186,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221187,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -122665,7 +122665,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221542,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221543,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221544,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":221545,"section":"What the binaries show","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":221545,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":221546,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":221547,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221548,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -122835,7 +122835,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":221727,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221728,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221729,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/numa-text-replication.md#differences-from-6530","grade":"located","row":221730,"section":"Differences from 6.5.30","state":"Partial"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"understood","row":221730,"section":"Installing the vector and the save area","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":221731,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":221732,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":221733,"section":"","state":"To do"}
@@ -123028,14 +123028,14 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221930,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":221931,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221932,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221933,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"understood","row":221933,"section":"Installing the vector and the save area","state":"Done"}
 {"doc":"software/kernel/ip27-kernel-io.md#cache-error-handling","grade":"understood","row":221934,"section":"Cache error handling","state":"Done"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":221935,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":221936,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
-{"doc":"software/kernel/ip35-cache-error.md#cache-error-handling-in-the-ip35-kernel","grade":"understood","row":221937,"section":"Cache error handling in the IP35 kernel","state":"Done"}
-{"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":221938,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
-{"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":221939,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
-{"doc":"COVERAGE.md#linked-kernels","grade":"named-only","row":221940,"section":"Linked kernels","state":"To do"}
+{"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":221937,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#panic-and-log-output","grade":"understood","row":221938,"section":"Panic and log output","state":"Done"}
+{"doc":"software/kernel/ip35-cache-error.md#panic-and-log-output","grade":"understood","row":221939,"section":"Panic and log output","state":"Done"}
+{"doc":"software/kernel/ip35-cache-error.md#panic-and-log-output","grade":"understood","row":221940,"section":"Panic and log output","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221941,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221942,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221943,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -128079,7 +128079,7 @@
 {"doc":"software/kernel/page-migration.md#what-still-moves-pages-on-ip35","grade":"named-only","row":227698,"section":"What still moves pages on IP35","state":"To do"}
 {"doc":"software/kernel/ip27-spinlock-word-and-cpuset-lock.md#can-the-lock-be-held-across-a-wait-on-another-processor","grade":"named-only","row":227699,"section":"Can the lock be held across a wait on another processor","state":"To do"}
 {"doc":"software/kernel/ip27-spinlock-word-and-cpuset-lock.md#can-the-lock-be-held-across-a-wait-on-another-processor","grade":"named-only","row":227700,"section":"Can the lock be held across a wait on another processor","state":"To do"}
-{"doc":"software/kernel/ip35/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip35bootkernelo","grade":"named-only","row":227702,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/kernel.o`","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#the-recoverable-limit","grade":"understood","row":227702,"section":"The recoverable limit","state":"Done"}
 {"doc":"software/kernel/ip27-spinlock-word-and-cpuset-lock.md#can-the-lock-be-held-across-a-wait-on-another-processor","grade":"named-only","row":227705,"section":"Can the lock be held across a wait on another processor","state":"To do"}
 {"doc":"software/kernel/ip27-spinlock-word-and-cpuset-lock.md#can-the-lock-be-held-across-a-wait-on-another-processor","grade":"named-only","row":227706,"section":"Can the lock be held across a wait on another processor","state":"To do"}
 {"doc":"software/kernel/ip27-spinlock-word-and-cpuset-lock.md#can-the-lock-be-held-across-a-wait-on-another-processor","grade":"named-only","row":227707,"section":"Can the lock be held across a wait on another processor","state":"To do"}
@@ -129129,7 +129129,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":228878,"section":"","state":"To do"}
 {"doc":"software/kernel/page-migration.md#tunables","grade":"named-only","row":228880,"section":"Tunables","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":228881,"section":"","state":"To do"}
-{"doc":"software/kernel/numa-text-replication.md#run-time-rewriting-of-kernel-text-6522","grade":"named-only","row":228882,"section":"Run-time rewriting of kernel text (6.5.22)","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":228882,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27-pda-mapping-and-entrylo.md#which-kernel-the-addresses-belong-to","grade":"named-only","row":228883,"section":"Which kernel the addresses belong to","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":228884,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":228885,"section":"","state":"To do"}
@@ -138464,7 +138464,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":243168,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243169,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243170,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":243171,"section":"What the binaries show","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":243171,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":243172,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":243173,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243174,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -142927,7 +142927,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248832,"section":"","state":"To do"}
 {"doc":"software/kernel/page-migration.md#tunables","grade":"named-only","row":248834,"section":"Tunables","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248835,"section":"","state":"To do"}
-{"doc":"software/kernel/numa-text-replication.md#run-time-rewriting-of-kernel-text-6522","grade":"named-only","row":248836,"section":"Run-time rewriting of kernel text (6.5.22)","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":248836,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27-pda-mapping-and-entrylo.md#which-kernel-the-addresses-belong-to","grade":"named-only","row":248837,"section":"Which kernel the addresses belong to","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":248838,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248839,"section":"","state":"To do"}
@@ -151308,7 +151308,7 @@
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"located","row":262072,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"understood","row":262073,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-graph.a-hwgraph.o.md#readings-6522usrcpusysgenip27bootgraphahwgrapho","grade":"named-only","row":262074,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/graph.a(hwgraph.o)`","state":"To do"}
-{"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":262075,"section":"What the binaries show","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":262075,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":262076,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":262078,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":262079,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -155389,7 +155389,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267316,"section":"","state":"To do"}
 {"doc":"software/kernel/page-migration.md#tunables","grade":"named-only","row":267318,"section":"Tunables","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267319,"section":"","state":"To do"}
-{"doc":"software/kernel/numa-text-replication.md#run-time-rewriting-of-kernel-text-6522","grade":"named-only","row":267320,"section":"Run-time rewriting of kernel text (6.5.22)","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":267320,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27-pda-mapping-and-entrylo.md#which-kernel-the-addresses-belong-to","grade":"named-only","row":267321,"section":"Which kernel the addresses belong to","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":267322,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267323,"section":"","state":"To do"}
@@ -162872,7 +162872,7 @@
 {"doc":"software/kernel/ip32/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip32bootkernelo","grade":"understood","row":279575,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":279576,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/hwgraph-names.md#ip30-octane","grade":"named-only","row":279577,"section":"IP30 (Octane)","state":"To do"}
-{"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":279578,"section":"What the binaries show","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":279578,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":279579,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"formats/klconfig/README.md#memory-sizing","grade":"named-only","row":279580,"section":"Memory sizing","state":"To do"}
 {"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":279582,"section":"DMA on a non-coherent O2","state":"To do"}
@@ -166778,7 +166778,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284588,"section":"","state":"To do"}
 {"doc":"software/kernel/page-migration.md#tunables","grade":"named-only","row":284590,"section":"Tunables","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284591,"section":"","state":"To do"}
-{"doc":"software/kernel/numa-text-replication.md#run-time-rewriting-of-kernel-text-6522","grade":"named-only","row":284592,"section":"Run-time rewriting of kernel text (6.5.22)","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":284592,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27-pda-mapping-and-entrylo.md#which-kernel-the-addresses-belong-to","grade":"named-only","row":284593,"section":"Which kernel the addresses belong to","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":284594,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284595,"section":"","state":"To do"}
@@ -175343,7 +175343,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":298191,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298192,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298193,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":298194,"section":"What the binaries show","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":298194,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":298195,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":298196,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298197,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -179872,7 +179872,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303847,"section":"","state":"To do"}
 {"doc":"software/kernel/page-migration.md#tunables","grade":"named-only","row":303849,"section":"Tunables","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303850,"section":"","state":"To do"}
-{"doc":"software/kernel/numa-text-replication.md#run-time-rewriting-of-kernel-text-6522","grade":"named-only","row":303851,"section":"Run-time rewriting of kernel text (6.5.22)","state":"To do"}
+{"doc":"software/kernel/ip35-cache-error.md#installing-the-vector-and-the-save-area","grade":"named-only","row":303851,"section":"Installing the vector and the save area","state":"To do"}
 {"doc":"software/kernel/ip27-pda-mapping-and-entrylo.md#which-kernel-the-addresses-belong-to","grade":"named-only","row":303852,"section":"Which kernel the addresses belong to","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":303853,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303854,"section":"","state":"To do"}

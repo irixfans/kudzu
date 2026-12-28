@@ -40,7 +40,7 @@
 | [ip30-pci-bridge.md](kernel/ip30-pci-bridge.md) | IP30 PCI bridge slot set-up: BAR reserve and decode enable | The Octane kernel attaches the Bridge on an XIO widget with the same `pcibr` code as the Origin kernels... |
 | [ip30-timer-compare-rearm.md](kernel/ip30-timer-compare-rearm.md) | IP30 scheduler clock: how the kernel re-arms CP0 Compare, and the 6.5.13f pull-in defect | The IP30 kernel keeps the scheduler clock on CP0 Count and Compare. |
 | [ip32-r10000-family-cpu-setup.md](kernel/ip32-r10000-family-cpu-setup.md) | IRIX 6.5.30 on IP32: how the kernel treats the R10000 family | Question: does the shipped O2 kernel treat an R12000 revision 2.x (270 and 300 MHz parts, 1 MB secondary cache)... |
-| [ip35-cache-error.md](kernel/ip35-cache-error.md) | Cache error handling in the IP35 kernel | How the IRIX 6.5.30 IP35 kernel (`6.5.30/unix.IP35`, a linked 64-bit image with DWARF) classifies a processor cache... |
+| [ip35-cache-error.md](kernel/ip35-cache-error.md) | Cache error handling in the IP35 kernel | What the IRIX 6.5.30 IP35 kernel (`6.5.30/unix.IP35`, a linked 64-bit image with DWARF) does when the processor... |
 | [ip35-crash-dump.md](kernel/ip35-crash-dump.md) | Crash dump of the IP35 kernel: the Hub information pass | Routines of the IRIX 6.5.30 IP35 kernel (`6.5.30/unix.IP35`, a linked 64-bit image with DWARF, 13,104,040 bytes... |
 | [ip35-graphics-eeprom-label.md](kernel/ip35-graphics-eeprom-label.md) | IP35 kernel: the graphics board EEPROM label path (6.5.30) | Question. |
 | [ip35-halt-and-reset.md](kernel/ip35-halt-and-reset.md) | IP35 kernel halt, power-off and reboot paths | How the IRIX 6.5.30 IP35 kernel (`6.5.30/unix.IP35`, linked 64-bit image with a symbol table and DWARF) takes the... |
