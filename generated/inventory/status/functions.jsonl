@@ -13568,7 +13568,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":28534,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/syssgi.md#test-and-stub-selectors","grade":"named-only","row":28537,"section":"Test and stub selectors","state":"To do"}
 {"doc":"software/kernel/driver-ioctls.md#scsi-host-adapter","grade":"named-only","row":28540,"section":"SCSI host adapter","state":"To do"}
-{"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#ip27-kernel-hub-level-dispatch-bridge-re-post-thread-wake-and-preemption","grade":"named-only","row":28543,"section":"IP27 kernel: hub level dispatch, Bridge re-post, thread wake and preemption","state":"To do"}
+{"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":28543,"section":"Error and interrupt inputs","state":"To do"}
 {"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#first-level-dispatch-vec_int-intr-intpend0","grade":"named-only","row":28544,"section":"First-level dispatch (`VEC_int`, `intr`, `intpend0`)","state":"To do"}
 {"doc":"software/kernel/module-interfaces.md#rules-for-interrupt-context-stacks-and-preemption","grade":"named-only","row":28545,"section":"Rules for interrupt context, stacks and preemption","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"located","row":28546,"section":"Readings: `6.5.22/unix.IP30`","state":"Partial"}
@@ -23723,7 +23723,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":40748,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/syssgi.md#test-and-stub-selectors","grade":"named-only","row":40751,"section":"Test and stub selectors","state":"To do"}
 {"doc":"software/kernel/driver-ioctls.md#scsi-host-adapter","grade":"named-only","row":40754,"section":"SCSI host adapter","state":"To do"}
-{"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#ip27-kernel-hub-level-dispatch-bridge-re-post-thread-wake-and-preemption","grade":"named-only","row":40757,"section":"IP27 kernel: hub level dispatch, Bridge re-post, thread wake and preemption","state":"To do"}
+{"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":40757,"section":"Error and interrupt inputs","state":"To do"}
 {"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#first-level-dispatch-vec_int-intr-intpend0","grade":"named-only","row":40758,"section":"First-level dispatch (`VEC_int`, `intr`, `intpend0`)","state":"To do"}
 {"doc":"software/kernel/module-interfaces.md#rules-for-interrupt-context-stacks-and-preemption","grade":"named-only","row":40759,"section":"Rules for interrupt context, stacks and preemption","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"located","row":40760,"section":"Readings: `6.5.22/unix.IP35`","state":"Partial"}
@@ -49653,7 +49653,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":76145,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":76181,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":76209,"section":"","state":"To do"}
-{"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#ip27-kernel-hub-level-dispatch-bridge-re-post-thread-wake-and-preemption","grade":"named-only","row":76211,"section":"IP27 kernel: hub level dispatch, Bridge re-post, thread wake and preemption","state":"To do"}
+{"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":76211,"section":"Error and interrupt inputs","state":"To do"}
 {"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#first-level-dispatch-vec_int-intr-intpend0","grade":"named-only","row":76212,"section":"First-level dispatch (`VEC_int`, `intr`, `intpend0`)","state":"To do"}
 {"doc":"software/kernel/module-interfaces.md#rules-for-interrupt-context-stacks-and-preemption","grade":"named-only","row":76213,"section":"Rules for interrupt context, stacks and preemption","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"located","row":76214,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Partial"}
@@ -63248,7 +63248,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":94937,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":94973,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":95001,"section":"","state":"To do"}
-{"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#ip27-kernel-hub-level-dispatch-bridge-re-post-thread-wake-and-preemption","grade":"named-only","row":95003,"section":"IP27 kernel: hub level dispatch, Bridge re-post, thread wake and preemption","state":"To do"}
+{"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":95003,"section":"Error and interrupt inputs","state":"To do"}
 {"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#first-level-dispatch-vec_int-intr-intpend0","grade":"named-only","row":95004,"section":"First-level dispatch (`VEC_int`, `intr`, `intpend0`)","state":"To do"}
 {"doc":"software/kernel/module-interfaces.md#rules-for-interrupt-context-stacks-and-preemption","grade":"named-only","row":95005,"section":"Rules for interrupt context, stacks and preemption","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"located","row":95006,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Partial"}
@@ -74256,7 +74256,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":110771,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":110807,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":110835,"section":"","state":"To do"}
-{"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#ip27-kernel-hub-level-dispatch-bridge-re-post-thread-wake-and-preemption","grade":"named-only","row":110837,"section":"IP27 kernel: hub level dispatch, Bridge re-post, thread wake and preemption","state":"To do"}
+{"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":110837,"section":"Error and interrupt inputs","state":"To do"}
 {"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#first-level-dispatch-vec_int-intr-intpend0","grade":"named-only","row":110838,"section":"First-level dispatch (`VEC_int`, `intr`, `intpend0`)","state":"To do"}
 {"doc":"software/kernel/module-interfaces.md#rules-for-interrupt-context-stacks-and-preemption","grade":"named-only","row":110839,"section":"Rules for interrupt context, stacks and preemption","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":110840,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
@@ -74477,6 +74477,9 @@
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":111117,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":111118,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"named-only","row":111124,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"To do"}
+{"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":111125,"section":"Tiles, subtiles and the MTE","state":"To do"}
+{"doc":"software/video/crime.md#errata-and-workarounds","grade":"named-only","row":111128,"section":"Errata and workarounds","state":"To do"}
+{"doc":"software/video/crime.md#renderer-interface-buffer-and-flow-control","grade":"named-only","row":111130,"section":"Renderer interface buffer and flow control","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":111132,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":111135,"section":"Error and interrupt inputs","state":"To do"}
 {"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":111136,"section":"Error and interrupt inputs","state":"To do"}
@@ -82415,7 +82418,7 @@
 {"doc":"software/kernel/checkpoint-restart.md#hooks-in-the-rest-of-the-kernel","grade":"named-only","row":122160,"section":"Hooks in the rest of the kernel","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#hooks-in-the-rest-of-the-kernel","grade":"named-only","row":122161,"section":"Hooks in the rest of the kernel","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":122162,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"","grade":"named-only","row":122163,"section":"","state":"To do"}
+{"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":122163,"section":"Tiles, subtiles and the MTE","state":"To do"}
 {"doc":"","grade":"named-only","row":122164,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":122165,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":122166,"section":"","state":"To do"}
@@ -85140,7 +85143,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":126194,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":126230,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":126258,"section":"","state":"To do"}
-{"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#ip27-kernel-hub-level-dispatch-bridge-re-post-thread-wake-and-preemption","grade":"named-only","row":126260,"section":"IP27 kernel: hub level dispatch, Bridge re-post, thread wake and preemption","state":"To do"}
+{"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":126260,"section":"Error and interrupt inputs","state":"To do"}
 {"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#first-level-dispatch-vec_int-intr-intpend0","grade":"named-only","row":126261,"section":"First-level dispatch (`VEC_int`, `intr`, `intpend0`)","state":"To do"}
 {"doc":"software/kernel/module-interfaces.md#rules-for-interrupt-context-stacks-and-preemption","grade":"named-only","row":126262,"section":"Rules for interrupt context, stacks and preemption","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"located","row":126263,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Partial"}
@@ -95810,6 +95813,7 @@
 {"doc":"software/userland/userland-abi-and-loader.md#quickstart-and-library-versioning","grade":"named-only","row":150354,"section":"Quickstart and library versioning","state":"To do"}
 {"doc":"formats/klconfig/README.md#memory-and-numa-start-up","grade":"named-only","row":150356,"section":"Memory and NUMA start-up","state":"To do"}
 {"doc":"","grade":"named-only","row":150396,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":150449,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":150453,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":150482,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":150495,"section":"","state":"To do"}
@@ -95852,7 +95856,7 @@
 {"doc":"formats/klconfig/README.md#memory-and-numa-start-up","grade":"named-only","row":150938,"section":"Memory and NUMA start-up","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#the-kernel-debugger","grade":"named-only","row":151037,"section":"The kernel debugger","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#quickstart-and-library-versioning","grade":"named-only","row":151039,"section":"Quickstart and library versioning","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#42-reset-0x0b-e-names-i","grade":"named-only","row":151045,"section":"4.2 RESET (0x0b) (E, names I)","state":"To do"}
+{"doc":"software/video/crime.md#tlbs","grade":"named-only","row":151045,"section":"TLBs","state":"To do"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"named-only","row":151046,"section":"Interrupt connections","state":"To do"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootidbgo","grade":"named-only","row":151048,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/idbg.o`","state":"To do"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":151055,"section":"QLogic SCSI controller","state":"To do"}
@@ -95930,6 +95934,7 @@
 {"doc":"software/kernel/process-model.md#system-v-ipc-keys-and-ids","grade":"named-only","row":155462,"section":"System V IPC keys and ids","state":"To do"}
 {"doc":"","grade":"named-only","row":155467,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":155486,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":155495,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":155598,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":155629,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":155635,"section":"","state":"To do"}
@@ -96482,6 +96487,7 @@
 {"doc":"software/kernel/process-model.md#system-v-ipc-keys-and-ids","grade":"named-only","row":161280,"section":"System V IPC keys and ids","state":"To do"}
 {"doc":"","grade":"named-only","row":161285,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":161304,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":161313,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":161416,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":161447,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":161453,"section":"","state":"To do"}
@@ -97091,6 +97097,7 @@
 {"doc":"","grade":"named-only","row":170616,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":170673,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":170692,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":170701,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":170804,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":170835,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":170841,"section":"","state":"To do"}
@@ -97641,6 +97648,7 @@
 {"doc":"","grade":"named-only","row":176385,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":176442,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":176461,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":176470,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":176573,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":176604,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":176610,"section":"","state":"To do"}
@@ -100366,7 +100374,7 @@
 {"doc":"software/kernel/y2038-signed-time-hits.tsv","grade":"named-only","row":194135,"section":"","state":"To do"}
 {"doc":"software/kernel/y2038-signed-time-hits.tsv","grade":"named-only","row":194139,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":194176,"section":"How a program is started","state":"To do"}
-{"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#ip27-kernel-hub-level-dispatch-bridge-re-post-thread-wake-and-preemption","grade":"named-only","row":194177,"section":"IP27 kernel: hub level dispatch, Bridge re-post, thread wake and preemption","state":"To do"}
+{"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":194177,"section":"Error and interrupt inputs","state":"To do"}
 {"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#first-level-dispatch-vec_int-intr-intpend0","grade":"named-only","row":194178,"section":"First-level dispatch (`VEC_int`, `intr`, `intpend0`)","state":"To do"}
 {"doc":"software/kernel/module-interfaces.md#rules-for-interrupt-context-stacks-and-preemption","grade":"named-only","row":194179,"section":"Rules for interrupt context, stacks and preemption","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"located","row":194180,"section":"Readings: `6.5.30/unix.IP27`","state":"Partial"}
@@ -111403,7 +111411,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":207652,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/syssgi.md#test-and-stub-selectors","grade":"named-only","row":207655,"section":"Test and stub selectors","state":"To do"}
 {"doc":"software/kernel/driver-ioctls.md#scsi-host-adapter","grade":"named-only","row":207658,"section":"SCSI host adapter","state":"To do"}
-{"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#ip27-kernel-hub-level-dispatch-bridge-re-post-thread-wake-and-preemption","grade":"named-only","row":207661,"section":"IP27 kernel: hub level dispatch, Bridge re-post, thread wake and preemption","state":"To do"}
+{"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":207661,"section":"Error and interrupt inputs","state":"To do"}
 {"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#first-level-dispatch-vec_int-intr-intpend0","grade":"named-only","row":207662,"section":"First-level dispatch (`VEC_int`, `intr`, `intpend0`)","state":"To do"}
 {"doc":"software/kernel/module-interfaces.md#rules-for-interrupt-context-stacks-and-preemption","grade":"named-only","row":207663,"section":"Rules for interrupt context, stacks and preemption","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.30-unix.IP30.md#readings-6530unixip30","grade":"located","row":207664,"section":"Readings: `6.5.30/unix.IP30`","state":"Partial"}
@@ -121841,7 +121849,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":220739,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/syssgi.md#test-and-stub-selectors","grade":"named-only","row":220742,"section":"Test and stub selectors","state":"To do"}
 {"doc":"software/kernel/driver-ioctls.md#scsi-host-adapter","grade":"named-only","row":220745,"section":"SCSI host adapter","state":"To do"}
-{"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#ip27-kernel-hub-level-dispatch-bridge-re-post-thread-wake-and-preemption","grade":"named-only","row":220748,"section":"IP27 kernel: hub level dispatch, Bridge re-post, thread wake and preemption","state":"To do"}
+{"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":220748,"section":"Error and interrupt inputs","state":"To do"}
 {"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#first-level-dispatch-vec_int-intr-intpend0","grade":"named-only","row":220749,"section":"First-level dispatch (`VEC_int`, `intr`, `intpend0`)","state":"To do"}
 {"doc":"software/kernel/module-interfaces.md#rules-for-interrupt-context-stacks-and-preemption","grade":"named-only","row":220750,"section":"Rules for interrupt context, stacks and preemption","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":220751,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
@@ -137512,7 +137520,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":242203,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":242239,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":242267,"section":"","state":"To do"}
-{"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#ip27-kernel-hub-level-dispatch-bridge-re-post-thread-wake-and-preemption","grade":"named-only","row":242269,"section":"IP27 kernel: hub level dispatch, Bridge re-post, thread wake and preemption","state":"To do"}
+{"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":242269,"section":"Error and interrupt inputs","state":"To do"}
 {"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#first-level-dispatch-vec_int-intr-intpend0","grade":"named-only","row":242270,"section":"First-level dispatch (`VEC_int`, `intr`, `intpend0`)","state":"To do"}
 {"doc":"software/kernel/module-interfaces.md#rules-for-interrupt-context-stacks-and-preemption","grade":"named-only","row":242271,"section":"Rules for interrupt context, stacks and preemption","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"located","row":242272,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Partial"}
@@ -151139,7 +151147,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":261901,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":261937,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":261965,"section":"","state":"To do"}
-{"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#ip27-kernel-hub-level-dispatch-bridge-re-post-thread-wake-and-preemption","grade":"named-only","row":261967,"section":"IP27 kernel: hub level dispatch, Bridge re-post, thread wake and preemption","state":"To do"}
+{"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":261967,"section":"Error and interrupt inputs","state":"To do"}
 {"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#first-level-dispatch-vec_int-intr-intpend0","grade":"named-only","row":261968,"section":"First-level dispatch (`VEC_int`, `intr`, `intpend0`)","state":"To do"}
 {"doc":"software/kernel/module-interfaces.md#rules-for-interrupt-context-stacks-and-preemption","grade":"named-only","row":261969,"section":"Rules for interrupt context, stacks and preemption","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"located","row":261970,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Partial"}
@@ -162588,7 +162596,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279240,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279276,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":279304,"section":"","state":"To do"}
-{"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#ip27-kernel-hub-level-dispatch-bridge-re-post-thread-wake-and-preemption","grade":"named-only","row":279306,"section":"IP27 kernel: hub level dispatch, Bridge re-post, thread wake and preemption","state":"To do"}
+{"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":279306,"section":"Error and interrupt inputs","state":"To do"}
 {"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#first-level-dispatch-vec_int-intr-intpend0","grade":"named-only","row":279307,"section":"First-level dispatch (`VEC_int`, `intr`, `intpend0`)","state":"To do"}
 {"doc":"software/kernel/module-interfaces.md#rules-for-interrupt-context-stacks-and-preemption","grade":"named-only","row":279308,"section":"Rules for interrupt context, stacks and preemption","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":279309,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
@@ -162809,6 +162817,9 @@
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":279586,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":279587,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"named-only","row":279593,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"To do"}
+{"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":279594,"section":"Tiles, subtiles and the MTE","state":"To do"}
+{"doc":"software/video/crime.md#errata-and-workarounds","grade":"named-only","row":279597,"section":"Errata and workarounds","state":"To do"}
+{"doc":"software/video/crime.md#renderer-interface-buffer-and-flow-control","grade":"named-only","row":279599,"section":"Renderer interface buffer and flow control","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":279601,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":279604,"section":"Error and interrupt inputs","state":"To do"}
 {"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":279605,"section":"Error and interrupt inputs","state":"To do"}
@@ -171731,7 +171742,7 @@
 {"doc":"software/kernel/checkpoint-restart.md#hooks-in-the-rest-of-the-kernel","grade":"named-only","row":292864,"section":"Hooks in the rest of the kernel","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#hooks-in-the-rest-of-the-kernel","grade":"named-only","row":292865,"section":"Hooks in the rest of the kernel","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":292866,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"","grade":"named-only","row":292867,"section":"","state":"To do"}
+{"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":292867,"section":"Tiles, subtiles and the MTE","state":"To do"}
 {"doc":"","grade":"named-only","row":292868,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":292869,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":292870,"section":"","state":"To do"}
@@ -174483,7 +174494,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":297331,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":297367,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":297395,"section":"","state":"To do"}
-{"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#ip27-kernel-hub-level-dispatch-bridge-re-post-thread-wake-and-preemption","grade":"named-only","row":297397,"section":"IP27 kernel: hub level dispatch, Bridge re-post, thread wake and preemption","state":"To do"}
+{"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":297397,"section":"Error and interrupt inputs","state":"To do"}
 {"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#first-level-dispatch-vec_int-intr-intpend0","grade":"named-only","row":297398,"section":"First-level dispatch (`VEC_int`, `intr`, `intpend0`)","state":"To do"}
 {"doc":"software/kernel/module-interfaces.md#rules-for-interrupt-context-stacks-and-preemption","grade":"named-only","row":297399,"section":"Rules for interrupt context, stacks and preemption","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"located","row":297400,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Partial"}
@@ -185219,6 +185230,7 @@
 {"doc":"software/userland/userland-abi-and-loader.md#quickstart-and-library-versioning","grade":"named-only","row":323003,"section":"Quickstart and library versioning","state":"To do"}
 {"doc":"formats/klconfig/README.md#memory-and-numa-start-up","grade":"named-only","row":323005,"section":"Memory and NUMA start-up","state":"To do"}
 {"doc":"","grade":"named-only","row":323045,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":323098,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":323102,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":323131,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":323144,"section":"","state":"To do"}
@@ -185263,7 +185275,7 @@
 {"doc":"formats/klconfig/README.md#memory-and-numa-start-up","grade":"named-only","row":323613,"section":"Memory and NUMA start-up","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#the-kernel-debugger","grade":"named-only","row":323712,"section":"The kernel debugger","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#quickstart-and-library-versioning","grade":"named-only","row":323714,"section":"Quickstart and library versioning","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#42-reset-0x0b-e-names-i","grade":"named-only","row":323720,"section":"4.2 RESET (0x0b) (E, names I)","state":"To do"}
+{"doc":"software/video/crime.md#tlbs","grade":"named-only","row":323720,"section":"TLBs","state":"To do"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"named-only","row":323721,"section":"Interrupt connections","state":"To do"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootidbgo","grade":"named-only","row":323723,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/idbg.o`","state":"To do"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":323730,"section":"QLogic SCSI controller","state":"To do"}
@@ -185343,6 +185355,7 @@
 {"doc":"software/kernel/process-model.md#system-v-ipc-keys-and-ids","grade":"named-only","row":328169,"section":"System V IPC keys and ids","state":"To do"}
 {"doc":"","grade":"named-only","row":328174,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":328193,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":328202,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":328305,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":328336,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":328342,"section":"","state":"To do"}
@@ -185901,6 +185914,7 @@
 {"doc":"software/kernel/process-model.md#system-v-ipc-keys-and-ids","grade":"named-only","row":334134,"section":"System V IPC keys and ids","state":"To do"}
 {"doc":"","grade":"named-only","row":334139,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":334158,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":334167,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":334270,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":334301,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":334307,"section":"","state":"To do"}
@@ -186518,6 +186532,7 @@
 {"doc":"","grade":"named-only","row":343673,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":343688,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":343707,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":343716,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":343819,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":343850,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":343856,"section":"","state":"To do"}
@@ -187074,6 +187089,7 @@
 {"doc":"","grade":"named-only","row":349589,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":349604,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":349623,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":349632,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":349735,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":349766,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":349772,"section":"","state":"To do"}
