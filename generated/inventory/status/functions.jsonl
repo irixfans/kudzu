@@ -272,6 +272,7 @@
 {"doc":"","grade":"named-only","row":2062,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":2064,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":2066,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":2072,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":2073,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":2075,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":2077,"section":"","state":"To do"}
@@ -898,6 +899,7 @@
 {"doc":"","grade":"named-only","row":7195,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":7200,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":7203,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":7209,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":7210,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":7212,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":7214,"section":"","state":"To do"}
@@ -3773,7 +3775,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":16655,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":16656,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":16657,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"understood","row":16658,"section":"Bridge register accessors in the IP35 pcibr object","state":"Done"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":16658,"section":"Driver routines","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":16659,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":16660,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"understood","row":16661,"section":"Readings: `6.5.22/unix.IP27`","state":"Done"}
@@ -14750,7 +14752,7 @@
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"located","row":29769,"section":"Readings: `6.5.22/unix.IP30`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"located","row":29770,"section":"Readings: `6.5.22/unix.IP30`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"located","row":29771,"section":"Readings: `6.5.22/unix.IP30`","state":"Partial"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"understood","row":29772,"section":"Bridge register accessors in the IP35 pcibr object","state":"Done"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":29772,"section":"Driver routines","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":29773,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":29774,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pciio.o.md#readings-6522usrcpusysgenip27bootpciioo","grade":"named-only","row":29775,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pciio.o`","state":"To do"}
@@ -25447,7 +25449,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"located","row":42517,"section":"Readings: `6.5.22/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"located","row":42518,"section":"Readings: `6.5.22/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"located","row":42519,"section":"Readings: `6.5.22/unix.IP35`","state":"Partial"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"understood","row":42520,"section":"Bridge register accessors in the IP35 pcibr object","state":"Done"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":42520,"section":"Driver routines","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":42521,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":42522,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pciio.o.md#readings-6522usrcpusysgenip27bootpciioo","grade":"named-only","row":42523,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pciio.o`","state":"To do"}
@@ -55949,7 +55951,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-idbg.o.md#readings-6522usrcpusysgenip27bootidbgo","grade":"named-only","row":83820,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/idbg.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":83848,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":83849,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"located","row":83850,"section":"Bridge register accessors in the IP35 pcibr object","state":"Partial"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":83850,"section":"Driver routines","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":83851,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":83852,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":83853,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -55986,7 +55988,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":83884,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":83885,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":83886,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"understood","row":83887,"section":"Bridge register accessors in the IP35 pcibr object","state":"Done"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":83887,"section":"Driver routines","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":83888,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":83889,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pciio.o.md#readings-6522usrcpusysgenip27bootpciioo","grade":"named-only","row":83890,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pciio.o`","state":"To do"}
@@ -56042,7 +56044,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":83940,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":83941,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":83942,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"located","row":83943,"section":"Bridge register accessors in the IP35 pcibr object","state":"Partial"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":83943,"section":"Driver routines","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":83944,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":83945,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pciio.o.md#readings-6522usrcpusysgenip27bootpciioo","grade":"named-only","row":83946,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pciio.o`","state":"To do"}
@@ -68245,7 +68247,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":101212,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":101238,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":101239,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"located","row":101240,"section":"Bridge register accessors in the IP35 pcibr object","state":"Partial"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":101240,"section":"Driver routines","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":101241,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":101242,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":101243,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -68282,7 +68284,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":101274,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":101275,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":101276,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"understood","row":101277,"section":"Bridge register accessors in the IP35 pcibr object","state":"Done"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":101277,"section":"Driver routines","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":101278,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":101279,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pciio.o.md#readings-6522usrcpusysgenip27bootpciioo","grade":"named-only","row":101280,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pciio.o`","state":"To do"}
@@ -91355,7 +91357,7 @@
 {"doc":"software/kernel/page-migration.md#the-partition-layer","grade":"named-only","row":133672,"section":"The partition layer","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip35bootpcibro","grade":"located","row":133698,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":133699,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"located","row":133700,"section":"Bridge register accessors in the IP35 pcibr object","state":"Partial"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":133700,"section":"Driver routines","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":133701,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":133702,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":133703,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -91393,7 +91395,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":133735,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":133736,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":133737,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"understood","row":133738,"section":"Bridge register accessors in the IP35 pcibr object","state":"Done"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":133738,"section":"Driver routines","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":133739,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":133740,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pciio.o.md#readings-6522usrcpusysgenip27bootpciioo","grade":"named-only","row":133741,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pciio.o`","state":"To do"}
@@ -91446,7 +91448,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":133788,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":133789,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":133790,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"located","row":133791,"section":"Bridge register accessors in the IP35 pcibr object","state":"Partial"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":133791,"section":"Driver routines","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":133792,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":133793,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pciio.o.md#readings-6522usrcpusysgenip27bootpciioo","grade":"named-only","row":133794,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pciio.o`","state":"To do"}
@@ -91507,8 +91509,8 @@
 {"doc":"software/kernel/ip35/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip35bootpcibro","grade":"located","row":133849,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip35bootpcibro","grade":"located","row":133850,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip35-pci-bridge.md#error-interrupt-slot-attach-and-mappings","grade":"named-only","row":133851,"section":"Error interrupt, slot attach and mappings","state":"To do"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"understood","row":133852,"section":"Bridge register accessors in the IP35 pcibr object","state":"Done"}
-{"doc":"software/kernel/ip35/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip35bootpcibro","grade":"located","row":133853,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/pcibr.o`","state":"Partial"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":133852,"section":"Driver routines","state":"Done"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":133853,"section":"Driver routines","state":"Done"}
 {"doc":"software/kernel/ip35/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip35bootpcibro","grade":"located","row":133854,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip35bootpcibro","grade":"located","row":133855,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":133856,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
@@ -96176,6 +96178,7 @@
 {"doc":"","grade":"named-only","row":157247,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":157252,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":157255,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":157261,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":157262,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":157264,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":157266,"section":"","state":"To do"}
@@ -96787,6 +96790,7 @@
 {"doc":"","grade":"named-only","row":166685,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166690,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166693,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":166699,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166700,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166702,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166704,"section":"","state":"To do"}
@@ -97339,6 +97343,7 @@
 {"doc":"","grade":"named-only","row":172455,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":172460,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":172463,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":172469,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":172470,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":172472,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":172474,"section":"","state":"To do"}
@@ -98647,6 +98652,7 @@
 {"doc":"","grade":"named-only","row":181081,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":181083,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":181085,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":181091,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":181092,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":181094,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":181096,"section":"","state":"To do"}
@@ -99272,6 +99278,7 @@
 {"doc":"","grade":"named-only","row":186247,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":186252,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":186255,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":186261,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":186262,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":186264,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":186266,"section":"","state":"To do"}
@@ -102168,7 +102175,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"located","row":195989,"section":"Readings: `6.5.30/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"located","row":195990,"section":"Readings: `6.5.30/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"located","row":195991,"section":"Readings: `6.5.30/unix.IP27`","state":"Partial"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"understood","row":195992,"section":"Bridge register accessors in the IP35 pcibr object","state":"Done"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":195992,"section":"Driver routines","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":195993,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":195994,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip27-kernel-io.md#node-driver-control-calls","grade":"understood","row":195995,"section":"Node driver control calls","state":"Done"}
@@ -112617,7 +112624,7 @@
 {"doc":"software/kernel/ip30/readings/6.5.30-unix.IP30.md#readings-6530unixip30","grade":"located","row":208898,"section":"Readings: `6.5.30/unix.IP30`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.30-unix.IP30.md#readings-6530unixip30","grade":"located","row":208899,"section":"Readings: `6.5.30/unix.IP30`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.30-unix.IP30.md#readings-6530unixip30","grade":"located","row":208900,"section":"Readings: `6.5.30/unix.IP30`","state":"Partial"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"understood","row":208901,"section":"Bridge register accessors in the IP35 pcibr object","state":"Done"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":208901,"section":"Driver routines","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":208902,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":208903,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"understood","row":208904,"section":"IOC3 serial ports: the `ioc3` driver","state":"Done"}
@@ -123591,7 +123598,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":222541,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":222542,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":222543,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"understood","row":222544,"section":"Bridge register accessors in the IP35 pcibr object","state":"Done"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":222544,"section":"Driver routines","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":222545,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":222546,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pciio.o.md#readings-6522usrcpusysgenip27bootpciioo","grade":"named-only","row":222547,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pciio.o`","state":"To do"}
@@ -143773,7 +143780,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-idbg.o.md#readings-6522usrcpusysgenip27bootidbgo","grade":"named-only","row":249906,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/idbg.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":249934,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":249935,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"located","row":249936,"section":"Bridge register accessors in the IP35 pcibr object","state":"Partial"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":249936,"section":"Driver routines","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":249937,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":249938,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":249939,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -143810,7 +143817,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":249970,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":249971,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":249972,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"understood","row":249973,"section":"Bridge register accessors in the IP35 pcibr object","state":"Done"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":249973,"section":"Driver routines","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":249974,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":249975,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pciio.o.md#readings-6522usrcpusysgenip27bootpciioo","grade":"named-only","row":249976,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pciio.o`","state":"To do"}
@@ -143866,7 +143873,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":250026,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":250027,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":250028,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"located","row":250029,"section":"Bridge register accessors in the IP35 pcibr object","state":"Partial"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":250029,"section":"Driver routines","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":250030,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":250031,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pciio.o.md#readings-6522usrcpusysgenip27bootpciioo","grade":"named-only","row":250032,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pciio.o`","state":"To do"}
@@ -156148,7 +156155,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":268261,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":268287,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":268288,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"located","row":268289,"section":"Bridge register accessors in the IP35 pcibr object","state":"Partial"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":268289,"section":"Driver routines","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":268290,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":268291,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":268292,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -156185,7 +156192,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":268323,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":268324,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":268325,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"understood","row":268326,"section":"Bridge register accessors in the IP35 pcibr object","state":"Done"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":268326,"section":"Driver routines","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":268327,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":268328,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pciio.o.md#readings-6522usrcpusysgenip27bootpciioo","grade":"named-only","row":268329,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pciio.o`","state":"To do"}
@@ -180660,7 +180667,7 @@
 {"doc":"software/kernel/page-migration.md#the-partition-layer","grade":"named-only","row":304879,"section":"The partition layer","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip35bootpcibro","grade":"located","row":304905,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":304906,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"located","row":304907,"section":"Bridge register accessors in the IP35 pcibr object","state":"Partial"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":304907,"section":"Driver routines","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":304908,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":304909,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":304910,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -180698,7 +180705,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":304942,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":304943,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":304944,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"understood","row":304945,"section":"Bridge register accessors in the IP35 pcibr object","state":"Done"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":304945,"section":"Driver routines","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":304946,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":304947,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pciio.o.md#readings-6522usrcpusysgenip27bootpciioo","grade":"named-only","row":304948,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pciio.o`","state":"To do"}
@@ -180751,7 +180758,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":304995,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":304996,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":304997,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"located","row":304998,"section":"Bridge register accessors in the IP35 pcibr object","state":"Partial"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":304998,"section":"Driver routines","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":304999,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":305000,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pciio.o.md#readings-6522usrcpusysgenip27bootpciioo","grade":"named-only","row":305001,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pciio.o`","state":"To do"}
@@ -180766,7 +180773,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":305010,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#heart-bridge-gio-bridge-and-cache-error-routines","grade":"understood","row":305011,"section":"Heart, Bridge, GIO bridge and cache-error routines","state":"Done"}
 {"doc":"software/kernel/ip35/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip35bootpcibro","grade":"located","row":305012,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/pcibr.o`","state":"Partial"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"understood","row":305013,"section":"Bridge register accessors in the IP35 pcibr object","state":"Done"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#error-interrupt","grade":"understood","row":305013,"section":"Error interrupt","state":"Done"}
 {"doc":"software/kernel/ip35/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip35bootpcibro","grade":"located","row":305014,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":305015,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pciio.o.md#readings-6522usrcpusysgenip27bootpciioo","grade":"named-only","row":305016,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pciio.o`","state":"To do"}
@@ -180812,8 +180819,8 @@
 {"doc":"software/kernel/ip35/readings/6.5.30-pcibr.o.md#readings-6530usrcpusysgenip35bootpcibro","grade":"located","row":305056,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.30-pcibr.o.md#readings-6530usrcpusysgenip35bootpcibro","grade":"located","row":305057,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip35-pci-bridge.md#error-interrupt-slot-attach-and-mappings","grade":"named-only","row":305058,"section":"Error interrupt, slot attach and mappings","state":"To do"}
-{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"understood","row":305059,"section":"Bridge register accessors in the IP35 pcibr object","state":"Done"}
-{"doc":"software/kernel/ip35/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip35bootpcibro","grade":"located","row":305060,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/pcibr.o`","state":"Partial"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":305059,"section":"Driver routines","state":"Done"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#driver-routines","grade":"understood","row":305060,"section":"Driver routines","state":"Done"}
 {"doc":"software/kernel/ip35/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip35bootpcibro","grade":"located","row":305061,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip35bootpcibro","grade":"located","row":305062,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":305063,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
@@ -185610,6 +185617,7 @@
 {"doc":"","grade":"named-only","row":329954,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329959,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329962,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":329968,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329969,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329971,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329973,"section":"","state":"To do"}
@@ -186229,6 +186237,7 @@
 {"doc":"","grade":"named-only","row":339553,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":339558,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":339561,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":339567,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":339568,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":339570,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":339572,"section":"","state":"To do"}
@@ -186787,6 +186796,7 @@
 {"doc":"","grade":"named-only","row":345470,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":345475,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":345478,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":345484,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":345485,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":345487,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":345489,"section":"","state":"To do"}

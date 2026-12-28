@@ -6,10 +6,10 @@
       "done": 0,
       "grades": {
         "located": 0,
-        "named-only": 543,
+        "named-only": 544,
         "no-software-dependency": 0,
         "understood": 0,
-        "undocumented": 4267
+        "undocumented": 4266
       },
       "multi_unit": 29,
       "out_of_scope": 0,
@@ -81,10 +81,10 @@
       "done": 0,
       "grades": {
         "located": 0,
-        "named-only": 540,
+        "named-only": 541,
         "no-software-dependency": 0,
         "understood": 0,
-        "undocumented": 4478
+        "undocumented": 4477
       },
       "multi_unit": 27,
       "out_of_scope": 0,
@@ -35791,18 +35791,18 @@
     },
     {
       "address_unknown": 0,
-      "done": 8,
+      "done": 10,
       "grades": {
-        "located": 168,
+        "located": 166,
         "named-only": 83,
         "no-software-dependency": 0,
-        "understood": 8,
+        "understood": 10,
         "undocumented": 0
       },
       "multi_unit": 0,
       "out_of_scope": 0,
-      "partial": 168,
-      "pct_done": "3.1",
+      "partial": 166,
+      "pct_done": "3.9",
       "pct_mentioned": "100.0",
       "pct_partial_or_done": "68.0",
       "reused": 0,
@@ -35811,7 +35811,7 @@
       "table": "functions in 6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o",
       "templated": 162,
       "to_do": 83,
-      "understood_distinct": 8,
+      "understood_distinct": 10,
       "understood_with_open": 0
     },
     {
@@ -55316,18 +55316,18 @@
     },
     {
       "address_unknown": 0,
-      "done": 8,
+      "done": 9,
       "grades": {
-        "located": 166,
+        "located": 165,
         "named-only": 85,
         "no-software-dependency": 0,
-        "understood": 8,
+        "understood": 9,
         "undocumented": 0
       },
       "multi_unit": 0,
       "out_of_scope": 0,
-      "partial": 166,
-      "pct_done": "3.1",
+      "partial": 165,
+      "pct_done": "3.5",
       "pct_mentioned": "100.0",
       "pct_partial_or_done": "67.2",
       "reused": 0,
@@ -55336,7 +55336,7 @@
       "table": "functions in 6.5.22/usr/cpu/sysgen/IP30boot/pcibr.o",
       "templated": 161,
       "to_do": 85,
-      "understood_distinct": 8,
+      "understood_distinct": 9,
       "understood_with_open": 0
     },
     {
@@ -90016,28 +90016,28 @@
     },
     {
       "address_unknown": 0,
-      "done": 44,
+      "done": 47,
       "grades": {
-        "located": 170,
+        "located": 167,
         "named-only": 51,
         "no-software-dependency": 0,
-        "understood": 44,
+        "understood": 47,
         "undocumented": 0
       },
       "multi_unit": 0,
       "out_of_scope": 0,
-      "partial": 170,
-      "pct_done": "16.6",
+      "partial": 167,
+      "pct_done": "17.7",
       "pct_mentioned": "100.0",
       "pct_partial_or_done": "80.8",
       "reused": 0,
       "rows": 265,
       "shared_address": 0,
       "table": "functions in 6.5.22/usr/cpu/sysgen/IP35boot/pcibr.o",
-      "templated": 166,
+      "templated": 165,
       "to_do": 51,
-      "understood_distinct": 44,
-      "understood_with_open": 35
+      "understood_distinct": 47,
+      "understood_with_open": 34
     },
     {
       "address_unknown": 0,
@@ -97420,10 +97420,10 @@
       "done": 0,
       "grades": {
         "located": 0,
-        "named-only": 540,
+        "named-only": 541,
         "no-software-dependency": 0,
         "understood": 0,
-        "undocumented": 4478
+        "undocumented": 4477
       },
       "multi_unit": 27,
       "out_of_scope": 0,
@@ -97695,10 +97695,10 @@
       "done": 0,
       "grades": {
         "located": 0,
-        "named-only": 542,
+        "named-only": 543,
         "no-software-dependency": 0,
         "understood": 0,
-        "undocumented": 4517
+        "undocumented": 4516
       },
       "multi_unit": 20,
       "out_of_scope": 0,
@@ -97745,10 +97745,10 @@
       "done": 0,
       "grades": {
         "located": 1,
-        "named-only": 541,
+        "named-only": 542,
         "no-software-dependency": 0,
         "understood": 0,
-        "undocumented": 4517
+        "undocumented": 4516
       },
       "multi_unit": 20,
       "out_of_scope": 0,
@@ -98213,10 +98213,10 @@
       "done": 0,
       "grades": {
         "located": 0,
-        "named-only": 549,
+        "named-only": 550,
         "no-software-dependency": 0,
         "understood": 0,
-        "undocumented": 4408
+        "undocumented": 4407
       },
       "multi_unit": 29,
       "out_of_scope": 0,
@@ -98288,10 +98288,10 @@
       "done": 0,
       "grades": {
         "located": 0,
-        "named-only": 546,
+        "named-only": 547,
         "no-software-dependency": 0,
         "understood": 0,
-        "undocumented": 4619
+        "undocumented": 4618
       },
       "multi_unit": 27,
       "out_of_scope": 0,
@@ -114871,18 +114871,18 @@
     },
     {
       "address_unknown": 0,
-      "done": 8,
+      "done": 10,
       "grades": {
-        "located": 168,
+        "located": 166,
         "named-only": 83,
         "no-software-dependency": 0,
-        "understood": 8,
+        "understood": 10,
         "undocumented": 0
       },
       "multi_unit": 0,
       "out_of_scope": 0,
-      "partial": 168,
-      "pct_done": "3.1",
+      "partial": 166,
+      "pct_done": "3.9",
       "pct_mentioned": "100.0",
       "pct_partial_or_done": "68.0",
       "reused": 0,
@@ -114891,7 +114891,7 @@
       "table": "functions in 6.5.30/usr/cpu/sysgen/IP27boot/pcibr.o",
       "templated": 162,
       "to_do": 83,
-      "understood_distinct": 8,
+      "understood_distinct": 10,
       "understood_with_open": 0
     },
     {
@@ -134846,18 +134846,18 @@
     },
     {
       "address_unknown": 0,
-      "done": 8,
+      "done": 9,
       "grades": {
-        "located": 166,
+        "located": 165,
         "named-only": 85,
         "no-software-dependency": 0,
-        "understood": 8,
+        "understood": 9,
         "undocumented": 0
       },
       "multi_unit": 0,
       "out_of_scope": 0,
-      "partial": 166,
-      "pct_done": "3.1",
+      "partial": 165,
+      "pct_done": "3.5",
       "pct_mentioned": "100.0",
       "pct_partial_or_done": "67.2",
       "reused": 0,
@@ -134866,7 +134866,7 @@
       "table": "functions in 6.5.30/usr/cpu/sysgen/IP30boot/pcibr.o",
       "templated": 161,
       "to_do": 85,
-      "understood_distinct": 8,
+      "understood_distinct": 9,
       "understood_with_open": 0
     },
     {
@@ -174371,28 +174371,28 @@
     },
     {
       "address_unknown": 0,
-      "done": 44,
+      "done": 47,
       "grades": {
-        "located": 170,
+        "located": 167,
         "named-only": 51,
         "no-software-dependency": 0,
-        "understood": 44,
+        "understood": 47,
         "undocumented": 0
       },
       "multi_unit": 0,
       "out_of_scope": 0,
-      "partial": 170,
-      "pct_done": "16.6",
+      "partial": 167,
+      "pct_done": "17.7",
       "pct_mentioned": "100.0",
       "pct_partial_or_done": "80.8",
       "reused": 0,
       "rows": 265,
       "shared_address": 0,
       "table": "functions in 6.5.30/usr/cpu/sysgen/IP35boot/pcibr.o",
-      "templated": 166,
+      "templated": 165,
       "to_do": 51,
-      "understood_distinct": 44,
-      "understood_with_open": 35
+      "understood_distinct": 47,
+      "understood_with_open": 34
     },
     {
       "address_unknown": 0,
@@ -182462,10 +182462,10 @@
       "done": 0,
       "grades": {
         "located": 0,
-        "named-only": 546,
+        "named-only": 547,
         "no-software-dependency": 0,
         "understood": 0,
-        "undocumented": 4619
+        "undocumented": 4618
       },
       "multi_unit": 27,
       "out_of_scope": 0,
@@ -182737,10 +182737,10 @@
       "done": 0,
       "grades": {
         "located": 0,
-        "named-only": 548,
+        "named-only": 549,
         "no-software-dependency": 0,
         "understood": 0,
-        "undocumented": 4658
+        "undocumented": 4657
       },
       "multi_unit": 20,
       "out_of_scope": 0,
@@ -182787,10 +182787,10 @@
       "done": 0,
       "grades": {
         "located": 1,
-        "named-only": 547,
+        "named-only": 548,
         "no-software-dependency": 0,
         "understood": 0,
-        "undocumented": 4658
+        "undocumented": 4657
       },
       "multi_unit": 20,
       "out_of_scope": 0,
@@ -185194,18 +185194,18 @@
       "audited_real_pct": "100.0",
       "audited_sample": 6,
       "copies": 328262,
-      "copies_done": 3070,
-      "done": 2022,
+      "copies_done": 3082,
+      "done": 2025,
       "grades": {
-        "located": 13219,
-        "named-only": 91872,
+        "located": 13216,
+        "named-only": 91882,
         "no-software-dependency": 0,
-        "understood": 2022,
-        "undocumented": 92312
+        "understood": 2025,
+        "undocumented": 92302
       },
       "multi_unit": 735,
       "out_of_scope": 29507,
-      "partial": 13219,
+      "partial": 13216,
       "pct_done": "1.0",
       "pct_done_copies": "0.9",
       "pct_mentioned": "53.7",
@@ -185214,19 +185214,19 @@
       "rows": 199425,
       "shared_address": 47448,
       "table": "functions",
-      "templated": 27213,
+      "templated": 27211,
       "to_do": 184184,
-      "understood_distinct": 1970,
-      "understood_with_open": 157
+      "understood_distinct": 1973,
+      "understood_with_open": 156
     },
     {
       "done": 1009,
       "grades": {
         "located": 7234,
-        "named-only": 7454,
+        "named-only": 7455,
         "no-software-dependency": 0,
         "understood": 1009,
-        "undocumented": 20199
+        "undocumented": 20198
       },
       "out_of_scope": 14273,
       "partial": 7234,
