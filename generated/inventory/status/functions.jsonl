@@ -9280,7 +9280,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":22364,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":22365,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":22366,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":22367,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":22367,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":22369,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":22370,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":22373,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -9617,7 +9617,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":22849,"section":"","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-numa.a-migr_engine.o.md#readings-6522usrcpusysgenip22bootnumaamigr_engineo","grade":"named-only","row":22852,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/numa.a(migr_engine.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":22853,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":22854,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#what-reads-prid","grade":"named-only","row":22854,"section":"What reads PRId","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":22856,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":22857,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-os.a-syssgi.o.md#readings-6530usrcpusysgenip35bootosasyssgio","grade":"named-only","row":22858,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/os.a(syssgi.o)`","state":"To do"}
@@ -13639,7 +13639,7 @@
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"understood","row":28608,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"understood","row":28609,"section":"Readings: `6.5.22/unix.IP30`","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":28610,"section":"","state":"To do"}
-{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":28611,"section":"Config and the secondary cache","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":28611,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"located","row":28612,"section":"Readings: `6.5.22/unix.IP30`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-heart.o.md#readings-6522usrcpusysgenip30boothearto","grade":"named-only","row":28613,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/heart.o`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"understood","row":28614,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Done"}
@@ -13845,7 +13845,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":28838,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":28839,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":28841,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":28842,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#clock-rate-and-count","grade":"named-only","row":28842,"section":"Clock rate and Count","state":"To do"}
 {"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":28843,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#heart-interrupt-glue-board-revision-and-cache-stubs","grade":"understood","row":28844,"section":"Heart interrupt glue, board revision and cache stubs","state":"Done"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"named-only","row":28845,"section":"Readings: `6.5.22/unix.IP30`","state":"To do"}
@@ -14085,7 +14085,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":29099,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":29100,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":29101,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":29102,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":29102,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":29103,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"named-only","row":29104,"section":"Readings: `6.5.22/unix.IP30`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":29105,"section":"","state":"To do"}
@@ -18493,7 +18493,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":33515,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":33516,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":33517,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":33518,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errata-workarounds","grade":"named-only","row":33518,"section":"Errata workarounds","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":33519,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":33520,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":33521,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -19877,7 +19877,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35113,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35114,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35115,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35116,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":35116,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":35118,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":35119,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"COVERAGE.md#changed-code-routines-read","grade":"named-only","row":35120,"section":"Changed code routines read","state":"To do"}
@@ -20171,7 +20171,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35529,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#1-ip27-automatic-migration-what-numa_migr_default_mode-2-means","grade":"named-only","row":35530,"section":"1. IP27 automatic migration: what `numa_migr_default_mode` 2 means","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35535,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35536,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#what-reads-prid","grade":"named-only","row":35536,"section":"What reads PRId","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"located","row":35538,"section":"Readings: `6.5.22/unix.IP30`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35539,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-os.a-syssgi.o.md#readings-6530usrcpusysgenip35bootosasyssgio","grade":"named-only","row":35540,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/os.a(syssgi.o)`","state":"To do"}
@@ -24053,7 +24053,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":41082,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":41083,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"formats/klconfig/README.md#memory-sizing","grade":"named-only","row":41084,"section":"Memory sizing","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41085,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":41085,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":41086,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":41087,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41088,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -24508,7 +24508,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41547,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41548,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41549,"section":"","state":"To do"}
-{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":41550,"section":"Config and the secondary cache","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":41550,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41551,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"understood","row":41552,"section":"Readings: `6.5.22/unix.IP35`","state":"Done"}
 {"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":41553,"section":"The tick period","state":"To do"}
@@ -29969,7 +29969,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":47449,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":47450,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":47451,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":47452,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errata-workarounds","grade":"named-only","row":47452,"section":"Errata workarounds","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":47453,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":47454,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":47455,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -31392,7 +31392,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":49075,"section":"","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":49076,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":49077,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":49078,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":49078,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":49080,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":49081,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":49084,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -31723,7 +31723,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":49553,"section":"","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-numa.a-migr_engine.o.md#readings-6522usrcpusysgenip22bootnumaamigr_engineo","grade":"named-only","row":49556,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/numa.a(migr_engine.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":49557,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":49558,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#what-reads-prid","grade":"named-only","row":49558,"section":"What reads PRId","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"located","row":49560,"section":"Readings: `6.5.22/unix.IP35`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":49561,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-os.a-syssgi.o.md#readings-6530usrcpusysgenip35bootosasyssgio","grade":"named-only","row":49562,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/os.a(syssgi.o)`","state":"To do"}
@@ -38601,6 +38601,7 @@
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":59773,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":59774,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":59775,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#interrupts","grade":"named-only","row":59780,"section":"Interrupts","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":59783,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":59784,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":59785,"section":"","state":"To do"}
@@ -38633,7 +38634,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":59842,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":59843,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":59844,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":59845,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":59845,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"located","row":59847,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":59848,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":59849,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
@@ -38842,8 +38843,9 @@
 {"doc":"software/kernel/ip22/readings/6.5.22-io.a-ddi.o.md#readings-6522usrcpusysgenip22bootioaddio","grade":"named-only","row":60155,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/io.a(ddi.o)`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":60156,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":60157,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":60158,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":60159,"section":"What the kernel does with the rate","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":60160,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#clock-rate-and-count","grade":"named-only","row":60160,"section":"Clock rate and Count","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"located","row":60161,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":60162,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"located","row":60163,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"Partial"}
@@ -42524,7 +42526,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":65069,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":65070,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65071,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65072,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":65072,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":65074,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":65075,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"COVERAGE.md#changed-code-routines-read","grade":"named-only","row":65076,"section":"Changed code routines read","state":"To do"}
@@ -42834,7 +42836,7 @@
 {"doc":"software/kernel/ip27-spinlock-word-and-cpuset-lock.md#can-the-lock-be-held-across-a-wait-on-another-processor","grade":"named-only","row":65421,"section":"Can the lock be held across a wait on another processor","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":65422,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":65423,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65424,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#what-reads-prid","grade":"named-only","row":65424,"section":"What reads PRId","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-os.a-syssgi.o.md#readings-6522usrcpusysgenip22bootosasyssgio","grade":"located","row":65426,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/os.a(syssgi.o)`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65427,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-os.a-syssgi.o.md#readings-6530usrcpusysgenip35bootosasyssgio","grade":"named-only","row":65428,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/os.a(syssgi.o)`","state":"To do"}
@@ -42897,7 +42899,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":65500,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":65501,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":65502,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65503,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errata-workarounds","grade":"named-only","row":65503,"section":"Errata workarounds","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65504,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65505,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":65506,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -50006,7 +50008,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":76554,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":76555,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"formats/klconfig/README.md#memory-sizing","grade":"named-only","row":76556,"section":"Memory sizing","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":76557,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":76557,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":76558,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":76559,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":76560,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -50563,7 +50565,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":77121,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":77122,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":77123,"section":"","state":"To do"}
-{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":77124,"section":"Config and the secondary cache","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":77124,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":77125,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"located","row":77126,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":77127,"section":"The tick period","state":"To do"}
@@ -55110,7 +55112,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":82794,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":82795,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82796,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82797,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":82797,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":82799,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":82800,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"COVERAGE.md#changed-code-routines-read","grade":"named-only","row":82801,"section":"Changed code routines read","state":"To do"}
@@ -55441,7 +55443,7 @@
 {"doc":"","grade":"named-only","row":83175,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":83176,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":83177,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":83178,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#what-reads-prid","grade":"named-only","row":83178,"section":"What reads PRId","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-os.a-syssgi.o.md#readings-6522usrcpusysgenip27bootosasyssgio","grade":"understood","row":83180,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/os.a(syssgi.o)`","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":83181,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-os.a-syssgi.o.md#readings-6530usrcpusysgenip35bootosasyssgio","grade":"named-only","row":83182,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/os.a(syssgi.o)`","state":"To do"}
@@ -55513,7 +55515,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":83267,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":83268,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":83269,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":83270,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errata-workarounds","grade":"named-only","row":83270,"section":"Errata workarounds","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":83271,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":83272,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":83273,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -63328,7 +63330,7 @@
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"understood","row":95068,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"understood","row":95069,"section":"Readings: `6.5.22/unix.IP30`","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95070,"section":"","state":"To do"}
-{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":95071,"section":"Config and the secondary cache","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":95071,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"located","row":95072,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-heart.o.md#readings-6522usrcpusysgenip30boothearto","grade":"named-only","row":95073,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/heart.o`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"understood","row":95074,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Done"}
@@ -63534,7 +63536,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95298,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":95299,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":95301,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95302,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#clock-rate-and-count","grade":"named-only","row":95302,"section":"Clock rate and Count","state":"To do"}
 {"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":95303,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#heart-interrupt-glue-board-revision-and-cache-stubs","grade":"understood","row":95304,"section":"Heart interrupt glue, board revision and cache stubs","state":"Done"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"named-only","row":95305,"section":"Readings: `6.5.22/unix.IP30`","state":"To do"}
@@ -63774,7 +63776,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95559,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95560,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":95561,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95562,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":95562,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":95563,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"named-only","row":95564,"section":"Readings: `6.5.22/unix.IP30`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95565,"section":"","state":"To do"}
@@ -67493,7 +67495,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":100315,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":100316,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100317,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100318,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":100318,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":100320,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":100321,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"COVERAGE.md#changed-code-routines-read","grade":"named-only","row":100322,"section":"Changed code routines read","state":"To do"}
@@ -67815,7 +67817,7 @@
 {"doc":"software/kernel/ip27-spinlock-word-and-cpuset-lock.md#can-the-lock-be-held-across-a-wait-on-another-processor","grade":"named-only","row":100684,"section":"Can the lock be held across a wait on another processor","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":100685,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":100686,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100687,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#what-reads-prid","grade":"named-only","row":100687,"section":"What reads PRId","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-os.a-syssgi.o.md#readings-6522usrcpusysgenip30bootosasyssgio","grade":"located","row":100689,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/os.a(syssgi.o)`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100690,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-os.a-syssgi.o.md#readings-6530usrcpusysgenip35bootosasyssgio","grade":"named-only","row":100691,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/os.a(syssgi.o)`","state":"To do"}
@@ -67887,7 +67889,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":100776,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":100777,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":100778,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100779,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errata-workarounds","grade":"named-only","row":100779,"section":"Errata workarounds","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100780,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100781,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":100782,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -74331,8 +74333,9 @@
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"understood","row":110904,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"understood","row":110907,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"named-only","row":110908,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"To do"}
-{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":110910,"section":"Config and the secondary cache","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":110910,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":110911,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":110912,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":110917,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":110918,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#what-reads-prid","grade":"named-only","row":110919,"section":"What reads PRId","state":"To do"}
@@ -74412,6 +74415,7 @@
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":111018,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"COVERAGE.md#what-the-moved-gp-slots-name","grade":"named-only","row":111019,"section":"What the moved gp slots name","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":111020,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errors-and-exceptions","grade":"named-only","row":111021,"section":"Errors and exceptions","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":111022,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":111023,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":111024,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
@@ -74419,6 +74423,8 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":111026,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":111028,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":111029,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errors-and-exceptions","grade":"named-only","row":111030,"section":"Errors and exceptions","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errors-and-exceptions","grade":"named-only","row":111031,"section":"Errors and exceptions","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":111032,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"COVERAGE.md#linked-kernels","grade":"named-only","row":111033,"section":"Linked kernels","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111034,"section":"","state":"To do"}
@@ -74485,18 +74491,23 @@
 {"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":111107,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/hwgraph-names.md#ip30-octane","grade":"named-only","row":111108,"section":"IP30 (Octane)","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":111109,"section":"What the binaries show","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111110,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":111110,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"formats/klconfig/README.md#memory-sizing","grade":"named-only","row":111111,"section":"Memory sizing","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":111113,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"named-only","row":111114,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":111115,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":111116,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":111117,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":111118,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":111119,"section":"DMA on a non-coherent O2","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":111121,"section":"DMA on a non-coherent O2","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":111122,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"named-only","row":111124,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"To do"}
 {"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":111125,"section":"Tiles, subtiles and the MTE","state":"To do"}
 {"doc":"software/video/crime.md#errata-and-workarounds","grade":"named-only","row":111128,"section":"Errata and workarounds","state":"To do"}
 {"doc":"software/video/crime.md#renderer-interface-buffer-and-flow-control","grade":"named-only","row":111130,"section":"Renderer interface buffer and flow control","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":111132,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#interrupts","grade":"named-only","row":111134,"section":"Interrupts","state":"To do"}
 {"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":111135,"section":"Error and interrupt inputs","state":"To do"}
 {"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":111136,"section":"Error and interrupt inputs","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":111138,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
@@ -74596,6 +74607,7 @@
 {"doc":"","grade":"named-only","row":111265,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":111266,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":111267,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#interrupts","grade":"named-only","row":111272,"section":"Interrupts","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":111275,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":111276,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":111277,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
@@ -74719,8 +74731,9 @@
 {"doc":"software/kernel/ip22/readings/6.5.22-io.a-ddi.o.md#readings-6522usrcpusysgenip22bootioaddio","grade":"named-only","row":111422,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/io.a(ddi.o)`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":111423,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":111424,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":111425,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":111426,"section":"What the kernel does with the rate","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111427,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#clock-rate-and-count","grade":"named-only","row":111427,"section":"Clock rate and Count","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"understood","row":111428,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111430,"section":"","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"understood","row":111432,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
@@ -74764,9 +74777,12 @@
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"understood","row":111490,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"understood","row":111491,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
 {"doc":"","grade":"named-only","row":111492,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":111493,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":111495,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":111497,"section":"What the binaries show","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111498,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":111499,"section":"DMA on a non-coherent O2","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":111500,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111501,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111502,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":111503,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -76924,6 +76940,7 @@
 {"doc":"software/kernel/numa-text-replication.md#1-ip27-automatic-migration-what-numa_migr_default_mode-2-means","grade":"named-only","row":114095,"section":"1. IP27 automatic migration: what `numa_migr_default_mode` 2 means","state":"To do"}
 {"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"named-only","row":114096,"section":"Every caller of a page mover","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":114097,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":114102,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":114103,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":114104,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":114105,"section":"","state":"To do"}
@@ -78203,8 +78220,9 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":115706,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":115708,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":115709,"section":"When the kernel reads and writes","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":115710,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":115711,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":115713,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":115713,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":115715,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":115716,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"COVERAGE.md#changed-code-routines-read","grade":"named-only","row":115717,"section":"Changed code routines read","state":"To do"}
@@ -78517,7 +78535,7 @@
 {"doc":"software/kernel/ip27-spinlock-word-and-cpuset-lock.md#can-the-lock-be-held-across-a-wait-on-another-processor","grade":"named-only","row":116066,"section":"Can the lock be held across a wait on another processor","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":116067,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":116068,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":116069,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#what-reads-prid","grade":"named-only","row":116069,"section":"What reads PRId","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-os.a-syssgi.o.md#readings-6522usrcpusysgenip32bootosasyssgio","grade":"understood","row":116071,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/os.a(syssgi.o)`","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":116072,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-os.a-syssgi.o.md#readings-6530usrcpusysgenip35bootosasyssgio","grade":"named-only","row":116073,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/os.a(syssgi.o)`","state":"To do"}
@@ -78588,7 +78606,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":116171,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":116172,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":116173,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":116174,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errata-workarounds","grade":"named-only","row":116174,"section":"Errata workarounds","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":116175,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":116176,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":116177,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -85496,7 +85514,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":126585,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":126586,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"formats/klconfig/README.md#memory-sizing","grade":"named-only","row":126587,"section":"Memory sizing","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":126588,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":126588,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":126589,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":126590,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":126591,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -85951,7 +85969,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":127050,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127051,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":127052,"section":"","state":"To do"}
-{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":127053,"section":"Config and the secondary cache","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":127053,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":127054,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"understood","row":127055,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":127056,"section":"The tick period","state":"To do"}
@@ -90558,7 +90576,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":132688,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":132689,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":132690,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":132691,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":132691,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":132693,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":132694,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"COVERAGE.md#changed-code-routines-read","grade":"named-only","row":132695,"section":"Changed code routines read","state":"To do"}
@@ -90883,7 +90901,7 @@
 {"doc":"","grade":"named-only","row":133061,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":133062,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":133063,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":133064,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#what-reads-prid","grade":"named-only","row":133064,"section":"What reads PRId","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-os.a-syssgi.o.md#readings-6522usrcpusysgenip35bootosasyssgio","grade":"understood","row":133066,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/os.a(syssgi.o)`","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":133067,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-os.a-syssgi.o.md#readings-6530usrcpusysgenip35bootosasyssgio","grade":"named-only","row":133068,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/os.a(syssgi.o)`","state":"To do"}
@@ -90955,7 +90973,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":133153,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":133154,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":133155,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":133156,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errata-workarounds","grade":"named-only","row":133156,"section":"Errata workarounds","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":133157,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":133158,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":133159,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -100751,7 +100769,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":194520,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"formats/klconfig/README.md#early-platform-setup","grade":"understood","row":194521,"section":"Early platform setup","state":"Done"}
 {"doc":"formats/klconfig/README.md#memory-sizing","grade":"understood","row":194522,"section":"Memory sizing","state":"Done"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":194523,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":194523,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":194524,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":194525,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":194526,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -101312,7 +101330,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":195091,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195092,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":195093,"section":"","state":"To do"}
-{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":195094,"section":"Config and the secondary cache","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":195094,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":195095,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"located","row":195096,"section":"Readings: `6.5.30/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":195097,"section":"The tick period","state":"To do"}
@@ -106151,7 +106169,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":200023,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":200024,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":200025,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":200026,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errata-workarounds","grade":"named-only","row":200026,"section":"Errata workarounds","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":200027,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":200028,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":200029,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -107650,7 +107668,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201774,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201775,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201776,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201777,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":201777,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":201779,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":201780,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":201783,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -107937,7 +107955,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":202172,"section":"","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-numa.a-migr_engine.o.md#readings-6522usrcpusysgenip22bootnumaamigr_engineo","grade":"named-only","row":202173,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/numa.a(migr_engine.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":202174,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":202175,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#what-reads-prid","grade":"named-only","row":202175,"section":"What reads PRId","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"located","row":202177,"section":"Readings: `6.5.30/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":202178,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-os.a-syssgi.o.md#readings-6530usrcpusysgenip35bootosasyssgio","grade":"named-only","row":202179,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/os.a(syssgi.o)`","state":"To do"}
@@ -111514,7 +111532,7 @@
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"understood","row":207726,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"understood","row":207727,"section":"Readings: `6.5.22/unix.IP30`","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":207728,"section":"","state":"To do"}
-{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":207729,"section":"Config and the secondary cache","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":207729,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.30-unix.IP30.md#readings-6530unixip30","grade":"understood","row":207730,"section":"Readings: `6.5.30/unix.IP30`","state":"Done"}
 {"doc":"software/kernel/ip30/readings/6.5.22-heart.o.md#readings-6522usrcpusysgenip30boothearto","grade":"named-only","row":207731,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/heart.o`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"understood","row":207732,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Done"}
@@ -111721,7 +111739,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":207958,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":207959,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":207961,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":207962,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#clock-rate-and-count","grade":"named-only","row":207962,"section":"Clock rate and Count","state":"To do"}
 {"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":207963,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#heart-interrupt-glue-board-revision-and-cache-stubs","grade":"understood","row":207964,"section":"Heart interrupt glue, board revision and cache stubs","state":"Done"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"named-only","row":207965,"section":"Readings: `6.5.22/unix.IP30`","state":"To do"}
@@ -111961,7 +111979,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":208219,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":208220,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":208221,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":208222,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":208222,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":208223,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"named-only","row":208224,"section":"Readings: `6.5.22/unix.IP30`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":208225,"section":"","state":"To do"}
@@ -116467,7 +116485,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":212828,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":212829,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":212830,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":212831,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errata-workarounds","grade":"named-only","row":212831,"section":"Errata workarounds","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":212832,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":212833,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":212834,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -117896,7 +117914,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214518,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214519,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214520,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214521,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":214521,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":214523,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":214524,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"COVERAGE.md#changed-code-routines-read","grade":"named-only","row":214525,"section":"Changed code routines read","state":"To do"}
@@ -118140,7 +118158,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214849,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214850,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214852,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214853,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#what-reads-prid","grade":"named-only","row":214853,"section":"What reads PRId","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.30-unix.IP30.md#readings-6530unixip30","grade":"located","row":214855,"section":"Readings: `6.5.30/unix.IP30`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214856,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-os.a-syssgi.o.md#readings-6530usrcpusysgenip35bootosasyssgio","grade":"named-only","row":214857,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/os.a(syssgi.o)`","state":"To do"}
@@ -122203,7 +122221,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":221088,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"formats/klconfig/README.md#early-platform-setup","grade":"understood","row":221089,"section":"Early platform setup","state":"Done"}
 {"doc":"formats/klconfig/README.md#memory-sizing","grade":"understood","row":221090,"section":"Memory sizing","state":"Done"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221091,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":221091,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":221092,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":221093,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221094,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -122662,7 +122680,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221557,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221558,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221559,"section":"","state":"To do"}
-{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":221560,"section":"Config and the secondary cache","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":221560,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221561,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"named-only","row":221562,"section":"Readings: `6.5.30/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":221563,"section":"The tick period","state":"To do"}
@@ -128164,7 +128182,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":227805,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":227806,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":227807,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":227808,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errata-workarounds","grade":"named-only","row":227808,"section":"Errata workarounds","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":227809,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":227810,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":227811,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -129633,7 +129651,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":229525,"section":"","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":229526,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":229527,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":229528,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":229528,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":229530,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":229531,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":229534,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -129914,7 +129932,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":229916,"section":"","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-numa.a-migr_engine.o.md#readings-6522usrcpusysgenip22bootnumaamigr_engineo","grade":"named-only","row":229917,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/numa.a(migr_engine.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":229918,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":229919,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#what-reads-prid","grade":"named-only","row":229919,"section":"What reads PRId","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#pcireg_intr_addr_addr_set-in-6530unixip35-at-0xc0000000000b3458","grade":"located","row":229921,"section":"`pcireg_intr_addr_addr_set` in `6.5.30/unix.IP35` at 0xc0000000000b3458","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":229922,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-os.a-syssgi.o.md#readings-6530usrcpusysgenip35bootosasyssgio","grade":"named-only","row":229923,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/os.a(syssgi.o)`","state":"To do"}
@@ -137900,7 +137918,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":242612,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":242613,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"formats/klconfig/README.md#memory-sizing","grade":"named-only","row":242614,"section":"Memory sizing","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":242615,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":242615,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":242616,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":242617,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":242618,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -138461,7 +138479,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":243183,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243184,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":243185,"section":"","state":"To do"}
-{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":243186,"section":"Config and the secondary cache","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":243186,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":243187,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.30-kernel.o.md#silence_all_audio-in-6530usrcpusysgenip27bootkernelo-at-0x1898","grade":"understood","row":243188,"section":"`silence_all_audio` in `6.5.30/usr/cpu/sysgen/IP27boot/kernel.o` at 0x1898","state":"Done"}
 {"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":243189,"section":"The tick period","state":"To do"}
@@ -142945,7 +142963,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":248872,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":248873,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248874,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248875,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":248875,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":248877,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":248878,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"COVERAGE.md#changed-code-routines-read","grade":"named-only","row":248879,"section":"Changed code routines read","state":"To do"}
@@ -143276,7 +143294,7 @@
 {"doc":"","grade":"named-only","row":249254,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":249255,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":249256,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":249257,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#what-reads-prid","grade":"named-only","row":249257,"section":"What reads PRId","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.30-os.a-syssgi.o.md#readings-6530usrcpusysgenip27bootosasyssgio","grade":"located","row":249259,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP27boot/os.a(syssgi.o)`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":249260,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-os.a-syssgi.o.md#readings-6530usrcpusysgenip35bootosasyssgio","grade":"named-only","row":249261,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/os.a(syssgi.o)`","state":"To do"}
@@ -143348,7 +143366,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":249346,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":249347,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":249348,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":249349,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errata-workarounds","grade":"named-only","row":249349,"section":"Errata workarounds","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":249350,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":249351,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":249352,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -151253,7 +151271,7 @@
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"understood","row":262032,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"understood","row":262033,"section":"Readings: `6.5.22/unix.IP30`","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262034,"section":"","state":"To do"}
-{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":262035,"section":"Config and the secondary cache","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":262035,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"located","row":262036,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-heart.o.md#readings-6522usrcpusysgenip30boothearto","grade":"named-only","row":262037,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/heart.o`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"understood","row":262038,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Done"}
@@ -151460,7 +151478,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262264,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":262265,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":262267,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262268,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#clock-rate-and-count","grade":"named-only","row":262268,"section":"Clock rate and Count","state":"To do"}
 {"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":262269,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#heart-interrupt-glue-board-revision-and-cache-stubs","grade":"understood","row":262270,"section":"Heart interrupt glue, board revision and cache stubs","state":"Done"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"named-only","row":262271,"section":"Readings: `6.5.22/unix.IP30`","state":"To do"}
@@ -151700,7 +151718,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262525,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262526,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":262527,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262528,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":262528,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":262529,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"named-only","row":262530,"section":"Readings: `6.5.22/unix.IP30`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262531,"section":"","state":"To do"}
@@ -155407,7 +155425,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":267356,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":267357,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267358,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267359,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":267359,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":267361,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":267362,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"COVERAGE.md#changed-code-routines-read","grade":"named-only","row":267363,"section":"Changed code routines read","state":"To do"}
@@ -155729,7 +155747,7 @@
 {"doc":"software/kernel/ip27-spinlock-word-and-cpuset-lock.md#can-the-lock-be-held-across-a-wait-on-another-processor","grade":"named-only","row":267726,"section":"Can the lock be held across a wait on another processor","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":267727,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":267728,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267729,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#what-reads-prid","grade":"named-only","row":267729,"section":"What reads PRId","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.30-os.a-syssgi.o.md#readings-6530usrcpusysgenip30bootosasyssgio","grade":"located","row":267731,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP30boot/os.a(syssgi.o)`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267732,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-os.a-syssgi.o.md#readings-6530usrcpusysgenip35bootosasyssgio","grade":"named-only","row":267733,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/os.a(syssgi.o)`","state":"To do"}
@@ -155801,7 +155819,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":267818,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":267819,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":267820,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267821,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errata-workarounds","grade":"named-only","row":267821,"section":"Errata workarounds","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267822,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267823,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":267824,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -162697,8 +162715,9 @@
 {"doc":"software/kernel/ip32/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip32bootkernelo","grade":"understood","row":279373,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"understood","row":279376,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"named-only","row":279377,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"To do"}
-{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":279379,"section":"Config and the secondary cache","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":279379,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":279380,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":279381,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":279386,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":279387,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#what-reads-prid","grade":"named-only","row":279388,"section":"What reads PRId","state":"To do"}
@@ -162778,6 +162797,7 @@
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":279487,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"COVERAGE.md#what-the-moved-gp-slots-name","grade":"named-only","row":279488,"section":"What the moved gp slots name","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":279489,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errors-and-exceptions","grade":"named-only","row":279490,"section":"Errors and exceptions","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":279491,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":279492,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":279493,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
@@ -162785,6 +162805,8 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":279495,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":279497,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":279498,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errors-and-exceptions","grade":"named-only","row":279499,"section":"Errors and exceptions","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errors-and-exceptions","grade":"named-only","row":279500,"section":"Errors and exceptions","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip32bootkernelo","grade":"located","row":279501,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"COVERAGE.md#linked-kernels","grade":"named-only","row":279502,"section":"Linked kernels","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279503,"section":"","state":"To do"}
@@ -162851,18 +162873,23 @@
 {"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":279576,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/hwgraph-names.md#ip30-octane","grade":"named-only","row":279577,"section":"IP30 (Octane)","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":279578,"section":"What the binaries show","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279579,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":279579,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"formats/klconfig/README.md#memory-sizing","grade":"named-only","row":279580,"section":"Memory sizing","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":279582,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"named-only","row":279583,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip32bootkernelo","grade":"located","row":279584,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":279585,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":279586,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":279587,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":279588,"section":"DMA on a non-coherent O2","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":279590,"section":"DMA on a non-coherent O2","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":279591,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"named-only","row":279593,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"To do"}
 {"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":279594,"section":"Tiles, subtiles and the MTE","state":"To do"}
 {"doc":"software/video/crime.md#errata-and-workarounds","grade":"named-only","row":279597,"section":"Errata and workarounds","state":"To do"}
 {"doc":"software/video/crime.md#renderer-interface-buffer-and-flow-control","grade":"named-only","row":279599,"section":"Renderer interface buffer and flow control","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":279601,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#interrupts","grade":"named-only","row":279603,"section":"Interrupts","state":"To do"}
 {"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":279604,"section":"Error and interrupt inputs","state":"To do"}
 {"doc":"software/video/crime.md#error-and-interrupt-inputs","grade":"named-only","row":279605,"section":"Error and interrupt inputs","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":279607,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
@@ -162962,6 +162989,7 @@
 {"doc":"","grade":"named-only","row":279734,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":279735,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":279736,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#interrupts","grade":"named-only","row":279741,"section":"Interrupts","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip32bootkernelo","grade":"located","row":279744,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":279745,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":279746,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
@@ -163085,8 +163113,9 @@
 {"doc":"software/kernel/ip22/readings/6.5.22-io.a-ddi.o.md#readings-6522usrcpusysgenip22bootioaddio","grade":"named-only","row":279891,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/io.a(ddi.o)`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":279892,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":279893,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":279894,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":279895,"section":"What the kernel does with the rate","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279896,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#clock-rate-and-count","grade":"named-only","row":279896,"section":"Clock rate and Count","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"understood","row":279897,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279899,"section":"","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"understood","row":279901,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
@@ -163130,9 +163159,12 @@
 {"doc":"software/kernel/ip32/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip32bootkernelo","grade":"understood","row":279959,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip32/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip32bootkernelo","grade":"understood","row":279960,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
 {"doc":"","grade":"named-only","row":279961,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":279962,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":279964,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":279966,"section":"What the binaries show","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279967,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":279968,"section":"DMA on a non-coherent O2","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":279969,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279970,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279971,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":279972,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -165461,6 +165493,7 @@
 {"doc":"software/kernel/numa-text-replication.md#1-ip27-automatic-migration-what-numa_migr_default_mode-2-means","grade":"named-only","row":282968,"section":"1. IP27 automatic migration: what `numa_migr_default_mode` 2 means","state":"To do"}
 {"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"named-only","row":282969,"section":"Every caller of a page mover","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":282970,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":282975,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":282976,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":282977,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":282978,"section":"","state":"To do"}
@@ -166778,8 +166811,9 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":284624,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":284626,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":284627,"section":"When the kernel reads and writes","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":284628,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284629,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284631,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":284631,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":284633,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":284634,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"COVERAGE.md#changed-code-routines-read","grade":"named-only","row":284635,"section":"Changed code routines read","state":"To do"}
@@ -167092,7 +167126,7 @@
 {"doc":"software/kernel/ip27-spinlock-word-and-cpuset-lock.md#can-the-lock-be-held-across-a-wait-on-another-processor","grade":"named-only","row":284985,"section":"Can the lock be held across a wait on another processor","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":284986,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":284987,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284988,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#what-reads-prid","grade":"named-only","row":284988,"section":"What reads PRId","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.30-os.a-syssgi.o.md#readings-6530usrcpusysgenip32bootosasyssgio","grade":"understood","row":284990,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP32boot/os.a(syssgi.o)`","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284991,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-os.a-syssgi.o.md#readings-6530usrcpusysgenip35bootosasyssgio","grade":"named-only","row":284992,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/os.a(syssgi.o)`","state":"To do"}
@@ -167163,7 +167197,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":285090,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":285091,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":285092,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":285093,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errata-workarounds","grade":"named-only","row":285093,"section":"Errata workarounds","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":285094,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":285095,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":285096,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -174865,7 +174899,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":297737,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":297738,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"formats/klconfig/README.md#memory-sizing","grade":"named-only","row":297739,"section":"Memory sizing","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":297740,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":297740,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":297741,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":297742,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":297743,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -175324,7 +175358,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":298206,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298207,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":298208,"section":"","state":"To do"}
-{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":298209,"section":"Config and the secondary cache","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#irix-6530-on-ip32-how-the-kernel-treats-the-r10000-family","grade":"named-only","row":298209,"section":"IRIX 6.5.30 on IP32: how the kernel treats the R10000 family","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":298210,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip35bootkernelo","grade":"understood","row":298211,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":298212,"section":"The tick period","state":"To do"}
@@ -179874,7 +179908,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":303887,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":303888,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303889,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303890,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#dma-on-a-non-coherent-o2","grade":"named-only","row":303890,"section":"DMA on a non-coherent O2","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":303892,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":303893,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"COVERAGE.md#changed-code-routines-read","grade":"named-only","row":303894,"section":"Changed code routines read","state":"To do"}
@@ -180199,7 +180233,7 @@
 {"doc":"","grade":"named-only","row":304261,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":304262,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":304263,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":304264,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#what-reads-prid","grade":"named-only","row":304264,"section":"What reads PRId","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-os.a-syssgi.o.md#readings-6530usrcpusysgenip35bootosasyssgio","grade":"located","row":304266,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/os.a(syssgi.o)`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":304267,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-os.a-syssgi.o.md#readings-6530usrcpusysgenip35bootosasyssgio","grade":"named-only","row":304268,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/os.a(syssgi.o)`","state":"To do"}
@@ -180271,7 +180305,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":304353,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":304354,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":304355,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":304356,"section":"","state":"To do"}
+{"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#errata-workarounds","grade":"named-only","row":304356,"section":"Errata workarounds","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":304357,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":304358,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":304359,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
