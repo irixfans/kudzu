@@ -118,6 +118,6 @@
 | [crime.md](video/crime.md) | O2 CRIME: identity, interrupts, renderer interface and pixel pipeline | CRIME is the O2's memory controller, interrupt controller and rendering engine. |
 | [dm2-ioctl.md](video/dm2-ioctl.md) | DM2 (XT-DIGVID) kernel driver: the ioctl contract | Status: draft, not independently reviewed. |
 | [dmedia-video-drivers.md](video/dmedia-video-drivers.md) | IRIX software for the DM2 (XT-DIGVID) and DIVO video boards | What the shipped IRIX software for two XIO video options does on the host side: the kernel driver modules, the... |
-| [gbe.md](video/gbe.md) | O2 GBE: two-wire buses, flat-panel timing words and the dual-channel option | The O2 kernel reaches the GBE block through two-wire buses. |
+| [gbe.md](video/gbe.md) | O2 GBE: two-wire buses, flat-panel timing words and the dual-channel option | GBE is the display back end of the O2 (IP32), also called the graphics back end, the O2 display chip or `CRM` in... |
 | [mace-video.md](video/mace-video.md) | O2 MACE video: input and output channels, GBE capture, two-wire bus and timer snapshots | The O2's MACE peripheral chip carries the video input and output channels, and a two-wire bus that the video driver... |
 | [video-format-files.md](video/video-format-files.md) | Video format files: where they sit on the media, what they hold, and what reads them | The SGI graphics boards of IRIX 6.5 take their video timing from files under `/usr/gfx/ucode/`, one directory per... |

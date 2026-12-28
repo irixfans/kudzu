@@ -75,4 +75,3 @@ software/userland/userland-abi-and-loader.md	label-line	1	existing when the chec
 software/userland/userland-libraries-and-isa.md	heading-check-record	1	existing when the check was added
 software/userland/userland-libraries-and-isa.md	label-line	1	existing when the check was added
 software/video/dm2-ioctl.md	heading-check-record	1	existing when the check was added
-software/video/gbe.md	heading-check-record	1	existing when the check was added
