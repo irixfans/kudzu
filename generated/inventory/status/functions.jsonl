@@ -74393,6 +74393,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":111014,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":111015,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111016,"section":"","state":"To do"}
+{"doc":"software/video/mace-video.md#timer-snapshots","grade":"named-only","row":111017,"section":"Timer snapshots","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":111018,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"COVERAGE.md#what-the-moved-gp-slots-name","grade":"named-only","row":111019,"section":"What the moved gp slots name","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":111020,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
@@ -76023,11 +76024,22 @@
 {"doc":"","grade":"named-only","row":112894,"section":"","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":112895,"section":"B. Where it lives","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":112896,"section":"","state":"To do"}
-{"doc":"software/video/mace-video.md#channel-registers","grade":"named-only","row":112905,"section":"Channel registers","state":"To do"}
-{"doc":"software/video/mace-video.md#channel-registers","grade":"named-only","row":112916,"section":"Channel registers","state":"To do"}
+{"doc":"software/video/mace-video.md#errors","grade":"named-only","row":112898,"section":"Errors","state":"To do"}
+{"doc":"software/video/mace-video.md#dma-and-descriptors","grade":"named-only","row":112904,"section":"DMA and descriptors","state":"To do"}
+{"doc":"software/video/mace-video.md#gbe-capture-block","grade":"named-only","row":112905,"section":"GBE capture block","state":"To do"}
+{"doc":"software/video/mace-video.md#interrupts","grade":"named-only","row":112916,"section":"Interrupts","state":"To do"}
+{"doc":"software/video/mace-video.md#errors","grade":"named-only","row":112919,"section":"Errors","state":"To do"}
+{"doc":"software/video/mace-video.md#errors","grade":"named-only","row":112920,"section":"Errors","state":"To do"}
+{"doc":"software/video/mace-video.md#bring-up","grade":"named-only","row":112967,"section":"Bring-up","state":"To do"}
+{"doc":"software/video/mace-video.md#bring-up","grade":"named-only","row":112991,"section":"Bring-up","state":"To do"}
 {"doc":"software/video/mace-video.md#two-wire-bus","grade":"named-only","row":113013,"section":"Two-wire bus","state":"To do"}
+{"doc":"software/video/mace-video.md#interrupts","grade":"named-only","row":113027,"section":"Interrupts","state":"To do"}
+{"doc":"software/video/mace-video.md#gbe-capture-block","grade":"named-only","row":113052,"section":"GBE capture block","state":"To do"}
+{"doc":"software/video/mace-video.md#bring-up","grade":"named-only","row":113055,"section":"Bring-up","state":"To do"}
 {"doc":"software/video/mace-video.md#window-map","grade":"named-only","row":113056,"section":"Window map","state":"To do"}
 {"doc":"software/video/mace-video.md#gbe-capture-block","grade":"named-only","row":113058,"section":"GBE capture block","state":"To do"}
+{"doc":"software/video/mace-video.md#software-expectations","grade":"named-only","row":113059,"section":"Software expectations","state":"To do"}
+{"doc":"software/video/mace-video.md#timing-and-ordering","grade":"named-only","row":113060,"section":"Timing and ordering","state":"To do"}
 {"doc":"","grade":"named-only","row":113062,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":113066,"section":"","state":"To do"}
 {"doc":"software/kernel/process-model.md#loopback-and-per-process-mount-views","grade":"named-only","row":113067,"section":"Loopback and per-process mount views","state":"To do"}
@@ -162728,6 +162740,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":279483,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":279484,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279485,"section":"","state":"To do"}
+{"doc":"software/video/mace-video.md#timer-snapshots","grade":"named-only","row":279486,"section":"Timer snapshots","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":279487,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"COVERAGE.md#what-the-moved-gp-slots-name","grade":"named-only","row":279488,"section":"What the moved gp slots name","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":279489,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
@@ -164433,11 +164446,22 @@
 {"doc":"","grade":"named-only","row":281588,"section":"","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":281589,"section":"B. Where it lives","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":281590,"section":"","state":"To do"}
-{"doc":"software/video/mace-video.md#channel-registers","grade":"named-only","row":281599,"section":"Channel registers","state":"To do"}
-{"doc":"software/video/mace-video.md#channel-registers","grade":"named-only","row":281610,"section":"Channel registers","state":"To do"}
+{"doc":"software/video/mace-video.md#errors","grade":"named-only","row":281592,"section":"Errors","state":"To do"}
+{"doc":"software/video/mace-video.md#dma-and-descriptors","grade":"named-only","row":281598,"section":"DMA and descriptors","state":"To do"}
+{"doc":"software/video/mace-video.md#gbe-capture-block","grade":"named-only","row":281599,"section":"GBE capture block","state":"To do"}
+{"doc":"software/video/mace-video.md#interrupts","grade":"named-only","row":281610,"section":"Interrupts","state":"To do"}
+{"doc":"software/video/mace-video.md#errors","grade":"named-only","row":281613,"section":"Errors","state":"To do"}
+{"doc":"software/video/mace-video.md#errors","grade":"named-only","row":281614,"section":"Errors","state":"To do"}
+{"doc":"software/video/mace-video.md#bring-up","grade":"named-only","row":281661,"section":"Bring-up","state":"To do"}
+{"doc":"software/video/mace-video.md#bring-up","grade":"named-only","row":281685,"section":"Bring-up","state":"To do"}
 {"doc":"software/video/mace-video.md#two-wire-bus","grade":"named-only","row":281707,"section":"Two-wire bus","state":"To do"}
+{"doc":"software/video/mace-video.md#interrupts","grade":"named-only","row":281721,"section":"Interrupts","state":"To do"}
+{"doc":"software/video/mace-video.md#gbe-capture-block","grade":"named-only","row":281746,"section":"GBE capture block","state":"To do"}
+{"doc":"software/video/mace-video.md#bring-up","grade":"named-only","row":281749,"section":"Bring-up","state":"To do"}
 {"doc":"software/video/mace-video.md#window-map","grade":"named-only","row":281750,"section":"Window map","state":"To do"}
 {"doc":"software/video/mace-video.md#gbe-capture-block","grade":"named-only","row":281752,"section":"GBE capture block","state":"To do"}
+{"doc":"software/video/mace-video.md#software-expectations","grade":"named-only","row":281753,"section":"Software expectations","state":"To do"}
+{"doc":"software/video/mace-video.md#timing-and-ordering","grade":"named-only","row":281754,"section":"Timing and ordering","state":"To do"}
 {"doc":"","grade":"named-only","row":281756,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":281760,"section":"","state":"To do"}
 {"doc":"software/kernel/process-model.md#loopback-and-per-process-mount-views","grade":"named-only","row":281761,"section":"Loopback and per-process mount views","state":"To do"}

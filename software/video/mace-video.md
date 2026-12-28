@@ -1,126 +1,216 @@
 # O2 MACE video: input and output channels, GBE capture, two-wire bus and timer snapshots
 
-The O2's MACE peripheral chip carries the video input and output channels, and a two-wire bus that the video driver uses to program video-port chips. The IRIX video driver also keeps a timer snapshot in the MACE timer block and loads a capture block on the GBE. This page records what the driver reaches on those blocks and what the reading could say about each register.
+The O2's MACE peripheral chip carries the video input and output channels, and a two-wire bus that the video driver uses to program video-port chips. The IRIX video driver also keeps a timer snapshot in the MACE timer block and loads a capture block on the GBE. This page records what the IP32 PROM and the video driver reach on those blocks and what they expect of them. It is also looked for as MVP (Multiport Video Processor, the name the driver and `hinv` use: `Video: MVP unit 0`), MACE video ports, the O2 A/V module's host side, O2Cam ("moosecam") capture and Moosehead video.
 
-The register offsets, widths and fields that have a stated width are in the crime repository's reference pages for the `mace_video_in` (input channels), `mace_video` (output channel and window map), `mace_i2c` (two-wire bus), `mace_timer` (timestamp snapshots) and `gbe` (capture block) units; what the driver does with them is listed in [kernel register use](../kernel/hardware-register-use.md#o2-mace-video-and-two-wire-bus). Offsets with no stated width are in the tables below.
+The register maps and the behaviour of the hardware are in the chips repository: [the video page](https://github.com/jamesbraid/chips/blob/main/devices/mace_video_out/mace-video.md), [what IRIX programs on capture](https://github.com/jamesbraid/chips/blob/main/devices/mace_video_in/irix-capture.md), the register pages for [input](https://github.com/jamesbraid/chips/blob/main/devices/mace_video_in/registers.md), [output](https://github.com/jamesbraid/chips/blob/main/devices/mace_video_out/registers.md), [two-wire bus](https://github.com/jamesbraid/chips/blob/main/devices/mace_i2c/README.md) and [timer](https://github.com/jamesbraid/chips/blob/main/devices/mace_timer/README.md), [the PROM's A/V setup](https://github.com/jamesbraid/chips/blob/main/software/firmware/ip32/prom-firmware-video-i2c.md) and [the media modules](https://github.com/jamesbraid/chips/blob/main/platforms/ip32/media-modules.md). The kernel's own register use is listed in [kernel register use](../kernel/hardware-register-use.md#o2-mace-video-and-two-wire-bus).
 
-The reading this page draws on was marked proposed and pending independent evidence review by its author. It has not had that review. Its facts are carried here at the grades below, and nothing on this page clears them for implementation.
-
-A later verification pass compared the page with the IRIX 6.5.30 IP32 video driver object (`usr/cpu/sysgen/IP32boot/mvp.o`), the kernel object (`kernel.o`) and the MACE 2.0 and GBE 1.1 specifications. Where the reading confirmed or corrected a fact, the text says so and gives the address or the PDF page.
-
-Labels follow [AGENTS.md](../../AGENTS.md): established, inferred, unknown. Facts that come only from the MACE 2.0 specification are graded inferred, as in [crime.md](crime.md), because a published document is a hint and not evidence.
+Labels follow [AGENTS.md](../../AGENTS.md): established, inferred, unknown. A fact the IRIX source defines or a shipped binary does is established as software behaviour. Facts that come only from the MACE 2.0 specification (31 May 1996, video chapter 15 July 1996) or the GBE 1.1 specification are graded inferred.
 
 ## Sources
 
-- The shipped IRIX 6.5.30 IP32 video driver object, `mvp.o` (about 168 KB). The reading was made from its instructions and data only. It records text offsets inside that object as locators, and describes routines by role.
-- The MACE 2.0 specification (dated July 1996). The reading cites page numbers (36 and 37 for status, 149 to 151 for the two-wire bus, 181 for the peripheral sub-block map). The verification pass checked them: the numbers are PDF page numbers, and each page says what the reading attributes to it. The channel register map is on PDF page 33, the control register on page 34, the output hardware configuration on pages 53 and 54, the field size on page 45, and the timer snapshot registers on page 148.
-- The GBE 1.1 ASIC specification (18 July 1996), section 3.2.8 (PDF pages 47 and 48), for the capture block.
+- The shipped IRIX 6.5.30 IP32 video driver `mvp.o` (sha256 `214b4dfbf57dcdc0dd7a71ff45ce79ae5ab09f2243076c6338436d9d684c5431`) and `kernel.o`. Addresses below are `mvp.o` text offsets.
+- The IRIX 6.5.7 source: its MVP register header (register fields, addresses, two-wire bit meanings) and its IP32 PROM video initialisation. The six PROM constant sets were found unchanged in a shipped PROM (sha256 `11230c353cb14fcc50ede286df228e169e32fc9e5a2206276ae29c259fafb23c`, image offsets `0x5e090` to `0x5e178`).
+- The MACE 2.0 specification, whose page numbers below are PDF pages, and the GBE 1.1 specification, section 3.2.8 (PDF pages 47 and 48).
 
 ## Window map
 
-Every block except the timer is reached through an uncached pointer that the driver stores in its controller record. The window starts at physical `0x1f100000`. Checked: `mvpreg_init` (`mvp.o` text offset `0xbdb0`) stores `0xbf100000`, `0xbf180000`, `0xbf200000`, `0xb6080000` and `0xbf330000` at record offsets `0xc0` to `0xd0`. The MACE 2.0 primary address map (PDF page 181) puts video input 1, video input 2 and video output at `0x1f100000`, `0x1f180000` and `0x1f200000`, and its peripheral sub-map puts the two-wire bus at `0x1f330000`.
+The driver stores uncached pointers in its controller record (`mvpreg_init`, `0xbdb0`, record offsets `+0xc0` to `+0xd0`). The IRIX source gives the same physical addresses.
 
-| Block | Location | Uncached pointer | Grade |
+| Block | Physical | Driver pointer | Grade |
 |---|---|---|---|
-| Video window | physical `0x1f100000` | `0xbf100000` (input channel 1) | established |
-| Input channel 1 | window offset `0x00000` | `0xbf100000` | established |
-| Input channel 2 | window offset `0x80000` | `0xbf180000` | established |
-| Output channel | window offset `0x100000` | `0xbf200000` | established |
-| GBE capture block | GBE register block offset `0x80000` | `0xb6080000` | established |
-| Two-wire bus | physical `0x1f330000` | `0xbf330000` | established |
-| Timer block | physical `0x1f340000` | `0xbf340000` | established |
-
-The timer block is the MACE count and compare block. Its base is the first word of the driver's initialised data (`mvp.o`, `.data` offset 0), not a controller-record field, and the kernel's own time routine (`update_ust` in `kernel.o`, offset `0x4250`) reads the same address. The MACE 2.0 peripheral sub-map puts the count and compare timers at sub-block 4, offset `0x40000` from `0x1f300000` (PDF page 181), which agrees. The grade of the placement stays inferred, since it rests on the specification.
-
-The register offsets for the channels are from the start of each channel. Input channel 1 and the video window share a base, so their offsets are the same.
+| Input channel 1 | `0x1f100000` | `0xbf100000` | established |
+| Input channel 2 | `0x1f180000` | `0xbf180000` | established |
+| Output channel | `0x1f200000` | `0xbf200000` | established |
+| GBE capture block | `0x16080000` | `0xb6080000` | established |
+| Two-wire bus | `0x1f330000` | `0xbf330000` | established |
+| Timer block | `0x1f340000` | `0xbf340000` | established |
 
 ## Channel registers
 
-Input channels and the output channel share the first five words. Their offsets are from the start of the channel. The grades are inferred, because the routines that write them were read in a workspace and not re-read for the reading.
+All channel registers are 64-bit, big-endian doublewords. The first five are common to input and output.
 
-- **Control, `+0x00`, 64 bits.** The low nine bits hold one DMA enable and eight interrupt enables. The driver writes the whole word from a copy of its last value, changing only those nine bits (checked: `mvptransfer_enablechannel`, text offset `0x17d8`, and `mvptransfer_stop_dma`, `0x87c`, both mask with `0x1ff`). Bit 0 is the DMA enable as the output reading states it. The specification (PDF page 34) lists the enables. For an input channel: bit 1 vertical sync, 2 DMA complete, 3 lost sync, 4 buffer field overflow, 5 horizontal overflow, 6 vertical overflow, 7 FIFO overflow, 8 CRIME memory error, 9 GPIB. For the output channel: bit 1 vertical sync, 2 DMA complete, 3 genlock lost, 4 buffer field overflow, 7 FIFO underflow, 8 CRIME memory error, and bits 5 and 6 unused. The specification gives the control register as ten bits wide for an input channel, so the driver's nine-bit mask leaves bit 9 (GPIB) alone.
-- **Status, `+0x08`, 64 bits, read-only.** Reading it clears the pending interrupt causes, except bit 0 (DMA active) and, on an input channel, bit 10 (sync present), which reflect live state (MACE 2.0 specification, PDF page 36).
-- **Configuration, `+0x10`, 64 bits.** Written at start-up. The driver's layout is not recorded. The specification lists the input layout on PDF page 37 (channel reset, D1 reset, source, precision, error correction, start-of-field count, pixel format, dither, memory mode, interleave) and an output layout on the following pages. Inferred, from the specification alone.
-- **Next descriptor, `+0x18`, 64 bits.** A zero-extended 32-bit physical address of a descriptor block. The driver ORs a flag byte into the word. The specification (PDF page 33) puts the pointer in bits 31:6 and a flag field in bits 2:0, which fits a flag byte ORed into the low bits. Inferred.
-- **Field offset, `+0x20`, 64 bits.** The driver writes the low halfword of a transfer-record word here.
-
-Established, from the start-up routine: the input channel's clip, line-width and alpha words are 64-bit stores at these offsets. Input channel layout:
-
-| Offset | Word | Layout |
+| Offset | Input | Output |
 |---:|---|---|
-| `+0x28` | line width | not recorded |
-| `+0x30` | horizontal clip, odd field | not recorded |
-| `+0x38` | vertical clip, odd field | not recorded |
-| `+0x40` | alpha, odd field | not recorded |
-| `+0x48` | horizontal clip, even field | not recorded |
-| `+0x50` | vertical clip, even field | not recorded |
-| `+0x58` | alpha, even field | not recorded |
+| `+0x00` | control | control |
+| `+0x08` | status, read-only | status, read-only |
+| `+0x10` | configuration | configuration |
+| `+0x18` | next descriptor | next descriptor |
+| `+0x20` | field offset | field offset |
+| `+0x28` | line width | field size |
+| `+0x30` | horizontal clip, odd | horizontal padding, odd |
+| `+0x38` | vertical clip, odd | vertical padding, odd |
+| `+0x40` | alpha, odd | horizontal padding, even |
+| `+0x48` | horizontal clip, even | vertical padding, even |
+| `+0x50` | vertical clip, even | genlock delay |
+| `+0x58` | alpha, even | hardware configuration (`VHW_CFG`, shared by the chip) |
+| `+0x80` to `+0xb8` | 32 descriptor entries, 16 bits each | same |
 
-The output channel's words from `+0x28` onward are different:
+The fields, established from the IRIX source (the driver's own values confirm the ones it writes):
 
-| Offset | Word | Layout |
-|---:|---|---|
-| `+0x28` | field size | inferred: bits 21:12 are the line count and bits 11:0 the bytes per line |
-| `+0x30` | horizontal padding, odd field | 64-bit word, layout not recorded |
-| `+0x38` | vertical padding, odd field | 64-bit word, layout not recorded |
-| `+0x40` | horizontal padding, even field | 64-bit word, layout not recorded |
-| `+0x48` | vertical padding, even field | 64-bit word, layout not recorded |
-| `+0x50` | genlock delay | 64-bit word, layout not recorded |
-| `+0x58` | hardware configuration | see below |
+| Register | Fields, by bit |
+|---|---|
+| control | 0 DMA enable; interrupt enables: 1 vertical sync, 2 DMA complete, 3 lost sync or genlock, 4 buffer field overflow, 5 horizontal overflow, 6 vertical overflow, 7 FIFO, 8 CRIME memory error, 9 general-purpose input |
+| status | 0 DMA active; 1 to 9 the causes in the control order; 10 input sync present |
+| input configuration | 0 channel reset release, 1 D1 reset release, 3:2 source (AB, CD, loopback from port E, from port F), 4 precision, 5 error correction, 9:6 start-of-field count, 12:10 format, 13 dither, 15:14 memory mode (linear, tiled, mipmap 512x128, mipmap 512x256), 16 interleaved |
+| output configuration | 0 channel reset release, 2:1 port E source and 4:3 port F source (off, pass-through, YUV, alpha), 5 genlock reset release, 7:6 genlock source (internal, external, port AB, port CD), 8 precision, 9 error correction, 13:10 and 25:22 odd and even start-of-field counts, 16:14 format, 17 notch filter, 19:18 clamping, 20 interleaved, 21 memory mode (linear, tiled) |
+| next descriptor | 31:6 table address, 2 valid, 1:0 input field (0 any, 2 odd, 3 even); on output bit 0 picks odd (0) or even (1) |
+| field offset, line width, alpha, genlock delay | 15:0; 11:0 bytes; 7:0; 10:0 clocks |
+| field size | 21:12 lines, 11:0 bytes per line |
+| horizontal clip | 9:0 start, 19:10 end, 29:20 filter count, 37:30 scale ratio, 38 scaling on, 40:39 filter (none, PAL, NTSC, half) |
+| vertical clip | 9:0 start, 19:10 black-fill end, 29:20 end, 37:30 scale ratio, 38 scaling on |
+| horizontal padding | 9:0 end-of-active to start-of-active, 19:10 to end of line, 29:20 to image, 39:30 filter count, 41:40 filter |
+| vertical padding | from start of field: 9:0 end of blanking, 19:10 start of blanking, 29:20 end of field, 39:30 start of image |
+| `VHW_CFG` | 0 and 2 reset release for ports AB and CD; 1 and 3 port select (AB: analog or primary D1; CD: camera or secondary D1); 4 audio sync reset, 6:5 source, 7 precision, 8 correction; 9 GBE framelock reset, 11:10 source, 12 precision, 13 correction, 17:14 and 22:19 odd and even counts; 18 general-purpose output; 35:32 chip revision |
 
-The field-size split is read from one stored value that the reading gives as 243 lines of 2880 bytes. The reading names both parts of that value, so the split is inferred. The specification (PDF page 45) agrees: bits 21:12 are the number of lines and bits 11:3 the line width in bytes, a multiple of 8. A value of 2880 has its low three bits clear, so it fits.
-
-### Output hardware configuration, `+0x58`
-
-Inferred from the bit positions the reading gives, which follow the layout in the MACE 2.0 specification:
-
-- Bit 0, Port AB reset, and bit 2, Port CD reset. They are released whenever an input or output is set up.
-- Bit 1, Port AB select, and bit 3, Port CD select.
-- Bit 4, audio sync reset, bit 7, audio sync D1 precision and bit 8, audio sync D1 error correction (named by the specification on PDF page 53 and not seen in any software read here).
-- Bits 6:5, audio sync source.
-- Bit 9, GBE framelock reset. Bits 11:10, framelock source. Bit 12, framelock precision. Bit 13, framelock correction.
-- Bits 17:14, start-of-field count for the odd field. Bits 22:19, start-of-field count for the even field.
-- Bit 18, general-purpose output.
-- Bits 35:32, the MACE revision code (PDF page 54), which the video probe reads. The value that identifies the part is not in the reading.
-
-Bits 23 to 31 are reserved in the specification.
+Pixel format codes are 0 RGBA32, 1 16-bit 1555, 2 YUV 4:2:2 8-bit, 3 the same at 10 bits, 4 ABGR32 (established, IRIX source) and 5 YUVA 4:2:2:4 (established, the video library's packing table).
 
 ## Two-wire bus
 
-The two-wire bus is the MACE peripheral's bus for video-port chips. The audio driver reaches the same bus. All accesses are 64-bit.
+The MACE two-wire bus programs the video-port chips; the audio driver reaches the same bus. Accesses are 64-bit.
 
-- **Configuration, `+0x00`.** Established: the configuration helper reads the word and writes it back with its low four bits replaced under a mask (checked: `mvpi2c_config`, text offset `0x856c`, tests mask bits 1, 2, 4 and 8 and replaces the matching bit of the word). The reset routine writes 1 to request a bus reset. The reading does not assign meanings to the other values it writes (0 and 2), beyond their use in the rate set-up. The specification (PDF page 151) gives bit 0 as bus reset, bit 1 as fast mode (400 kHz, against 100 kHz by default), bit 2 as a data-pin override and bit 3 as a clock-pin override. Inferred: 0 selects the standard rate and 2 the fast rate.
-- **Control and status, `+0x10`.** Established, from the polling loops and the force-idle routine: bit 0 means not idle, bit 4 transfer busy, bit 5 acknowledge not received and bit 7 bus error. The specification's register table (PDF page 150) gives the same four meanings, and adds bit 1 as the bus direction (1 reads) and bit 2 as the last-byte control (1 holds the bus for more bytes). The force-idle routine stores its argument with bit 0 cleared when the bus was not idle.
-- **Data, `+0x18`.** Established: the read and write routines store the chip address byte and the register number byte through it, and read it back after the transfer.
+| Offset | Register | Fields (established, IRIX source) |
+|---:|---|---|
+| `+0x00` | configuration | 0 reset, 1 fast mode, 2 data override, 3 clock override, 4 data line in, 5 clock line in |
+| `+0x10` | control and status | 0 force idle (write 0) and not idle (read), 1 direction (1 reads), 2 hold the bus after the byte, 4 transfer busy, 5 no acknowledge, 7 bus error |
+| `+0x18` | data | 7:0 |
 
-Inferred: the values written to the control word are commands. The reading gives 1 as a write of a last byte, 3 as the start of a read and 5 as a write with more bytes to follow. This comes from the register description, with bit 1 the direction and bit 2 the last-byte control. The specification's table (PDF page 150) agrees: bit 1 is the direction and bit 2 holds the bus when set, so 1 is a last-byte write, 3 a last-byte read and 5 a write with more bytes to follow.
+The driver changes only the low four configuration bits (`mvpi2c_config`, `0x856c`). Reset is a write of 1, followed by 2 for fast mode or 0 for standard (`0x8690`, `0x8704`), established.
 
-Unknown: no routine tests bit 7 except the force-idle path, so what the bus does on an error beyond that path is not settled by the reading.
+The IRIX PROM source and the driver transfer alike (established):
+
+- Take the bus: if status bit 0 is clear, write the control word; otherwise write it with bit 0 clear, poll until bit 0 reads 0 (200 tries), and fail if bit 7 is set.
+- Write a register: take the bus with `0x4` (hold, send); send the chip address, then the register number; write `0x1` (last byte); send the value. A burst keeps the hold until the last byte.
+- Read by register number: take the bus with `0x5`; send the address; write `0x1`; send the register number; take the bus with `0x5`; send the address with bit 0 set; write `0x3`; wait for bit 4 to clear; read data; write `0x0`.
+- After each byte, wait for bit 4 to clear, then for bit 5 to read 0 (200 polls each). A timeout or bit 7 fails the transfer; the chip is then treated as absent by the probe.
+
+The PROM probes `0x88` (video encoder, by its current register) and `0x48` (video decoder, registers `0x00` to `0x1f`). The other chips the driver probes are on [the media modules page](https://github.com/jamesbraid/chips/blob/main/platforms/ip32/media-modules.md).
 
 ## Timer snapshots
 
-The timer block holds three 64-bit snapshot words for the video channels, at its base plus `0x38`, `0x40` and `0x48`. Established: the driver's timestamp routine reads them in that order for input channel 1, input channel 2 and the output channel, which the reading numbers 0 to 2 (checked: the routine at `mvp.o` text offset `0x1884` reads the 64-bit word at the data-table pointer plus `0x38`, indexed by channel number times 8). The routine widens the high word with a wrap counter kept in software. That counter is driver code, not hardware.
+The timer block holds the universal time counter at `+0x00` and one 64-bit snapshot per video channel at `+0x38` (input 1), `+0x40` (input 2) and `+0x48` (output), established. The driver's timestamp routine (`0x1884`) reads the channel's doubleword at base `+0x38` plus 8 times the channel number. It takes the high word as the media stream counter (MSC), extending it with a wrap counter it keeps in memory, and passes the low word through `fill_ust_highbits` and `ust_to_nano` as the time (UST). For channel 3, the screen capture path, it asks CRIME instead and falls back to the `+0x00` counter.
 
-Inferred, from the MACE 2.0 specification (PDF pages 56 and 148): each 64-bit word is a 32-bit time-stamp snapshot in bits 63:32 and a 32-bit count in bits 31:0, with the field ID in bit 0 and the frame count in bits 31:1. The specification lists the three pairs as separate 32-bit registers, UST at `0x38`, `0x40` and `0x48` and MSC at `0x3c`, `0x44` and `0x4c`. The driver's wrap detection compares the high word, which fits the high word being the time stamp. Unknown: what the caller of the timestamp routine does with the low word.
+So the software expects MSC in bits 63:32 and UST in bits 31:0 (established). The source header declares the same split, although its comment says a 64-bit read at the pair returns UST high, and the MACE 2.0 specification (PDF pages 56 and 148) puts UST high. That the silicon returns MSC high is inferred. MSC bit 0 is the field ID (0 odd) and the bits above it count frames (inferred, PDF page 56).
 
 ## GBE capture block
 
-The capture block sits at GBE register block offset `0x80000`. It holds nine words that the reading names `VC_0` to `VC_8`. The reading gives the first and last word offsets, `0x80000` and `0x80020`, so the 4-byte spacing between them is inferred.
+Nine 32-bit words at GBE `+0x80000` to `+0x80020`, `VC_0` to `VC_8`. Fields are established from the IRIX source.
 
-- Established, from the capture-type case of the start-up routine: `VC_0` to `VC_3` are written as zero when a capture path of that type stops.
-- Inferred: `VC_2` bit 0 is the DMA enable. The start routine sets it once, after `VC_3` is written. The GBE 1.1 specification (section 3.2.8) agrees: VC_2 bit 0 is `vc_dmavideo`, with bit 1 the flicker filter, bit 2 automatic field advance, bit 3 full-screen mode and bit 4 a colour-space bypass.
-- Inferred: `VC_3` holds a path byte. The byte supplies the field-select and descriptor-list enable bits, and the start routine combines it with the physical address of a descriptor block when the driver's descriptor word is zero. The specification puts the field select in bit 0, the descriptor-list DMA enable in bit 1 and the descriptor pointer in bits 31:5.
-- Inferred: `VC_4` to `VC_8` hold five words that the start routine copies from a descriptor block when the driver has a descriptor word set. The specification names them as ten 16-bit tile addresses, two per word, and notes that the descriptor-list DMA enable does not work on revision 1.1, so software must write the list by hand. That is why a driver copies them.
-- Inferred: `VC_0` and `VC_1` are the capture rectangle (left and right edge, top and bottom edge, 12 bits each). The driver copies them, with the `VC_2` bits other than bit 0, from a control record of the capture path (`mvpreg_syncpath_controls`, text offset `0xbe74`).
+- `VC_0` and `VC_1`: left in 11:0 and right in 23:12, then top and bottom. The driver copies them from the capture path's control record (`mvpreg_syncpath_controls`, `0xbe74`).
+- `VC_2`: 0 DMA enable, 1 flicker filter, 2 automatic field advance, 3 full screen, 4 colour-space bypass. The start routine sets bit 0 once, after `VC_3` (`0x7fc`).
+- `VC_3`: 0 field, 1 descriptor-list DMA, 2 field corrupt, 3 end of field, 4 odd or even, 31:5 descriptor address.
+- `VC_4` to `VC_8`: ten 16-bit tile numbers, two per word. The driver copies them from a descriptor block itself (`0x7bc` to `0x7e0`); the specification says the descriptor-list DMA does not work on GBE 1.1 (inferred).
 
-The word width of the block is 32 bits and the nine words sit at offsets `0x80000` to `0x80020` in steps of 4, which the specification's register list confirms. Established: `VC_0` to `VC_3` are zero-stored as 32-bit words when a capture path stops (checked: `mvptransfer_stop_dma`, text offset `0x87c`).
+`mvptransfer_stop_dma` zeroes `VC_0` to `VC_3` when a screen capture path stops (`0x87c`), and `mvpreg_initmace` zeroes all nine.
+
+## Bring-up
+
+The shipped PROM calls its A/V setup once at boot (established, [PROM page](https://github.com/jamesbraid/chips/blob/main/software/firmware/ip32/prom-firmware-video-i2c.md)). It touches nothing unless `videotiming`, `videoinput`, `videooutput` and `videogenlock` are all set to known values; on the factory environment it only sets `videostatus` to `illegal_env_var`. When they are set it probes the two chips (`av_error` if one is absent), writes control and configuration to 0 on each channel, loads the clip or padding words, field size or line width, offset, configuration, genlock delay 1 and `VHW_CFG` `0x800005` for inputs 1 and 2 and then the output (ORing `videoinput` into the input configuration and `videooutput` and `videogenlock` into the output one), writes the chip register tables and sets `videostatus` to `inited` (established, IRIX source; the constants match the shipped image).
+
+The kernel skips its own defaults when `videostatus` is `inited` or `initialized` (`mvpavio_preset_status`, `0x5e30`). Otherwise `mvpreg_init` runs `mvpreg_initmace` for input 1, input 2, the output and the capture block, and in every case ends with `mvpreg_setpassthru`. `mvpprobe` (`0x7348`) reads the revision from `VHW_CFG` bits 35:32.
+
+The kernel writes (`mvpreg_initmace`, `0xb6a8`): input line width `0xb40`, both alphas `0xff`, configuration `0x100e3` (525 lines) or `0x100a3` (625), output field size `0xf3b40` or `0x120b40`, output configuration `0x980e35` or `0x980a35` and genlock delay `0x5e2` or `0x5ef`. It stores each configuration word with its enable bits in one write.
+
+## Interrupts
+
+The three channels raise CRIME interrupts 0 (input 1), 1 (input 2) and 2 (output), established (IRIX source). The driver sets enables only through `mvptransfer_enablechannel` (`0x17d8`), and its arguments across `mvp.o` are only these (established):
+
+- 2, vertical sync alone (`0x2b9c`, `0x3de0`, `0x40b4`);
+- 3, DMA and vertical sync (`0x2384`, `0x2af4`);
+- 7, DMA, vertical sync and DMA complete (`0x35dc`).
+
+No error cause or the general-purpose input is ever enabled. The interrupt handler reads status once on entry, which clears the causes, and tests the error bits it finds there. `mvpinterrupt_clear` (`0x95c4`) reads status, discards it and clears the nine low control bits. Status read-to-clear, with DMA active and sync present reflecting live state, is inferred (PDF page 36).
+
+## DMA and descriptors
+
+The next-descriptor register takes the physical address of a 64-byte table ORed with a flag byte, zero-extended (`mvptransfer_start_dma`, `0x524`, store at `0x70c`). The flag is valid plus field: 6 odd and 7 even for interleaved capture, 4 for either field (`0x3968` to `0x3aa0`), established. The table holds 32 entries, each bits 31:16 of a 64 KiB page or tile (established, IRIX source). The hardware clears the valid bit after copying the table, a zero entry ends a linear field with the buffer overflow cause, and next descriptor, field offset and line width or field size take effect at the next field (inferred, PDF pages 28 to 56).
+
+For interleaved capture the driver queues one buffer twice, once per field, and reads MSC bit 0 to decide which. The sequence and the recovery branches are on [the capture page](https://github.com/jamesbraid/chips/blob/main/devices/mace_video_in/irix-capture.md#the-second-field-of-an-interleaved-capture).
+
+## Byte order
+
+Registers are big-endian doublewords, and `VC_0` to `VC_8` are 32-bit words. Pixel memory is big-endian only; 10-bit components sit left-aligned in 16 bits (inferred, PDF pages 27 to 40).
+
+## Errors
+
+The MACE 2.0 specification (PDF page 35) stops a channel on FIFO overflow or underflow, ends a field on a zero linear descriptor and raises cause 8 on a CRIME memory error (inferred). On the software side (established): an input vertical sync without DMA complete is counted as an error (`mvptransfer_too_many_errors`, `0x34`), and output recovery clears control bit 0, rewrites the next descriptor and enables again (`mvptransfer_fix_output`, `0x21cc`; `mvptransfer_cleardma`, `0x226c`).
+
+## Timing and ordering
+
+- Every register read in the driver goes through `pciio_pio_read64`, which raises the interrupt level and waits 5 us on each side of the load (`0xc9b4`), established.
+- The descriptor, field offset and line width are double-buffered at the field, and DMA complete means the data is in memory (inferred).
+- Clip and padding words have odd and even copies so software can change the one not in use (inferred, PDF pages 45 to 51). The kernel copies the library's words unchanged (`mvpreg_syncpath_controls`), established.
+- When a genlock field changes, `mvpreg_syncdevice_controls` writes the output configuration with genlock reset held and then released (`0xc850`, `0xc868`), established. The genlock delay must be nonzero with a genlock source (inferred, PDF page 53); the driver does not check it.
+- When a setup changes the input clip, `mvpreg_syncpath_controls` may first store the configuration with both enables clear (`0xc480`); otherwise it stores the word whole (`0xc1e8`), established.
+
+## Filters, formats and arithmetic
+
+The chip clips, converts square and non-square pixels, scales down and builds mipmaps on input, and notch filters, converts, clamps and pads on output. The colour equations, filter ratios, mipmap layouts and the library's clip, filter count and scale ratio words are on [the video page](https://github.com/jamesbraid/chips/blob/main/devices/mace_video_out/mace-video.md#filtering-and-conversion) and [the capture page](https://github.com/jamesbraid/chips/blob/main/devices/mace_video_in/irix-capture.md#scalers-and-filters-on-by-default).
+
+## Revisions and driver workarounds
+
+`hinv` prints `MVP unit 0 version 1.N`; the 1 is the `VHW_CFG` revision on published machines (inferred). The video library scales its clip width for square-pixel capture by 1.1 (525) or 0.91666668 (625) on revision 1, and by 1.125 or 0.9375 on revision 0, and `MVP_USEREV` overrides the revision (established, [capture page](https://github.com/jamesbraid/chips/blob/main/devices/mace_video_in/irix-capture.md#horizontal-clip-filter-count-and-line-width)). The 5 us waits around every read and the hand copy of the GBE tile list are the other workarounds seen. No erratum document is held.
+
+## Software expectations
+
+- IRIX: the sections above. User programs reach the hardware only through the driver's ioctls.
+- PROM: A/V setup as under bring-up.
+- Linux, NetBSD and OpenBSD have no MACE video driver.
+- The GBE framelock start-of-field counts in `VHW_CFG` are 2 for the even field and, for the odd field, 3 unless bit 0 of one byte of the driver's settings record is set, then 2 (`0xc6f4`, `mvpreg_gettiming` `0xc564`). The byte is picked by genlock source. The probe stores a sensed timing code in one of these bytes (`0x5268`), and odd codes are the 625-line timings, so the count is 3 at 525 lines and 2 at 625 (inferred; it matches the library's timing table).
+
+## Board wiring
+
+Ports AB (analog decoder or primary D1) and CD (camera or secondary D1) are selected by `VHW_CFG` (established, IRIX source). Port E also drives the analog encoder (inferred, PDF page 17). One two-wire bus reaches the module chips. The three interrupts go to CRIME 0 to 2.
 
 ## Unknown
 
-- Whether the silicon behaves as the specification's interrupt-enable list says. No software read here sets any of those causes.
-- The layouts of the clip, alpha, padding, genlock-delay and configuration words, on both channels, as the driver programs them. The specification gives layouts that this page does not copy.
-- What a two-wire bus error does beyond the force-idle path.
-- What the caller of the timestamp routine does with the low word of a snapshot.
-- Whether the silicon accepts an output configuration write while DMA is enabled. The reading shows the driver writes that word only at start-up.
-- The odd framelock start-of-field count. The reading says a small per-source routine chooses it, and that routine was not recorded.
-- Whether the genlock delay must be nonzero when a genlock source is selected. The driver does not test that.
+Each needs the hardware, or a later specification.
+
+- The word order of the timer pair on the silicon, and whether MSC bit 0 names the field starting or ending: one 64-bit read of a running pair on an O2.
+- Reset values other than control and status (which the specification puts at 0): a read before the first write after power-on.
+- Whether the part accepts an enable bit stored with other changed configuration fields, as PROM and kernel do, or ignores some of them: a read-back on an O2.
+- Narrow, unaligned and undefined-slot accesses: a physical access.
+- FIFO depth, what a memory error leaves behind and the recovery the part needs: induced errors on an O2.
+- Filter taps and phase, the weighting of a partial last line, 1555 widening and narrowing, the YUVA alpha byte, chroma at line ends and a line width that differs from the delivered bytes: captured fields with known input.
+- Which field leads a frame and whether the O2Cam alternates parity: a capture of a known source.
+- On the two-wire bus, repeated START, the real clock rates and a data write with the direction set to read: a bus analyser.
+- The camera button's polarity and net to the general-purpose input: the board schematic.
+
+## Behaviour checklist
+
+| Section | Answer |
+|---|---|
+| register map | [Channel registers](#channel-registers) |
+| reset values | Unknown: all but [control and status](#unknown); would be settled by a read before the first write |
+| bring-up sequence | [Bring-up](#bring-up) |
+| interrupts | [Interrupts](#interrupts) |
+| DMA and descriptor formats | [DMA and descriptors](#dma-and-descriptors) |
+| byte order | [Byte order](#byte-order) |
+| error behaviour | [Errors](#errors) |
+| timing and ordering | [Timing and ordering](#timing-and-ordering) |
+| revision differences | [Revisions and driver workarounds](#revisions-and-driver-workarounds) |
+| software expectations | [Software expectations](#software-expectations) |
+| pixel formats and arithmetic | [Filters, formats and arithmetic](#filters-formats-and-arithmetic) |
+| algorithms | [Filters, formats and arithmetic](#filters-formats-and-arithmetic) |
+| errata and driver workarounds | [Revisions and driver workarounds](#revisions-and-driver-workarounds) |
+| board wiring | [Board wiring](#board-wiring) |
+
+Checklist: complete
+
+## Cold read
+
+Last read at d23cf8edc0ae on 2026-12-28: 9 gaps fixed, 9 hardware-only, 12 model approximations listed below.
+
+Read against the QEMU `sgi-origami` branch at d9d70dba130c (`hw/mips/sgi/mace-video.c` and the MACE manual page). The hardware-only gaps are the nine under [Unknown](#unknown).
+
+- Registers other than control and status reset to zero.
+- A field moves in one step when the raster passes its last image line; there is no FIFO, so overflow and underflow are never raised.
+- Clip and padding words are taken at start of field.
+- Both resize filters interpolate between two samples with the ends repeated; the scaler divides a partial line by the weights it has and rounds.
+- Capture to 1555 takes the top bits without dither, and playback repeats them.
+- Chroma is repeated at the line ends, and 10-bit samples are carried as 8.
+- A 32-bit access to a timer pair takes the big-endian half.
+- Other widths and empty slots log, read zero and drop writes.
+- A tiled field offset loses its low nine bits, and a tile missing from the table is a buffer overflow.
+- A host signal puts the top line in the odd field and ignores the start-of-field count.
+- Audio sync, GBE framelock and the general-purpose pins are not modelled.
+- The module chips store their registers and change nothing; the interface chip is absent.
