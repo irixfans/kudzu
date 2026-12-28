@@ -198,7 +198,7 @@ Checklist: complete
 
 ## Cold read
 
-Last read at d23cf8edc0ae on 2026-12-28: 9 gaps fixed, 9 hardware-only, 12 model approximations listed below.
+Last read at 4f6009982322 on 2026-12-28: 9 gaps fixed, 9 hardware-only, 12 model approximations listed below.
 
 Read against the QEMU `sgi-origami` branch at d9d70dba130c (`hw/mips/sgi/mace-video.c` and the MACE manual page). The hardware-only gaps are the nine under [Unknown](#unknown).
 
