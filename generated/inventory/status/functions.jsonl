@@ -13704,7 +13704,7 @@
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"understood","row":28680,"section":"Readings: `6.5.22/unix.IP30`","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":28681,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"located","row":28682,"section":"Readings: `6.5.22/unix.IP30`","state":"Partial"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":28683,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":28683,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":28684,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":28685,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#counters-profiling-and-hardware-event-counters","grade":"named-only","row":28686,"section":"Counters, profiling and hardware event counters","state":"To do"}
@@ -13713,7 +13713,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":28689,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":28690,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":28691,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/syssgi.md#numa","grade":"named-only","row":28692,"section":"NUMA","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":28692,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":28693,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":28694,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":28695,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
@@ -13845,12 +13845,12 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":28839,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":28841,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":28842,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":28843,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":28843,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#heart-interrupt-glue-board-revision-and-cache-stubs","grade":"understood","row":28844,"section":"Heart interrupt glue, board revision and cache stubs","state":"Done"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"named-only","row":28845,"section":"Readings: `6.5.22/unix.IP30`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"understood","row":28846,"section":"Readings: `6.5.22/unix.IP30`","state":"Done"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"understood","row":28847,"section":"Readings: `6.5.22/unix.IP30`","state":"Done"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":28848,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":28848,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":28849,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":28851,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"named-only","row":28852,"section":"IOC3 serial ports: the `ioc3` driver","state":"To do"}
@@ -15502,7 +15502,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":30519,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":30520,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":30521,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":30522,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-cycle-counter-in-user-space","grade":"named-only","row":30522,"section":"The cycle counter in user space","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":30523,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/trusted-irix.md#the-trusted-only-objects","grade":"named-only","row":30524,"section":"The trusted-only objects","state":"To do"}
 {"doc":"software/kernel/page-migration.md#what-is-linked-in-unixip35","grade":"named-only","row":30525,"section":"What is linked in unix.IP35","state":"To do"}
@@ -24308,7 +24308,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"understood","row":41339,"section":"Readings: `6.5.22/unix.IP35`","state":"Done"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"understood","row":41340,"section":"Readings: `6.5.22/unix.IP35`","state":"Done"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":41341,"section":"QLogic SCSI controller","state":"To do"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":41342,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":41342,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":41343,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41344,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":41345,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -24509,7 +24509,7 @@
 {"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":41550,"section":"Config and the secondary cache","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41551,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"understood","row":41552,"section":"Readings: `6.5.22/unix.IP35`","state":"Done"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":41553,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":41553,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41554,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41555,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#counters-profiling-and-hardware-event-counters","grade":"named-only","row":41556,"section":"Counters, profiling and hardware event counters","state":"To do"}
@@ -24518,7 +24518,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41559,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41560,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41561,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/syssgi.md#numa","grade":"named-only","row":41562,"section":"NUMA","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":41562,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":41563,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41564,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":41565,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
@@ -24554,7 +24554,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41595,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41596,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"understood","row":41597,"section":"Readings: `6.5.22/unix.IP35`","state":"Done"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41598,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":41598,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip27-scheduler-clock.md#ip27-kernel-scheduler-clock-the-probable-lost-interrupt-warning-and-what-linux-does-with-count-and-compare","grade":"named-only","row":41599,"section":"IP27 kernel: scheduler clock, the \"Probable lost interrupt!\" warning, and what Linux does with Count and Compare","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":41600,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41601,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -24596,14 +24596,14 @@
 {"doc":"","grade":"named-only","row":41650,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":41651,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41652,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41653,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#real-time-interrupt-set-up","grade":"located","row":41653,"section":"Real-time interrupt set-up","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"understood","row":41654,"section":"Readings: `6.5.22/unix.IP35`","state":"Done"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"understood","row":41655,"section":"Readings: `6.5.22/unix.IP35`","state":"Done"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"understood","row":41656,"section":"Readings: `6.5.22/unix.IP35`","state":"Done"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"understood","row":41657,"section":"Readings: `6.5.22/unix.IP35`","state":"Done"}
 {"doc":"software/kernel/ip35-tod-clock.md#ip35-the-kernels-time-of-day-clock-reader-and-writer","grade":"named-only","row":41658,"section":"IP35: the kernel's time-of-day clock reader and writer","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":41659,"section":"Entries","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41660,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":41660,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"located","row":41661,"section":"Readings: `6.5.22/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41662,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41663,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -26504,7 +26504,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":43628,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43629,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":43630,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43631,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-cycle-counter-in-user-space","grade":"named-only","row":43631,"section":"The cycle counter in user space","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":43632,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/trusted-irix.md#is-the-hook-present-in-the-shipped-kernel-question-3","grade":"named-only","row":43633,"section":"Is the hook present in the shipped kernel (question 3)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43634,"section":"","state":"To do"}
@@ -38687,12 +38687,12 @@
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"understood","row":59947,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":59948,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"located","row":59949,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":59953,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":59953,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-graph.a-hwgraph.o.md#readings-6522usrcpusysgenip22bootgraphahwgrapho","grade":"named-only","row":59955,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/graph.a(hwgraph.o)`","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip32bootkernelo","grade":"understood","row":59956,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":59964,"section":"","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":59965,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":59966,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":59966,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":59967,"section":"","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"located","row":59968,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"located","row":59969,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"Partial"}
@@ -38721,8 +38721,8 @@
 {"doc":"software/kernel/kernel-tracing-and-modules.md#counters-profiling-and-hardware-event-counters","grade":"named-only","row":59993,"section":"Counters, profiling and hardware event counters","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#counters-profiling-and-hardware-event-counters","grade":"named-only","row":59994,"section":"Counters, profiling and hardware event counters","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":59995,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":59996,"section":"Established","state":"To do"}
-{"doc":"software/kernel/syssgi.md#numa","grade":"named-only","row":59997,"section":"NUMA","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-cycle-counter-in-user-space","grade":"named-only","row":59996,"section":"The cycle counter in user space","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":59997,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":59998,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":60001,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":60005,"section":"","state":"To do"}
@@ -38839,7 +38839,7 @@
 {"doc":"software/kernel/ip22/readings/6.5.22-io.a-ddi.o.md#readings-6522usrcpusysgenip22bootioaddio","grade":"named-only","row":60155,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/io.a(ddi.o)`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":60156,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":60157,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":60159,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":60159,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":60160,"section":"","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"located","row":60161,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":60162,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
@@ -40252,7 +40252,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":61933,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":61934,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":61935,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":61936,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-cycle-counter-in-user-space","grade":"named-only","row":61936,"section":"The cycle counter in user space","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":61937,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"questions/README.md#input-events-from-a-serial-tablet-to-xsgi","grade":"named-only","row":61967,"section":"Input events from a serial tablet to Xsgi","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":61983,"section":"","state":"To do"}
@@ -50270,7 +50270,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.30-kernel.o.md#silence_all_audio-in-6530usrcpusysgenip27bootkernelo-at-0x1898","grade":"understood","row":76822,"section":"`silence_all_audio` in `6.5.30/usr/cpu/sysgen/IP27boot/kernel.o` at 0x1898","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.30-kernel.o.md#silence_all_audio-in-6530usrcpusysgenip27bootkernelo-at-0x1898","grade":"understood","row":76823,"section":"`silence_all_audio` in `6.5.30/usr/cpu/sysgen/IP27boot/kernel.o` at 0x1898","state":"Done"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":76824,"section":"QLogic SCSI controller","state":"To do"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":76825,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":76825,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":76826,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":76827,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":76828,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -50562,7 +50562,7 @@
 {"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":77124,"section":"Config and the secondary cache","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":77125,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"located","row":77126,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Partial"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":77127,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":77127,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":77128,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":77129,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#counters-profiling-and-hardware-event-counters","grade":"named-only","row":77130,"section":"Counters, profiling and hardware event counters","state":"To do"}
@@ -50608,7 +50608,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":77170,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":77171,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.30-kernel.o.md#silence_all_audio-in-6530usrcpusysgenip27bootkernelo-at-0x1898","grade":"understood","row":77172,"section":"`silence_all_audio` in `6.5.30/usr/cpu/sysgen/IP27boot/kernel.o` at 0x1898","state":"Done"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":77173,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":77173,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip27-scheduler-clock.md#ip27-kernel-scheduler-clock-the-probable-lost-interrupt-warning-and-what-linux-does-with-count-and-compare","grade":"named-only","row":77174,"section":"IP27 kernel: scheduler clock, the \"Probable lost interrupt!\" warning, and what Linux does with Count and Compare","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":77175,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":77176,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -50650,14 +50650,14 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":77225,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":77226,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":77227,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":77228,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#real-time-interrupt-set-up","grade":"located","row":77228,"section":"Real-time interrupt set-up","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"located","row":77229,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"located","row":77230,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"located","row":77231,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"located","row":77232,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip35-tod-clock.md#ip35-the-kernels-time-of-day-clock-reader-and-writer","grade":"named-only","row":77233,"section":"IP35: the kernel's time-of-day clock reader and writer","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":77234,"section":"Entries","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":77235,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":77235,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"located","row":77236,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":77237,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":77238,"section":"","state":"To do"}
@@ -52387,7 +52387,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":79250,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":79251,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":79252,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":79253,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-cycle-counter-in-user-space","grade":"named-only","row":79253,"section":"The cycle counter in user space","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":79254,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":79278,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":79279,"section":"","state":"To do"}
@@ -63389,7 +63389,7 @@
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"located","row":95140,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95141,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"located","row":95142,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Partial"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":95143,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":95143,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95144,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95145,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#counters-profiling-and-hardware-event-counters","grade":"named-only","row":95146,"section":"Counters, profiling and hardware event counters","state":"To do"}
@@ -63398,7 +63398,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":95149,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95150,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":95151,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/syssgi.md#numa","grade":"named-only","row":95152,"section":"NUMA","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":95152,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":95153,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":95154,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":95155,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
@@ -63530,12 +63530,12 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":95299,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":95301,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95302,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95303,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":95303,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#heart-interrupt-glue-board-revision-and-cache-stubs","grade":"understood","row":95304,"section":"Heart interrupt glue, board revision and cache stubs","state":"Done"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"named-only","row":95305,"section":"Readings: `6.5.22/unix.IP30`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"located","row":95306,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"understood","row":95307,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Done"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95308,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":95308,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95309,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95311,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"named-only","row":95312,"section":"IOC3 serial ports: the `ioc3` driver","state":"To do"}
@@ -65092,7 +65092,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":96985,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":96986,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":96987,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":96988,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-cycle-counter-in-user-space","grade":"named-only","row":96988,"section":"The cycle counter in user space","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":96989,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":96990,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":96991,"section":"","state":"To do"}
@@ -74476,7 +74476,7 @@
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":111104,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"named-only","row":111105,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":111106,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111107,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":111107,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/hwgraph-names.md#ip30-octane","grade":"named-only","row":111108,"section":"IP30 (Octane)","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":111109,"section":"What the binaries show","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111110,"section":"","state":"To do"}
@@ -74525,7 +74525,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":111183,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":111184,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":111185,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":111186,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":111186,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111187,"section":"","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"understood","row":111188,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"understood","row":111189,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
@@ -74554,8 +74554,8 @@
 {"doc":"software/kernel/kernel-tracing-and-modules.md#counters-profiling-and-hardware-event-counters","grade":"named-only","row":111213,"section":"Counters, profiling and hardware event counters","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#counters-profiling-and-hardware-event-counters","grade":"named-only","row":111214,"section":"Counters, profiling and hardware event counters","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":111215,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":111216,"section":"Established","state":"To do"}
-{"doc":"software/kernel/syssgi.md#numa","grade":"named-only","row":111217,"section":"NUMA","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-cycle-counter-in-user-space","grade":"named-only","row":111216,"section":"The cycle counter in user space","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":111217,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111218,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":111221,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":111225,"section":"","state":"To do"}
@@ -74713,7 +74713,7 @@
 {"doc":"software/kernel/ip22/readings/6.5.22-io.a-ddi.o.md#readings-6522usrcpusysgenip22bootioaddio","grade":"named-only","row":111422,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/io.a(ddi.o)`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":111423,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":111424,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111426,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":111426,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111427,"section":"","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"understood","row":111428,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111430,"section":"","state":"To do"}
@@ -75986,7 +75986,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":112842,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":112843,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":112844,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":112845,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-cycle-counter-in-user-space","grade":"named-only","row":112845,"section":"The cycle counter in user space","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":112846,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":112847,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":112848,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -85746,7 +85746,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip35bootkernelo","grade":"understood","row":126842,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"understood","row":126843,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":126844,"section":"QLogic SCSI controller","state":"To do"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":126845,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":126845,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":126846,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":126847,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":126848,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -85947,7 +85947,7 @@
 {"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":127053,"section":"Config and the secondary cache","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":127054,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"understood","row":127055,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Done"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":127056,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":127056,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":127057,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":127058,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#counters-profiling-and-hardware-event-counters","grade":"named-only","row":127059,"section":"Counters, profiling and hardware event counters","state":"To do"}
@@ -85956,7 +85956,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127062,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":127063,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127064,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/syssgi.md#numa","grade":"named-only","row":127065,"section":"NUMA","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":127065,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":127066,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127067,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":127068,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
@@ -85992,7 +85992,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":127098,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":127099,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"understood","row":127100,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Done"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":127101,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":127101,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip27-scheduler-clock.md#ip27-kernel-scheduler-clock-the-probable-lost-interrupt-warning-and-what-linux-does-with-count-and-compare","grade":"named-only","row":127102,"section":"IP27 kernel: scheduler clock, the \"Probable lost interrupt!\" warning, and what Linux does with Count and Compare","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":127103,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127104,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -86034,14 +86034,14 @@
 {"doc":"","grade":"named-only","row":127153,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":127154,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127155,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127156,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#real-time-interrupt-set-up","grade":"located","row":127156,"section":"Real-time interrupt set-up","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"understood","row":127157,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"understood","row":127158,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"understood","row":127159,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"understood","row":127160,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip35-tod-clock.md#ip35-the-kernels-time-of-day-clock-reader-and-writer","grade":"named-only","row":127161,"section":"IP35: the kernel's time-of-day clock reader and writer","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":127162,"section":"Entries","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":127163,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":127163,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"understood","row":127164,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127165,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127166,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -87876,7 +87876,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":129177,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":129178,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":129179,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":129180,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-cycle-counter-in-user-space","grade":"named-only","row":129180,"section":"The cycle counter in user space","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":129181,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":129205,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":129206,"section":"","state":"To do"}
@@ -101011,7 +101011,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"located","row":194788,"section":"Readings: `6.5.30/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"understood","row":194789,"section":"Readings: `6.5.30/unix.IP27`","state":"Done"}
 {"doc":"software/kernel/ip27-kernel-io.md#interrupt-entry","grade":"understood","row":194790,"section":"Interrupt entry","state":"Done"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":194791,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":194791,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":194792,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":194793,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":194794,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -101307,7 +101307,7 @@
 {"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":195094,"section":"Config and the secondary cache","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":195095,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"located","row":195096,"section":"Readings: `6.5.30/unix.IP27`","state":"Partial"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":195097,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":195097,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":195098,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":195099,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#counters-profiling-and-hardware-event-counters","grade":"named-only","row":195100,"section":"Counters, profiling and hardware event counters","state":"To do"}
@@ -101325,7 +101325,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195112,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195113,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195114,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":195116,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#ip35-how-the-kernel-reads-the-real-time-counters-period-and-exposes-the-cycle-counter","grade":"named-only","row":195116,"section":"IP35: how the kernel reads the real-time counter's period and exposes the cycle counter","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195117,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195118,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195119,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -101354,7 +101354,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":195142,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":195143,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"understood","row":195144,"section":"Readings: `6.5.30/unix.IP27`","state":"Done"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":195145,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":195145,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip27-scheduler-clock.md#ip27-kernel-scheduler-clock-the-probable-lost-interrupt-warning-and-what-linux-does-with-count-and-compare","grade":"named-only","row":195146,"section":"IP27 kernel: scheduler clock, the \"Probable lost interrupt!\" warning, and what Linux does with Count and Compare","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":195147,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195148,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -101403,7 +101403,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"understood","row":195204,"section":"Readings: `6.5.30/unix.IP27`","state":"Done"}
 {"doc":"software/kernel/ip35-tod-clock.md#ip35-the-kernels-time-of-day-clock-reader-and-writer","grade":"named-only","row":195205,"section":"IP35: the kernel's time-of-day clock reader and writer","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":195206,"section":"Entries","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":195207,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":195207,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"understood","row":195208,"section":"Readings: `6.5.30/unix.IP27`","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":195209,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":195210,"section":"","state":"To do"}
@@ -103127,7 +103127,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":196941,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":196942,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":196943,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":196944,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-cycle-counter-in-user-space","grade":"named-only","row":196944,"section":"The cycle counter in user space","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":196945,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/trusted-irix.md#the-trusted-only-objects","grade":"named-only","row":196946,"section":"The trusted-only objects","state":"To do"}
 {"doc":"software/kernel/page-migration.md#what-is-linked-in-unixip35","grade":"named-only","row":196947,"section":"What is linked in unix.IP35","state":"To do"}
@@ -111571,7 +111571,7 @@
 {"doc":"software/kernel/ip30/readings/6.5.30-unix.IP30.md#readings-6530unixip30","grade":"understood","row":207798,"section":"Readings: `6.5.30/unix.IP30`","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":207799,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.30-unix.IP30.md#readings-6530unixip30","grade":"located","row":207800,"section":"Readings: `6.5.30/unix.IP30`","state":"Partial"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":207801,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":207801,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":207802,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":207803,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#counters-profiling-and-hardware-event-counters","grade":"named-only","row":207804,"section":"Counters, profiling and hardware event counters","state":"To do"}
@@ -111580,7 +111580,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":207807,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":207808,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":207809,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/syssgi.md#numa","grade":"named-only","row":207810,"section":"NUMA","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":207810,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":207811,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":207812,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":207813,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
@@ -111588,7 +111588,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":207815,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":207816,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":207817,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":207819,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#ip35-how-the-kernel-reads-the-real-time-counters-period-and-exposes-the-cycle-counter","grade":"named-only","row":207819,"section":"IP35: how the kernel reads the real-time counter's period and exposes the cycle counter","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":207820,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":207821,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":207822,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
@@ -111713,12 +111713,12 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":207959,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":207961,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":207962,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":207963,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":207963,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#heart-interrupt-glue-board-revision-and-cache-stubs","grade":"understood","row":207964,"section":"Heart interrupt glue, board revision and cache stubs","state":"Done"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"named-only","row":207965,"section":"Readings: `6.5.22/unix.IP30`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.30-unix.IP30.md#readings-6530unixip30","grade":"understood","row":207966,"section":"Readings: `6.5.30/unix.IP30`","state":"Done"}
 {"doc":"software/kernel/ip30/readings/6.5.30-unix.IP30.md#readings-6530unixip30","grade":"understood","row":207967,"section":"Readings: `6.5.30/unix.IP30`","state":"Done"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":207968,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":207968,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":207969,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":207971,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"named-only","row":207972,"section":"IOC3 serial ports: the `ioc3` driver","state":"To do"}
@@ -113373,7 +113373,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":209647,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":209648,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":209649,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":209650,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-cycle-counter-in-user-space","grade":"named-only","row":209650,"section":"The cycle counter in user space","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":209651,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/trusted-irix.md#the-trusted-only-objects","grade":"named-only","row":209652,"section":"The trusted-only objects","state":"To do"}
 {"doc":"software/kernel/page-migration.md#what-is-linked-in-unixip35","grade":"named-only","row":209653,"section":"What is linked in unix.IP35","state":"To do"}
@@ -122450,7 +122450,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":221345,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":221346,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip35-hub-errors.md#interrupt-dispatch","grade":"understood","row":221347,"section":"Interrupt dispatch","state":"Done"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":221348,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":221348,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":221349,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221350,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":221351,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -122655,7 +122655,7 @@
 {"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":221560,"section":"Config and the secondary cache","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221561,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"named-only","row":221562,"section":"Readings: `6.5.30/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":221563,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":221563,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221564,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221565,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#counters-profiling-and-hardware-event-counters","grade":"named-only","row":221566,"section":"Counters, profiling and hardware event counters","state":"To do"}
@@ -122672,7 +122672,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221577,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221578,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221579,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":221581,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#ip35-how-the-kernel-reads-the-real-time-counters-period-and-exposes-the-cycle-counter","grade":"named-only","row":221581,"section":"IP35: how the kernel reads the real-time counter's period and exposes the cycle counter","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221582,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221583,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221584,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -122701,7 +122701,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221607,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221608,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":221609,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221610,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":221610,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip27-scheduler-clock.md#ip27-kernel-scheduler-clock-the-probable-lost-interrupt-warning-and-what-linux-does-with-count-and-compare","grade":"named-only","row":221611,"section":"IP27 kernel: scheduler clock, the \"Probable lost interrupt!\" warning, and what Linux does with Count and Compare","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":221612,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221613,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -122750,7 +122750,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":221669,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip35-tod-clock.md#ip35-the-kernels-time-of-day-clock-reader-and-writer","grade":"named-only","row":221670,"section":"IP35: the kernel's time-of-day clock reader and writer","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":221671,"section":"Entries","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221672,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":221672,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":221673,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip35-hub-errors.md#dma-maps-error-counters-and-the-crosstalk-provider","grade":"understood","row":221674,"section":"DMA maps, error counters and the crosstalk provider","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221675,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -124652,7 +124652,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":223664,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223665,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":223666,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223667,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-cycle-counter-in-user-space","grade":"named-only","row":223667,"section":"The cycle counter in user space","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":223668,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/page-migration.md#what-is-linked-in-unixip35","grade":"named-only","row":223669,"section":"What is linked in unix.IP35","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223670,"section":"","state":"To do"}
@@ -138157,7 +138157,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.30-kernel.o.md#silence_all_audio-in-6530usrcpusysgenip27bootkernelo-at-0x1898","grade":"understood","row":242880,"section":"`silence_all_audio` in `6.5.30/usr/cpu/sysgen/IP27boot/kernel.o` at 0x1898","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.30-kernel.o.md#silence_all_audio-in-6530usrcpusysgenip27bootkernelo-at-0x1898","grade":"understood","row":242881,"section":"`silence_all_audio` in `6.5.30/usr/cpu/sysgen/IP27boot/kernel.o` at 0x1898","state":"Done"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":242882,"section":"QLogic SCSI controller","state":"To do"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":242883,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":242883,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":242884,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":242885,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":242886,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -138453,7 +138453,7 @@
 {"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":243186,"section":"Config and the secondary cache","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":243187,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.30-kernel.o.md#silence_all_audio-in-6530usrcpusysgenip27bootkernelo-at-0x1898","grade":"understood","row":243188,"section":"`silence_all_audio` in `6.5.30/usr/cpu/sysgen/IP27boot/kernel.o` at 0x1898","state":"Done"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":243189,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":243189,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":243190,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":243191,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#counters-profiling-and-hardware-event-counters","grade":"named-only","row":243192,"section":"Counters, profiling and hardware event counters","state":"To do"}
@@ -138471,7 +138471,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243204,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243205,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243206,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":243208,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#ip35-how-the-kernel-reads-the-real-time-counters-period-and-exposes-the-cycle-counter","grade":"named-only","row":243208,"section":"IP35: how the kernel reads the real-time counter's period and exposes the cycle counter","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243209,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243210,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243211,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -138500,7 +138500,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":243234,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":243235,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.30-kernel.o.md#silence_all_audio-in-6530usrcpusysgenip27bootkernelo-at-0x1898","grade":"understood","row":243236,"section":"`silence_all_audio` in `6.5.30/usr/cpu/sysgen/IP27boot/kernel.o` at 0x1898","state":"Done"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":243237,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":243237,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip27-scheduler-clock.md#ip27-kernel-scheduler-clock-the-probable-lost-interrupt-warning-and-what-linux-does-with-count-and-compare","grade":"named-only","row":243238,"section":"IP27 kernel: scheduler clock, the \"Probable lost interrupt!\" warning, and what Linux does with Count and Compare","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":243239,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243240,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -138542,14 +138542,14 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":243289,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":243290,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":243291,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243292,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#real-time-interrupt-set-up","grade":"located","row":243292,"section":"Real-time interrupt set-up","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.30-kernel.o.md#silence_all_audio-in-6530usrcpusysgenip27bootkernelo-at-0x1898","grade":"understood","row":243293,"section":"`silence_all_audio` in `6.5.30/usr/cpu/sysgen/IP27boot/kernel.o` at 0x1898","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.30-kernel.o.md#silence_all_audio-in-6530usrcpusysgenip27bootkernelo-at-0x1898","grade":"understood","row":243294,"section":"`silence_all_audio` in `6.5.30/usr/cpu/sysgen/IP27boot/kernel.o` at 0x1898","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.30-kernel.o.md#silence_all_audio-in-6530usrcpusysgenip27bootkernelo-at-0x1898","grade":"understood","row":243295,"section":"`silence_all_audio` in `6.5.30/usr/cpu/sysgen/IP27boot/kernel.o` at 0x1898","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.30-kernel.o.md#silence_all_audio-in-6530usrcpusysgenip27bootkernelo-at-0x1898","grade":"understood","row":243296,"section":"`silence_all_audio` in `6.5.30/usr/cpu/sysgen/IP27boot/kernel.o` at 0x1898","state":"Done"}
 {"doc":"software/kernel/ip35-tod-clock.md#ip35-the-kernels-time-of-day-clock-reader-and-writer","grade":"named-only","row":243297,"section":"IP35: the kernel's time-of-day clock reader and writer","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":243298,"section":"Entries","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":243299,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":243299,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"located","row":243300,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":243301,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":243302,"section":"","state":"To do"}
@@ -140269,7 +140269,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":245333,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":245334,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":245335,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":245336,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-cycle-counter-in-user-space","grade":"named-only","row":245336,"section":"The cycle counter in user space","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":245337,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":245361,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":245362,"section":"","state":"To do"}
@@ -151307,7 +151307,7 @@
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"located","row":262104,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262105,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip30bootkernelo","grade":"located","row":262106,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Partial"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":262107,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":262107,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262108,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262109,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#counters-profiling-and-hardware-event-counters","grade":"named-only","row":262110,"section":"Counters, profiling and hardware event counters","state":"To do"}
@@ -151316,7 +151316,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":262113,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262114,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":262115,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/syssgi.md#numa","grade":"named-only","row":262116,"section":"NUMA","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":262116,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":262117,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":262118,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":262119,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
@@ -151324,7 +151324,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":262121,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":262122,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":262123,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":262125,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#ip35-how-the-kernel-reads-the-real-time-counters-period-and-exposes-the-cycle-counter","grade":"named-only","row":262125,"section":"IP35: how the kernel reads the real-time counter's period and exposes the cycle counter","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":262126,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":262127,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":262128,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
@@ -151449,12 +151449,12 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":262265,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":262267,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262268,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262269,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":262269,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#heart-interrupt-glue-board-revision-and-cache-stubs","grade":"understood","row":262270,"section":"Heart interrupt glue, board revision and cache stubs","state":"Done"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"named-only","row":262271,"section":"Readings: `6.5.22/unix.IP30`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip30bootkernelo","grade":"located","row":262272,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"understood","row":262273,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Done"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262274,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":262274,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262275,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262277,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"named-only","row":262278,"section":"IOC3 serial ports: the `ioc3` driver","state":"To do"}
@@ -153005,7 +153005,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":263974,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":263975,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":263976,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":263977,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-cycle-counter-in-user-space","grade":"named-only","row":263977,"section":"The cycle counter in user space","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":263978,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":263979,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":263980,"section":"","state":"To do"}
@@ -162835,7 +162835,7 @@
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"located","row":279573,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"named-only","row":279574,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip32bootkernelo","grade":"understood","row":279575,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279576,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":279576,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/hwgraph-names.md#ip30-octane","grade":"named-only","row":279577,"section":"IP30 (Octane)","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#what-the-binaries-show","grade":"named-only","row":279578,"section":"What the binaries show","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279579,"section":"","state":"To do"}
@@ -162884,7 +162884,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":279652,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":279653,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":279654,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":279655,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":279655,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279656,"section":"","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip32bootkernelo","grade":"located","row":279657,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip32/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip32bootkernelo","grade":"understood","row":279658,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
@@ -162913,8 +162913,8 @@
 {"doc":"software/kernel/kernel-tracing-and-modules.md#counters-profiling-and-hardware-event-counters","grade":"named-only","row":279682,"section":"Counters, profiling and hardware event counters","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#counters-profiling-and-hardware-event-counters","grade":"named-only","row":279683,"section":"Counters, profiling and hardware event counters","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":279684,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":279685,"section":"Established","state":"To do"}
-{"doc":"software/kernel/syssgi.md#numa","grade":"named-only","row":279686,"section":"NUMA","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-cycle-counter-in-user-space","grade":"named-only","row":279685,"section":"The cycle counter in user space","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":279686,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279687,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":279690,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":279694,"section":"","state":"To do"}
@@ -163072,7 +163072,7 @@
 {"doc":"software/kernel/ip22/readings/6.5.22-io.a-ddi.o.md#readings-6522usrcpusysgenip22bootioaddio","grade":"named-only","row":279891,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/io.a(ddi.o)`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":279892,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":279893,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279895,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":279895,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279896,"section":"","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"understood","row":279897,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279899,"section":"","state":"To do"}
@@ -164420,7 +164420,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":281535,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":281536,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":281537,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":281538,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-cycle-counter-in-user-space","grade":"named-only","row":281538,"section":"The cycle counter in user space","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":281539,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":281541,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":281542,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -175108,7 +175108,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip35bootkernelo","grade":"understood","row":297994,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip35/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip35bootkernelo","grade":"located","row":297995,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":297996,"section":"QLogic SCSI controller","state":"To do"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":297997,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":297997,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":297998,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":297999,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":298000,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -175313,7 +175313,7 @@
 {"doc":"software/kernel/ip32-r10000-family-cpu-setup.md#config-and-the-secondary-cache","grade":"named-only","row":298209,"section":"Config and the secondary cache","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":298210,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip35bootkernelo","grade":"understood","row":298211,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Done"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":298212,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":298212,"section":"The tick period","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":298213,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":298214,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#counters-profiling-and-hardware-event-counters","grade":"named-only","row":298215,"section":"Counters, profiling and hardware event counters","state":"To do"}
@@ -175322,7 +175322,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298218,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":298219,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298220,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/syssgi.md#numa","grade":"named-only","row":298221,"section":"NUMA","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":298221,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":298222,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298223,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":298224,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
@@ -175330,7 +175330,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298226,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298227,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298228,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#established","grade":"named-only","row":298230,"section":"Established","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#ip35-how-the-kernel-reads-the-real-time-counters-period-and-exposes-the-cycle-counter","grade":"named-only","row":298230,"section":"IP35: how the kernel reads the real-time counter's period and exposes the cycle counter","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298231,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298232,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298233,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -175359,7 +175359,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":298256,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":298257,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"understood","row":298258,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Done"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":298259,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#what-the-kernel-does-with-the-rate","grade":"named-only","row":298259,"section":"What the kernel does with the rate","state":"To do"}
 {"doc":"software/kernel/ip27-scheduler-clock.md#ip27-kernel-scheduler-clock-the-probable-lost-interrupt-warning-and-what-linux-does-with-count-and-compare","grade":"named-only","row":298260,"section":"IP27 kernel: scheduler clock, the \"Probable lost interrupt!\" warning, and what Linux does with Count and Compare","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":298261,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298262,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -175401,14 +175401,14 @@
 {"doc":"","grade":"named-only","row":298311,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":298312,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298313,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298314,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#real-time-interrupt-set-up","grade":"located","row":298314,"section":"Real-time interrupt set-up","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip35bootkernelo","grade":"located","row":298315,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip35bootkernelo","grade":"located","row":298316,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip35bootkernelo","grade":"located","row":298317,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip35/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip35bootkernelo","grade":"located","row":298318,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip35-tod-clock.md#ip35-the-kernels-time-of-day-clock-reader-and-writer","grade":"named-only","row":298319,"section":"IP35: the kernel's time-of-day clock reader and writer","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":298320,"section":"Entries","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":298321,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-tick-period","grade":"named-only","row":298321,"section":"The tick period","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip35bootkernelo","grade":"located","row":298322,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298323,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298324,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -177240,7 +177240,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":300510,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":300511,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":300512,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":300513,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-rtc-and-cycle-counter.md#the-cycle-counter-in-user-space","grade":"named-only","row":300513,"section":"The cycle counter in user space","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":300514,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":300538,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":300539,"section":"","state":"To do"}
