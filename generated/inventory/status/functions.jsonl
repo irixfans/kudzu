@@ -23776,7 +23776,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":40802,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":40803,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"understood","row":40804,"section":"Readings: `6.5.22/unix.IP35`","state":"Done"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#what-the-driver-calls-e","grade":"named-only","row":40805,"section":"What the driver calls (E)","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#which-machines-read-the-eeprom","grade":"named-only","row":40805,"section":"Which machines read the EEPROM","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-eeprom.o.md#readings-6522usrcpusysgenip35booteepromo","grade":"named-only","row":40806,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/eeprom.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":40807,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":40808,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -25171,9 +25171,9 @@
 {"doc":"software/kernel/kernel-tracing-and-modules.md#hooks-on-the-system-call-path","grade":"named-only","row":42229,"section":"Hooks on the system call path","state":"To do"}
 {"doc":"software/kernel/native-fs-flush-and-loading.md#1-disk-write-cache-there-is-no-flush-and-no-barrier","grade":"located","row":42230,"section":"1. Disk write cache: there is no flush and no barrier","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":42233,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q3-board-area-to-_nic-text-e","grade":"named-only","row":42234,"section":"Q3. Board area to `_nic` text (E)","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":42236,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q1-which-component-and-area-e-for-the-kernel-u-for-the-l1-side","grade":"named-only","row":42240,"section":"Q1. Which component and area (E for the kernel, U for the L1 side)","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-label","grade":"named-only","row":42234,"section":"The label","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-label","grade":"named-only","row":42236,"section":"The label","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-read","grade":"named-only","row":42240,"section":"The read","state":"To do"}
 {"doc":"formats/klconfig/README.md#what-reads-the-ip35-name-list-and-what-ip59-changes","grade":"named-only","row":42241,"section":"What reads the IP35 name list, and what IP59 changes","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"located","row":42242,"section":"Readings: `6.5.22/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/hwgraph.md#ip35-differences","grade":"named-only","row":42243,"section":"IP35 differences","state":"To do"}
@@ -25190,11 +25190,11 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":42254,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"located","row":42255,"section":"Readings: `6.5.22/unix.IP35`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":42256,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q1-which-component-and-area-e-for-the-kernel-u-for-the-l1-side","grade":"named-only","row":42257,"section":"Q1. Which component and area (E for the kernel, U for the L1 side)","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#request-and-reply","grade":"named-only","row":42257,"section":"Request and reply","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":42258,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"named-only","row":42259,"section":"Readings: `6.5.22/unix.IP35`","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q3-board-area-to-_nic-text-e","grade":"named-only","row":42260,"section":"Q3. Board area to `_nic` text (E)","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q3-board-area-to-_nic-text-e","grade":"named-only","row":42261,"section":"Q3. Board area to `_nic` text (E)","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-board-area","grade":"named-only","row":42260,"section":"The board area","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-board-area","grade":"named-only","row":42261,"section":"The board area","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":42262,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":42263,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":42264,"section":"","state":"To do"}
@@ -65919,7 +65919,7 @@
 {"doc":"software/kernel/ip30-kernel-functions.md#graphics-board-odyssey-attach-as-the-kernel-sees-it","grade":"named-only","row":98311,"section":"Graphics board (Odyssey) attach as the kernel sees it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":98312,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#graphics-board-odyssey-attach-as-the-kernel-sees-it","grade":"named-only","row":98313,"section":"Graphics board (Odyssey) attach as the kernel sees it","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":98314,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#ip35-kernel-the-graphics-board-eeprom-label-path-6530","grade":"named-only","row":98314,"section":"IP35 kernel: the graphics board EEPROM label path (6.5.30)","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#graphics-board-odyssey-attach-as-the-kernel-sees-it","grade":"named-only","row":98315,"section":"Graphics board (Odyssey) attach as the kernel sees it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":98316,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#graphics-board-odyssey-attach-as-the-kernel-sees-it","grade":"named-only","row":98317,"section":"Graphics board (Odyssey) attach as the kernel sees it","state":"To do"}
@@ -83002,9 +83002,9 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122875,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122876,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122886,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q3-board-area-to-_nic-text-e","grade":"named-only","row":122887,"section":"Q3. Board area to `_nic` text (E)","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122889,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q1-which-component-and-area-e-for-the-kernel-u-for-the-l1-side","grade":"named-only","row":122893,"section":"Q1. Which component and area (E for the kernel, U for the L1 side)","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-label","grade":"named-only","row":122887,"section":"The label","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-label","grade":"named-only","row":122889,"section":"The label","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-read","grade":"named-only","row":122893,"section":"The read","state":"To do"}
 {"doc":"formats/klconfig/README.md#what-reads-the-ip35-name-list-and-what-ip59-changes","grade":"named-only","row":122894,"section":"What reads the IP35 name list, and what IP59 changes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122895,"section":"","state":"To do"}
 {"doc":"software/kernel/hwgraph.md#ip35-differences","grade":"named-only","row":122896,"section":"IP35 differences","state":"To do"}
@@ -83021,11 +83021,11 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122907,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-eeprom.o.md#readings-6522usrcpusysgenip35booteepromo","grade":"understood","row":122908,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/eeprom.o`","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122909,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q1-which-component-and-area-e-for-the-kernel-u-for-the-l1-side","grade":"named-only","row":122910,"section":"Q1. Which component and area (E for the kernel, U for the L1 side)","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#request-and-reply","grade":"named-only","row":122910,"section":"Request and reply","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122911,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"named-only","row":122912,"section":"Readings: `6.5.22/unix.IP35`","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q3-board-area-to-_nic-text-e","grade":"named-only","row":122913,"section":"Q3. Board area to `_nic` text (E)","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q3-board-area-to-_nic-text-e","grade":"named-only","row":122914,"section":"Q3. Board area to `_nic` text (E)","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-board-area","grade":"named-only","row":122913,"section":"The board area","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-board-area","grade":"named-only","row":122914,"section":"The board area","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122915,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122916,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122917,"section":"","state":"To do"}
@@ -85237,7 +85237,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":126305,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":126306,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip35bootkernelo","grade":"understood","row":126307,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Done"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#what-the-driver-calls-e","grade":"named-only","row":126308,"section":"What the driver calls (E)","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#which-machines-read-the-eeprom","grade":"named-only","row":126308,"section":"Which machines read the EEPROM","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-eeprom.o.md#readings-6522usrcpusysgenip35booteepromo","grade":"named-only","row":126309,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/eeprom.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":126310,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":126311,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -88960,7 +88960,7 @@
 {"doc":"software/kernel/ip30-kernel-functions.md#graphics-board-odyssey-attach-as-the-kernel-sees-it","grade":"named-only","row":130509,"section":"Graphics board (Odyssey) attach as the kernel sees it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":130510,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#graphics-board-odyssey-attach-as-the-kernel-sees-it","grade":"named-only","row":130511,"section":"Graphics board (Odyssey) attach as the kernel sees it","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":130512,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#ip35-kernel-the-graphics-board-eeprom-label-path-6530","grade":"named-only","row":130512,"section":"IP35 kernel: the graphics board EEPROM label path (6.5.30)","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#graphics-board-odyssey-attach-as-the-kernel-sees-it","grade":"named-only","row":130513,"section":"Graphics board (Odyssey) attach as the kernel sees it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":130514,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#graphics-board-odyssey-attach-as-the-kernel-sees-it","grade":"named-only","row":130515,"section":"Graphics board (Odyssey) attach as the kernel sees it","state":"To do"}
@@ -95908,7 +95908,7 @@
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"named-only","row":151046,"section":"Interrupt connections","state":"To do"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootidbgo","grade":"named-only","row":151048,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/idbg.o`","state":"To do"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":151055,"section":"QLogic SCSI controller","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q3-board-area-to-_nic-text-e","grade":"named-only","row":151065,"section":"Q3. Board area to `_nic` text (E)","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-label","grade":"named-only","row":151065,"section":"The label","state":"To do"}
 {"doc":"software/kernel/input-path.md#the-stock-wacom-module-and-the-attach-sequence","grade":"named-only","row":151068,"section":"The stock Wacom module and the attach sequence","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#45-log_write-0x20-e","grade":"named-only","row":151079,"section":"4.5 LOG_WRITE (0x20) (E)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#why-the-open-fails-when-videod-is-not-serving","grade":"named-only","row":151081,"section":"Why the open fails when `videod` is not serving","state":"To do"}
@@ -121951,7 +121951,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":220793,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":220794,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"understood","row":220795,"section":"Readings: `6.5.30/unix.IP35`","state":"Done"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#what-the-driver-calls-e","grade":"named-only","row":220796,"section":"What the driver calls (E)","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#which-machines-read-the-eeprom","grade":"named-only","row":220796,"section":"Which machines read the EEPROM","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-eeprom.o.md#readings-6522usrcpusysgenip35booteepromo","grade":"named-only","row":220797,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/eeprom.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":220798,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":220799,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -123346,9 +123346,9 @@
 {"doc":"software/kernel/kernel-tracing-and-modules.md#hooks-on-the-system-call-path","grade":"named-only","row":222253,"section":"Hooks on the system call path","state":"To do"}
 {"doc":"software/kernel/native-fs-flush-and-loading.md#1-disk-write-cache-there-is-no-flush-and-no-barrier","grade":"located","row":222254,"section":"1. Disk write cache: there is no flush and no barrier","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":222257,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q3-board-area-to-_nic-text-e","grade":"named-only","row":222258,"section":"Q3. Board area to `_nic` text (E)","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":222260,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q1-which-component-and-area-e-for-the-kernel-u-for-the-l1-side","grade":"named-only","row":222264,"section":"Q1. Which component and area (E for the kernel, U for the L1 side)","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-label","grade":"named-only","row":222258,"section":"The label","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-label","grade":"named-only","row":222260,"section":"The label","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-read","grade":"named-only","row":222264,"section":"The read","state":"To do"}
 {"doc":"formats/klconfig/README.md#what-reads-the-ip35-name-list-and-what-ip59-changes","grade":"named-only","row":222265,"section":"What reads the IP35 name list, and what IP59 changes","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":222266,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/hwgraph.md#ip35-differences","grade":"named-only","row":222267,"section":"IP35 differences","state":"To do"}
@@ -123365,11 +123365,11 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":222278,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":222279,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":222280,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q1-which-component-and-area-e-for-the-kernel-u-for-the-l1-side","grade":"named-only","row":222281,"section":"Q1. Which component and area (E for the kernel, U for the L1 side)","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#request-and-reply","grade":"named-only","row":222281,"section":"Request and reply","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":222282,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"named-only","row":222283,"section":"Readings: `6.5.22/unix.IP35`","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q3-board-area-to-_nic-text-e","grade":"named-only","row":222284,"section":"Q3. Board area to `_nic` text (E)","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q3-board-area-to-_nic-text-e","grade":"named-only","row":222285,"section":"Q3. Board area to `_nic` text (E)","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-board-area","grade":"named-only","row":222284,"section":"The board area","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-board-area","grade":"named-only","row":222285,"section":"The board area","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":222286,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":222287,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":222288,"section":"","state":"To do"}
@@ -153852,7 +153852,7 @@
 {"doc":"software/kernel/ip30-kernel-functions.md#graphics-board-odyssey-attach-as-the-kernel-sees-it","grade":"named-only","row":265315,"section":"Graphics board (Odyssey) attach as the kernel sees it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":265316,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#graphics-board-odyssey-attach-as-the-kernel-sees-it","grade":"named-only","row":265317,"section":"Graphics board (Odyssey) attach as the kernel sees it","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":265318,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#ip35-kernel-the-graphics-board-eeprom-label-path-6530","grade":"named-only","row":265318,"section":"IP35 kernel: the graphics board EEPROM label path (6.5.30)","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#graphics-board-odyssey-attach-as-the-kernel-sees-it","grade":"named-only","row":265319,"section":"Graphics board (Odyssey) attach as the kernel sees it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":265320,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#graphics-board-odyssey-attach-as-the-kernel-sees-it","grade":"named-only","row":265321,"section":"Graphics board (Odyssey) attach as the kernel sees it","state":"To do"}
@@ -172383,9 +172383,9 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293600,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293601,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293611,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q3-board-area-to-_nic-text-e","grade":"named-only","row":293612,"section":"Q3. Board area to `_nic` text (E)","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293614,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q1-which-component-and-area-e-for-the-kernel-u-for-the-l1-side","grade":"named-only","row":293618,"section":"Q1. Which component and area (E for the kernel, U for the L1 side)","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-label","grade":"named-only","row":293612,"section":"The label","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-label","grade":"named-only","row":293614,"section":"The label","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-read","grade":"named-only","row":293618,"section":"The read","state":"To do"}
 {"doc":"formats/klconfig/README.md#what-reads-the-ip35-name-list-and-what-ip59-changes","grade":"named-only","row":293619,"section":"What reads the IP35 name list, and what IP59 changes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293620,"section":"","state":"To do"}
 {"doc":"software/kernel/hwgraph.md#ip35-differences","grade":"named-only","row":293621,"section":"IP35 differences","state":"To do"}
@@ -172402,11 +172402,11 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293632,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-eeprom.o.md#readings-6522usrcpusysgenip35booteepromo","grade":"understood","row":293633,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/eeprom.o`","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293634,"section":"","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q1-which-component-and-area-e-for-the-kernel-u-for-the-l1-side","grade":"named-only","row":293635,"section":"Q1. Which component and area (E for the kernel, U for the L1 side)","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#request-and-reply","grade":"named-only","row":293635,"section":"Request and reply","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293636,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"named-only","row":293637,"section":"Readings: `6.5.22/unix.IP35`","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q3-board-area-to-_nic-text-e","grade":"named-only","row":293638,"section":"Q3. Board area to `_nic` text (E)","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q3-board-area-to-_nic-text-e","grade":"named-only","row":293639,"section":"Q3. Board area to `_nic` text (E)","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-board-area","grade":"named-only","row":293638,"section":"The board area","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-board-area","grade":"named-only","row":293639,"section":"The board area","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293640,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293641,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293642,"section":"","state":"To do"}
@@ -174629,7 +174629,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":297442,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":297443,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip35bootkernelo","grade":"understood","row":297444,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Done"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#what-the-driver-calls-e","grade":"named-only","row":297445,"section":"What the driver calls (E)","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#which-machines-read-the-eeprom","grade":"named-only","row":297445,"section":"Which machines read the EEPROM","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-eeprom.o.md#readings-6522usrcpusysgenip35booteepromo","grade":"named-only","row":297446,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/eeprom.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":297447,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":297448,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -178295,7 +178295,7 @@
 {"doc":"software/kernel/ip30-kernel-functions.md#graphics-board-odyssey-attach-as-the-kernel-sees-it","grade":"named-only","row":301807,"section":"Graphics board (Odyssey) attach as the kernel sees it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":301808,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#graphics-board-odyssey-attach-as-the-kernel-sees-it","grade":"named-only","row":301809,"section":"Graphics board (Odyssey) attach as the kernel sees it","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":301810,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#ip35-kernel-the-graphics-board-eeprom-label-path-6530","grade":"named-only","row":301810,"section":"IP35 kernel: the graphics board EEPROM label path (6.5.30)","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#graphics-board-odyssey-attach-as-the-kernel-sees-it","grade":"named-only","row":301811,"section":"Graphics board (Odyssey) attach as the kernel sees it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":301812,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#graphics-board-odyssey-attach-as-the-kernel-sees-it","grade":"named-only","row":301813,"section":"Graphics board (Odyssey) attach as the kernel sees it","state":"To do"}
@@ -185368,7 +185368,7 @@
 {"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"named-only","row":323721,"section":"Interrupt connections","state":"To do"}
 {"doc":"software/kernel/kernel-debug-signatures.md#6530usrcpusysgenip35bootidbgo","grade":"named-only","row":323723,"section":"`6.5.30/usr/cpu/sysgen/IP35boot/idbg.o`","state":"To do"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":323730,"section":"QLogic SCSI controller","state":"To do"}
-{"doc":"software/kernel/ip35-graphics-eeprom-label.md#q3-board-area-to-_nic-text-e","grade":"named-only","row":323743,"section":"Q3. Board area to `_nic` text (E)","state":"To do"}
+{"doc":"software/kernel/ip35-graphics-eeprom-label.md#the-label","grade":"named-only","row":323743,"section":"The label","state":"To do"}
 {"doc":"software/kernel/input-path.md#the-stock-wacom-module-and-the-attach-sequence","grade":"named-only","row":323746,"section":"The stock Wacom module and the attach sequence","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#45-log_write-0x20-e","grade":"named-only","row":323757,"section":"4.5 LOG_WRITE (0x20) (E)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#why-the-open-fails-when-videod-is-not-serving","grade":"named-only","row":323759,"section":"Why the open fails when `videod` is not serving","state":"To do"}
