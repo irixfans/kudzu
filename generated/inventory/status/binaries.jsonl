@@ -413,7 +413,7 @@
 {"doc":"references/irix-files.md#1-irix-6530-primary","grade":"named-only","row":4016,"section":"1. IRIX 6.5.30 (primary)","state":"To do"}
 {"doc":"software/kernel/resource-control.md#request-layout-from-the-user-library","grade":"named-only","row":4017,"section":"Request layout from the user library","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#quickstart-and-library-versioning","grade":"named-only","row":4018,"section":"Quickstart and library versioning","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#divo-software","grade":"named-only","row":4020,"section":"DIVO software","state":"To do"}
+{"doc":"software/video/dmedia-video-drivers.md#what-was-read","grade":"named-only","row":4020,"section":"What was read","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":4021,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"references/irix-files.md#1-irix-6530-primary","grade":"named-only","row":4022,"section":"1. IRIX 6.5.30 (primary)","state":"To do"}
 {"doc":"references/irix-files.md#1-irix-6530-primary","grade":"named-only","row":4023,"section":"1. IRIX 6.5.30 (primary)","state":"To do"}
@@ -857,7 +857,7 @@
 {"doc":"software/video/dmedia-video-drivers.md#divo-software","grade":"named-only","row":7561,"section":"DIVO software","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#divo-software","grade":"named-only","row":7563,"section":"DIVO software","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#divo-software","grade":"named-only","row":7564,"section":"DIVO software","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#what-was-read","grade":"named-only","row":7573,"section":"What was read","state":"To do"}
+{"doc":"software/video/dmedia-video-drivers.md#irix-software-for-the-dm2-xt-digvid-and-divo-video-boards","grade":"named-only","row":7573,"section":"IRIX software for the DM2 (XT-DIGVID) and DIVO video boards","state":"To do"}
 {"doc":"COVERAGE.md#scope","grade":"named-only","row":7576,"section":"Scope","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#what-was-read","grade":"named-only","row":7581,"section":"What was read","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":7582,"section":"Sources","state":"To do"}

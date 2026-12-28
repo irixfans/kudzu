@@ -187843,22 +187843,16 @@
 {"doc":"software/kernel/ip22/readings/6.5.22-numa.a-migr_engine.o.md#readings-6522usrcpusysgenip22bootnumaamigr_engineo","grade":"named-only","row":352934,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/numa.a(migr_engine.o)`","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":352938,"section":"How a program is started","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#divo-software","grade":"named-only","row":352946,"section":"DIVO software","state":"To do"}
-{"doc":"","grade":"named-only","row":352953,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#divo-software","grade":"named-only","row":352961,"section":"DIVO software","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#divo-software","grade":"named-only","row":352962,"section":"DIVO software","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#unknown-with-the-route","grade":"named-only","row":352970,"section":"Unknown, with the route","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#divo-software","grade":"named-only","row":352980,"section":"DIVO software","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#divo-software","grade":"named-only","row":353036,"section":"DIVO software","state":"To do"}
-{"doc":"","grade":"named-only","row":353043,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#divo-software","grade":"named-only","row":353051,"section":"DIVO software","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#divo-software","grade":"named-only","row":353052,"section":"DIVO software","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#unknown-with-the-route","grade":"named-only","row":353060,"section":"Unknown, with the route","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#divo-software","grade":"named-only","row":353070,"section":"DIVO software","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#divo-software","grade":"named-only","row":353126,"section":"DIVO software","state":"To do"}
-{"doc":"","grade":"named-only","row":353133,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#divo-software","grade":"named-only","row":353141,"section":"DIVO software","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#divo-software","grade":"named-only","row":353142,"section":"DIVO software","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#unknown-with-the-route","grade":"named-only","row":353150,"section":"Unknown, with the route","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#divo-software","grade":"named-only","row":353160,"section":"DIVO software","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":353209,"section":"How a program is started","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#hooks-on-the-system-call-path","grade":"named-only","row":353210,"section":"Hooks on the system call path","state":"To do"}
@@ -188098,6 +188092,8 @@
 {"doc":"software/kernel/hwgraph-paths.md#ioconfig","grade":"named-only","row":357154,"section":"ioconfig","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":357160,"section":"B. Where it lives","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":357261,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/video/dmedia-video-drivers.md#start-up","grade":"named-only","row":357360,"section":"Start-up","state":"To do"}
+{"doc":"software/video/dmedia-video-drivers.md#start-up","grade":"named-only","row":357363,"section":"Start-up","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#divo-software","grade":"named-only","row":357397,"section":"DIVO software","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#divo-software","grade":"named-only","row":357402,"section":"DIVO software","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#divo-software","grade":"named-only","row":357440,"section":"DIVO software","state":"To do"}

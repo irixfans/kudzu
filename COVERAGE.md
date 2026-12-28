@@ -37,7 +37,7 @@ The share of understood rows that an independent audit found real when it re-der
 |---|---:|---:|---|
 | functions | 100.0% | 6 | 2026-11-02 |
 
-Cross-workspace role check: compared 1052 entries with the entries of chips and crime for the same function and capped 0 at Partial (the role text is the sibling's, at least 90% alike, and states no offset, immediate value or callee address of its own build).
+Cross-workspace role check: compared 1053 entries with the entries of chips and crime for the same function and capped 0 at Partial (the role text is the sibling's, at least 90% alike, and states no offset, immediate value or callee address of its own build).
 
 Inputs (also in [summary.json](generated/inventory/summary.json)): root manifest 3e48bad82ea245ea, 2935 files; sibling chips 28e1aa25a66a; sibling crime 30abd3e93db1.
 
