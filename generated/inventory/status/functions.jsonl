@@ -16096,7 +16096,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31120,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31121,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31122,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#why-the-phy-is-re-initialised-about-once-a-second-tg_watchdog-0x81d8","grade":"named-only","row":31123,"section":"Why the PHY is re-initialised about once a second (`tg_watchdog`, 0x81d8)","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#phy-and-link-state","grade":"named-only","row":31123,"section":"PHY and link state","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":31124,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31125,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31126,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -16105,7 +16105,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31129,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":31130,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31131,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#is-it-in-the-origin-200-kernel-and-what-does-it-match","grade":"named-only","row":31132,"section":"Is it in the Origin 200 kernel, and what does it match","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#which-controllers-it-takes","grade":"named-only","row":31132,"section":"Which controllers it takes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31133,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tg-driver.md#which-controllers-it-accepts","grade":"named-only","row":31134,"section":"Which controllers it accepts","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":31135,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
@@ -16123,7 +16123,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31147,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31148,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31149,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#receive-status-block-and-the-0xc0000000000dc57c-fault","grade":"named-only","row":31150,"section":"Receive: status block and the 0xc0000000000dc57c fault","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#ip27-the-gigabit-ethernet-driver-tg-broadcom-bcm5701--bcm5704-on-origin-200-and-origin-2000-kernels","grade":"named-only","row":31150,"section":"IP27: the gigabit Ethernet driver (`tg`, Broadcom BCM5701 / BCM5704) on Origin 200 and Origin 2000 kernels","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31151,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31152,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31153,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -27219,7 +27219,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44566,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44567,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44568,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#why-the-phy-is-re-initialised-about-once-a-second-tg_watchdog-0x81d8","grade":"named-only","row":44569,"section":"Why the PHY is re-initialised about once a second (`tg_watchdog`, 0x81d8)","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#phy-and-link-state","grade":"named-only","row":44569,"section":"PHY and link state","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":44570,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44571,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44572,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -27228,7 +27228,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44575,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":44576,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44577,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#is-it-in-the-origin-200-kernel-and-what-does-it-match","grade":"named-only","row":44578,"section":"Is it in the Origin 200 kernel, and what does it match","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#which-controllers-it-takes","grade":"named-only","row":44578,"section":"Which controllers it takes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44579,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tg-driver.md#which-controllers-it-accepts","grade":"named-only","row":44580,"section":"Which controllers it accepts","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":44581,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
@@ -27246,7 +27246,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44593,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44594,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44595,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#receive-status-block-and-the-0xc0000000000dc57c-fault","grade":"named-only","row":44596,"section":"Receive: status block and the 0xc0000000000dc57c fault","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#ip27-the-gigabit-ethernet-driver-tg-broadcom-bcm5701--bcm5704-on-origin-200-and-origin-2000-kernels","grade":"named-only","row":44596,"section":"IP27: the gigabit Ethernet driver (`tg`, Broadcom BCM5701 / BCM5704) on Origin 200 and Origin 2000 kernels","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44597,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44598,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44599,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -49028,7 +49028,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75194,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75195,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75196,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#why-the-phy-is-re-initialised-about-once-a-second-tg_watchdog-0x81d8","grade":"named-only","row":75197,"section":"Why the PHY is re-initialised about once a second (`tg_watchdog`, 0x81d8)","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#phy-and-link-state","grade":"named-only","row":75197,"section":"PHY and link state","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":75198,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75199,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75200,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -49037,7 +49037,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75203,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":75204,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75205,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#is-it-in-the-origin-200-kernel-and-what-does-it-match","grade":"named-only","row":75206,"section":"Is it in the Origin 200 kernel, and what does it match","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#which-controllers-it-takes","grade":"named-only","row":75206,"section":"Which controllers it takes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75207,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tg-driver.md#which-controllers-it-accepts","grade":"named-only","row":75208,"section":"Which controllers it accepts","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":75209,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
@@ -49055,7 +49055,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75221,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75222,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75223,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#receive-status-block-and-the-0xc0000000000dc57c-fault","grade":"named-only","row":75224,"section":"Receive: status block and the 0xc0000000000dc57c fault","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#ip27-the-gigabit-ethernet-driver-tg-broadcom-bcm5701--bcm5704-on-origin-200-and-origin-2000-kernels","grade":"named-only","row":75224,"section":"IP27: the gigabit Ethernet driver (`tg`, Broadcom BCM5701 / BCM5704) on Origin 200 and Origin 2000 kernels","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75225,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75226,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75227,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -62741,7 +62741,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94112,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94113,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94114,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#why-the-phy-is-re-initialised-about-once-a-second-tg_watchdog-0x81d8","grade":"named-only","row":94115,"section":"Why the PHY is re-initialised about once a second (`tg_watchdog`, 0x81d8)","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#phy-and-link-state","grade":"named-only","row":94115,"section":"PHY and link state","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":94116,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94117,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94118,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -62750,7 +62750,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94121,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":94122,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94123,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#is-it-in-the-origin-200-kernel-and-what-does-it-match","grade":"named-only","row":94124,"section":"Is it in the Origin 200 kernel, and what does it match","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#which-controllers-it-takes","grade":"named-only","row":94124,"section":"Which controllers it takes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94125,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tg-driver.md#which-controllers-it-accepts","grade":"named-only","row":94126,"section":"Which controllers it accepts","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":94127,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
@@ -62768,7 +62768,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94139,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94140,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94141,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#receive-status-block-and-the-0xc0000000000dc57c-fault","grade":"named-only","row":94142,"section":"Receive: status block and the 0xc0000000000dc57c fault","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#ip27-the-gigabit-ethernet-driver-tg-broadcom-bcm5701--bcm5704-on-origin-200-and-origin-2000-kernels","grade":"named-only","row":94142,"section":"IP27: the gigabit Ethernet driver (`tg`, Broadcom BCM5701 / BCM5704) on Origin 200 and Origin 2000 kernels","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94143,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94144,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94145,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -84507,7 +84507,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125205,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125206,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125207,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#why-the-phy-is-re-initialised-about-once-a-second-tg_watchdog-0x81d8","grade":"named-only","row":125208,"section":"Why the PHY is re-initialised about once a second (`tg_watchdog`, 0x81d8)","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#phy-and-link-state","grade":"named-only","row":125208,"section":"PHY and link state","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":125209,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125210,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125211,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -84516,7 +84516,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125214,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":125215,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125216,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#is-it-in-the-origin-200-kernel-and-what-does-it-match","grade":"named-only","row":125217,"section":"Is it in the Origin 200 kernel, and what does it match","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#which-controllers-it-takes","grade":"named-only","row":125217,"section":"Which controllers it takes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125218,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tg-driver.md#which-controllers-it-accepts","grade":"named-only","row":125219,"section":"Which controllers it accepts","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":125220,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
@@ -84534,7 +84534,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125232,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125233,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125234,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#receive-status-block-and-the-0xc0000000000dc57c-fault","grade":"named-only","row":125235,"section":"Receive: status block and the 0xc0000000000dc57c fault","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#ip27-the-gigabit-ethernet-driver-tg-broadcom-bcm5701--bcm5704-on-origin-200-and-origin-2000-kernels","grade":"named-only","row":125235,"section":"IP27: the gigabit Ethernet driver (`tg`, Broadcom BCM5701 / BCM5704) on Origin 200 and Origin 2000 kernels","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125236,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125237,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125238,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -103550,7 +103550,6 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197398,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197399,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197400,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#dma-mapping-of-buffers-versus-rings-what-bus-addresses-to-expect","grade":"named-only","row":197401,"section":"DMA mapping of buffers versus rings (what bus addresses to expect)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197402,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197403,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197404,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -103571,7 +103570,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197419,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197420,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197421,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#why-the-phy-is-re-initialised-about-once-a-second-tg_watchdog-0x81d8","grade":"named-only","row":197422,"section":"Why the PHY is re-initialised about once a second (`tg_watchdog`, 0x81d8)","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#phy-and-link-state","grade":"named-only","row":197422,"section":"PHY and link state","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":197423,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197424,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197425,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -103580,7 +103579,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197428,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":197429,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197430,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#is-it-in-the-origin-200-kernel-and-what-does-it-match","grade":"named-only","row":197431,"section":"Is it in the Origin 200 kernel, and what does it match","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#which-controllers-it-takes","grade":"named-only","row":197431,"section":"Which controllers it takes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197432,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tg-driver.md#which-controllers-it-accepts","grade":"named-only","row":197433,"section":"Which controllers it accepts","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":197434,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
@@ -103597,7 +103596,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197445,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197446,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197447,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#receive-status-block-and-the-0xc0000000000dc57c-fault","grade":"named-only","row":197448,"section":"Receive: status block and the 0xc0000000000dc57c fault","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#ip27-the-gigabit-ethernet-driver-tg-broadcom-bcm5701--bcm5704-on-origin-200-and-origin-2000-kernels","grade":"named-only","row":197448,"section":"IP27: the gigabit Ethernet driver (`tg`, Broadcom BCM5701 / BCM5704) on Origin 200 and Origin 2000 kernels","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197449,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197450,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197451,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -113983,7 +113982,6 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210321,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210322,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210323,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#dma-mapping-of-buffers-versus-rings-what-bus-addresses-to-expect","grade":"named-only","row":210324,"section":"DMA mapping of buffers versus rings (what bus addresses to expect)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210325,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210326,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210327,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -114004,7 +114002,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210342,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210343,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210344,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#why-the-phy-is-re-initialised-about-once-a-second-tg_watchdog-0x81d8","grade":"named-only","row":210345,"section":"Why the PHY is re-initialised about once a second (`tg_watchdog`, 0x81d8)","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#phy-and-link-state","grade":"named-only","row":210345,"section":"PHY and link state","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":210346,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210347,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210348,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -114013,7 +114011,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210351,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":210352,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210353,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#is-it-in-the-origin-200-kernel-and-what-does-it-match","grade":"named-only","row":210354,"section":"Is it in the Origin 200 kernel, and what does it match","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#which-controllers-it-takes","grade":"named-only","row":210354,"section":"Which controllers it takes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210355,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tg-driver.md#which-controllers-it-accepts","grade":"named-only","row":210356,"section":"Which controllers it accepts","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":210357,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
@@ -114030,7 +114028,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210368,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210369,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210370,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#receive-status-block-and-the-0xc0000000000dc57c-fault","grade":"named-only","row":210371,"section":"Receive: status block and the 0xc0000000000dc57c fault","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#ip27-the-gigabit-ethernet-driver-tg-broadcom-bcm5701--bcm5704-on-origin-200-and-origin-2000-kernels","grade":"named-only","row":210371,"section":"IP27: the gigabit Ethernet driver (`tg`, Broadcom BCM5701 / BCM5704) on Origin 200 and Origin 2000 kernels","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210372,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210373,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210374,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -125326,7 +125324,6 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224751,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224752,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224753,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#dma-mapping-of-buffers-versus-rings-what-bus-addresses-to-expect","grade":"named-only","row":224754,"section":"DMA mapping of buffers versus rings (what bus addresses to expect)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224755,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224756,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224757,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -125347,7 +125344,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224772,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224773,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224774,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#why-the-phy-is-re-initialised-about-once-a-second-tg_watchdog-0x81d8","grade":"named-only","row":224775,"section":"Why the PHY is re-initialised about once a second (`tg_watchdog`, 0x81d8)","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#phy-and-link-state","grade":"named-only","row":224775,"section":"PHY and link state","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":224776,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224777,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224778,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -125356,7 +125353,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224781,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":224782,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224783,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#is-it-in-the-origin-200-kernel-and-what-does-it-match","grade":"named-only","row":224784,"section":"Is it in the Origin 200 kernel, and what does it match","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#which-controllers-it-takes","grade":"named-only","row":224784,"section":"Which controllers it takes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224785,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tg-driver.md#which-controllers-it-accepts","grade":"named-only","row":224786,"section":"Which controllers it accepts","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":224787,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
@@ -125373,7 +125370,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224798,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224799,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224800,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#receive-status-block-and-the-0xc0000000000dc57c-fault","grade":"named-only","row":224801,"section":"Receive: status block and the 0xc0000000000dc57c fault","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#ip27-the-gigabit-ethernet-driver-tg-broadcom-bcm5701--bcm5704-on-origin-200-and-origin-2000-kernels","grade":"named-only","row":224801,"section":"IP27: the gigabit Ethernet driver (`tg`, Broadcom BCM5701 / BCM5704) on Origin 200 and Origin 2000 kernels","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224802,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224803,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224804,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -136876,7 +136873,6 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241228,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241229,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241230,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#dma-mapping-of-buffers-versus-rings-what-bus-addresses-to-expect","grade":"named-only","row":241231,"section":"DMA mapping of buffers versus rings (what bus addresses to expect)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241232,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241233,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241234,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -136897,7 +136893,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241249,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241250,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241251,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#why-the-phy-is-re-initialised-about-once-a-second-tg_watchdog-0x81d8","grade":"named-only","row":241252,"section":"Why the PHY is re-initialised about once a second (`tg_watchdog`, 0x81d8)","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#phy-and-link-state","grade":"named-only","row":241252,"section":"PHY and link state","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":241253,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241254,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241255,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -136906,7 +136902,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241258,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":241259,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241260,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#is-it-in-the-origin-200-kernel-and-what-does-it-match","grade":"named-only","row":241261,"section":"Is it in the Origin 200 kernel, and what does it match","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#which-controllers-it-takes","grade":"named-only","row":241261,"section":"Which controllers it takes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241262,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tg-driver.md#which-controllers-it-accepts","grade":"named-only","row":241263,"section":"Which controllers it accepts","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":241264,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
@@ -136923,7 +136919,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241275,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241276,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241277,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#receive-status-block-and-the-0xc0000000000dc57c-fault","grade":"named-only","row":241278,"section":"Receive: status block and the 0xc0000000000dc57c fault","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#ip27-the-gigabit-ethernet-driver-tg-broadcom-bcm5701--bcm5704-on-origin-200-and-origin-2000-kernels","grade":"named-only","row":241278,"section":"IP27: the gigabit Ethernet driver (`tg`, Broadcom BCM5701 / BCM5704) on Origin 200 and Origin 2000 kernels","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241279,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241280,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241281,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -150623,7 +150619,6 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261054,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261055,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261056,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#dma-mapping-of-buffers-versus-rings-what-bus-addresses-to-expect","grade":"named-only","row":261057,"section":"DMA mapping of buffers versus rings (what bus addresses to expect)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261058,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261059,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261060,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -150644,7 +150639,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261075,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261076,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261077,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#why-the-phy-is-re-initialised-about-once-a-second-tg_watchdog-0x81d8","grade":"named-only","row":261078,"section":"Why the PHY is re-initialised about once a second (`tg_watchdog`, 0x81d8)","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#phy-and-link-state","grade":"named-only","row":261078,"section":"PHY and link state","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":261079,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261080,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261081,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -150653,7 +150648,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261084,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":261085,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261086,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#is-it-in-the-origin-200-kernel-and-what-does-it-match","grade":"named-only","row":261087,"section":"Is it in the Origin 200 kernel, and what does it match","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#which-controllers-it-takes","grade":"named-only","row":261087,"section":"Which controllers it takes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261088,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tg-driver.md#which-controllers-it-accepts","grade":"named-only","row":261089,"section":"Which controllers it accepts","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":261090,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
@@ -150670,7 +150665,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261101,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261102,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261103,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#receive-status-block-and-the-0xc0000000000dc57c-fault","grade":"named-only","row":261104,"section":"Receive: status block and the 0xc0000000000dc57c fault","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#ip27-the-gigabit-ethernet-driver-tg-broadcom-bcm5701--bcm5704-on-origin-200-and-origin-2000-kernels","grade":"named-only","row":261104,"section":"IP27: the gigabit Ethernet driver (`tg`, Broadcom BCM5701 / BCM5704) on Origin 200 and Origin 2000 kernels","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261105,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261106,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261107,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -173831,7 +173826,6 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296135,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296136,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296137,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#dma-mapping-of-buffers-versus-rings-what-bus-addresses-to-expect","grade":"named-only","row":296138,"section":"DMA mapping of buffers versus rings (what bus addresses to expect)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296139,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296140,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296141,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -173852,7 +173846,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296156,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296157,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296158,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#why-the-phy-is-re-initialised-about-once-a-second-tg_watchdog-0x81d8","grade":"named-only","row":296159,"section":"Why the PHY is re-initialised about once a second (`tg_watchdog`, 0x81d8)","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#phy-and-link-state","grade":"named-only","row":296159,"section":"PHY and link state","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":296160,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296161,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296162,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -173861,7 +173855,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296165,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":296166,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296167,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#is-it-in-the-origin-200-kernel-and-what-does-it-match","grade":"named-only","row":296168,"section":"Is it in the Origin 200 kernel, and what does it match","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#which-controllers-it-takes","grade":"named-only","row":296168,"section":"Which controllers it takes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296169,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-tg-driver.md#which-controllers-it-accepts","grade":"named-only","row":296170,"section":"Which controllers it accepts","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":296171,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
@@ -173878,7 +173872,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296182,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296183,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296184,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27-tg-driver.md#receive-status-block-and-the-0xc0000000000dc57c-fault","grade":"named-only","row":296185,"section":"Receive: status block and the 0xc0000000000dc57c fault","state":"To do"}
+{"doc":"software/kernel/ip27-tg-driver.md#ip27-the-gigabit-ethernet-driver-tg-broadcom-bcm5701--bcm5704-on-origin-200-and-origin-2000-kernels","grade":"named-only","row":296185,"section":"IP27: the gigabit Ethernet driver (`tg`, Broadcom BCM5701 / BCM5704) on Origin 200 and Origin 2000 kernels","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296186,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296187,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296188,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
