@@ -1,6 +1,11 @@
 # PCI bridge driver routines of the IP35 kernel
 
-Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code in the IRIX 6.5.30 IP35 kernel (`6.5.30/unix.IP35`). The kernel is a linked 64-bit image with DWARF, so structure member names below come from its debug information; the same code, byte for byte, is in `usr/cpu/sysgen/IP35boot/pcibr.o`. "soft +N" is byte N of the per-bridge software state (`struct pcibr_soft_s`, 2752 bytes). Its members used here: +0 `bs_conn`, +4 `bs_vhdl`, +8 `bs_base` (the bridge register window), +16 `bs_name`, +24 `bs_asic_name`, +40 `bs_xid`, +72 `bs_busnum`, +114 `bs_bridge_type`, +116 `bs_bridge_mode`, +264 `bs_slot[]` (128-byte slots), +1648 `bs_intr[]`, +2104 `bs_errinfo`. `bs_bridge_type` is a halfword that the register accessors (`pcireg_*`) switch on: `xbridge_attach` stores 0 for a widget with part number 0xc002 and manufacturer 54 and 1 for part number 0xd002 and manufacturer 36; 2 is stored by another attach routine, not read here, and is inferred to be the PIC from the provider table named `pci_pic_provider`; bit 0 of the halfword `bs_bridge_mode` selects the PCI-X register set in the error code.
+Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code in the IRIX 6.5.30 IP35 kernel (`6.5.30/unix.IP35`). The kernel is a linked 64-bit image with DWARF, so structure member names below come from its debug information; the same code, byte for byte, is in `usr/cpu/sysgen/IP35boot/pcibr.o`. "soft +N" is byte N of the per-bridge software state (`struct pcibr_soft_s`, 2752 bytes). Its members used here: +0 `bs_conn`, +4 `bs_vhdl`, +8 `bs_base` (the bridge register window), +16 `bs_name`, +24 `bs_asic_name`, +40 `bs_xid`, +72 `bs_busnum`, +114 `bs_bridge_type`, +116 `bs_bridge_mode`, +264 `bs_slot[]` (128-byte slots), +1648 `bs_intr[]`, +2104 `bs_errinfo`. `bs_bridge_type` is a halfword that the register accessors (`pcireg_*`) switch on: `xbridge_attach` stores 0 for a widget with part number 0xc002 and manufacturer 54 and 1 for part number 0xd002 and manufacturer 36; 2 is the PIC (`pic_attach2` stores it for part numbers 0xd102 and 0xd112, established: [PIC](https://github.com/jamesbraid/chips/blob/main/devices/pic/README.md#what-identifies-a-pic-established-pic_attach2-in-pico-read-in-full)); bit 0 of the halfword `bs_bridge_mode` selects the PCI-X register set in the error code.
+
+Names a search may use: `pcibr`, `xbridge_attach`, IO9/IO-brick PCI bridge, Bridge, XBridge (XXBow crossbar half), PIC,
+Crossbow, `xbow` driver, XIO-to-PCI, I-brick, PX-brick, RRB, ATE, DevIO window, Origin 3000 PCI. The chips themselves,
+their register maps and reset values are on the [Bridge and XBridge](https://github.com/jamesbraid/chips/blob/main/devices/bridge/README.md), [PIC](https://github.com/jamesbraid/chips/blob/main/devices/pic/README.md) and [Crossbow](https://github.com/jamesbraid/chips/blob/main/devices/xbow/README.md) pages;
+this page is what the driver does with them.
 
 ## Error reporting
 
@@ -82,7 +87,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   bits 20 and up of the offset, with indexes 1 and 3 adding a further 0x100000 and the later ones moving down by one
   or two, then either the slot's mapped base and space from its window entry or, for an unmapped window, space 4 or 2
   depending on bit 0x1000 of the device word); and the large direct-map ranges (0x40000000 to 0x7fffffff, 0x80000000
-  up to a limit held in the pool at gp+0x6dc0, and, for the other bus layout, 0x100000000 to 0x1ffffffff), each giving
+  up to 0xbfffffff (the pool word at 0xc000000001644440), and, for the other bus layout, 0x100000000 to 0x1ffffffff), each giving
   a PCI memory or I/O space number 2, 5 or 6 and an offset. When the offset decodes to no slot it walks slots from the
   first to the last (bytes soft +56 and +57), their functions (`bs_slot[n]` +280 count and +288 info array), and each
   function's six window entries at record +72, looking for a base and size that contain the decoded offset with a
@@ -94,8 +99,8 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   `pciio_error_handler` returns for it, otherwise 0. With `a2` nonzero and no space found it logs "XIO Bus Error ...
   does not correspond to any PCI address" and returns 7. Otherwise it returns 0 when `pciio_error_handler` returns 0;
   when that returns 9 it logs "PIO Error on PCI Bus" at level 1, prints the decoded address, treats the result as 10,
-  and (when the halfword at gp-32752 is nonzero) dumps the raw space, address, device and function through `cmn_err`
-  and runs `pcibr_error_dump` if the interrupt status has bits in the mask at gp+0x6e18; if bit 0x20000000 of the
+  and (when the kernel's `kdebug` halfword is nonzero) dumps the raw space, address, device and function through `cmn_err`
+  and runs `pcibr_error_dump` if the interrupt status has bits in the mask 0x4400008800 (PCI master time-out and abort, in both halves); if bit 0x20000000 of the
   first word was set it then calls `pcibr_device_disable` on the slot, and when `a2` is 2 it ends with
   `pcibr_error_cleanup`. Any other nonzero handler result is returned unchanged by the same tail. The decode
   arithmetic is read from the decompiled body; individual comparison constants were checked against the disassembly
@@ -108,7 +113,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   register value and the bit 0x08000000 is cleared from it. The halfword at soft +114 then selects the bits to add: when
   it equals 2 and the low four bits of the word at +120 equal 1 (the code tests bit 1 of 1 shifted left by that
   nibble), the value gets 0x00010000 only; for any other nibble with halfword 2, and for any other halfword value, it
-  gets 0x02010000. The result is stored as a doubleword at soft + 320 + (slot << 7), written to the register with
+  gets 0x02010000. Bit 27 (0x08000000) disables the page-boundary check, 0x02000000 enables virtual requests and 0x00010000 is the coherent bit; the PIC revision 1 case leaves virtual requests off. The result is stored as a doubleword at soft + 320 + (slot << 7), written to the register with
   `pcireg_device_set(soft, slot, value)` (0xc0000000000b41e4) and logged with `pcibr_debug` (0xc0000000000a1978) using the mask
   0x4000000, the vertex, "pcibr_slot_device_init: Device(%d): %R\n" (0xc00000000152d168), the slot, the value and the
   table `device_bits` (0xc000000001559888, 760 bytes). Returns 0 (set at 0xc0000000000ab3a0); the store, the
@@ -129,7 +134,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   `pcireg_type0_cfg_addr(soft, device, function, register)` (0xc0000000000b5e5c). When `a1` is positive it first calls
   `pcireg_type1_cntr_set(soft, (bus << 16) | (device << 11))` (0xc0000000000b0b68) and then returns
   `pcireg_type1_cfg_addr(soft, function, register)` (0xc0000000000b610c). The callee's result is returned unchanged on
-  both paths (single exit 0xc0000000000a8e94). The register layout behind the two callees is unknown here. Established.
+  both paths (single exit 0xc0000000000a8e94). `pcireg_type0_cfg_addr` returns window + 0x20000 + (slot << 12) + (function << 8) + the register rounded down to a multiple of four (on the 64-bit layouts the slot is first raised by one). `pcireg_type1_cntr_set` writes register 0xc8, bus number in bits 23:16 and device in 15:11, and type 1 accesses go to the window at 0x28000. Established.
 - `pcibr_device_flags_set` (`6.5.30/unix.IP35`, address 0xc0000000000a16bc, 512 bytes, 80-byte frame): changes
   selected bits of one device's bridge device register according to a flag word, under the bridge lock, and keeps the
   copy of the register in the soft state. It always returns 1. `a0` is the connection vertex and `a1` the flag word
@@ -146,8 +151,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   320 in the delay slot of the second call. It releases the lock with `mutex_io_spinunlock` (0xc000000000331e84) and
   calls `pcibr_debug(0x4000000, vertex, "pcibr_device_flags_set: Device(%d): %R\n", slot, new value, device_bits)`
   (0xc0000000000a1978; the string is at 0xc00000000152a9f0 and the table at 0xc000000001559888), which runs even when the
-  value did not change. What the register bits 0x1800000, 0x40000, 0x20000, 0x8000 and 0x400000 do in the bridge:
-  unknown here. Established.
+  value did not change. The bits are the Bridge's device-register fields: 0x1800000 is the two write-gather enables (bits 24 and 23, page-mapped and direct DMA), 0x40000 prefetch, 0x20000 precise, 0x8000 barrier and 0x400000 the 64-bit device size ([device register bits](https://github.com/jamesbraid/chips/blob/main/devices/bridge/README.md#device-register-bits-written-by-the-flag-routines-established)). Established.
 - `pcibr_endian_set` (`6.5.30/unix.IP35`, address 0xc0000000000a1430, 232 bytes, 80-byte frame): sets or clears the
   bit pair 0x180000 (bits 19 and 20) in one slot's bridge device register. `a0` is the PCI connection
   vertex and `a1` and `a2` are two values compared for equality; `pciio_endian_set` calls it. It returns `a2`
@@ -161,8 +165,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   `pcireg_tflush_get` call, so it runs before the callee starts). In both cases it then releases the lock with
   `mutex_io_spinunlock(soft + 140, level)` and last calls `pcibr_debug(0x4000000, a0, "pcibr_endian_set:
   Device(%d): %R\n", slot, new value, device_bits)` (string at 0xc00000000152a9c8, decode table at
-  0xc000000001559888). Which device-register field the bit pair belongs to is unknown here; the routine only
-  compares `a1` and `a2`. Established.
+  0xc000000001559888). Bit 19 is the direct-DMA byte swap and bit 20 the page-mapped byte swap ([byte order](https://github.com/jamesbraid/chips/blob/main/devices/bridge/byte-order.md#the-five-controls)); the routine only compares `a1` and `a2`. Established.
 
 ## Read response buffers
 
@@ -187,9 +190,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   soft +1316 (`bs_rrb_fixed`), stores 8 minus the grand total at soft +1320 + 4 x half (`bs_rrb_avail`), zeros the
   four words at soft +1328, +1336, +1344 and +1352 each plus 4 x half (`bs_rrb_res`), and writes, at +1392 + 16 x half +
   32 x channel, the pair (total minus separate count, separate count) for each channel (`bs_rrb_valid`; channel 3
-  lands at +1488 and +1492). It releases with `mutex_io_spinunlock`. What the nibble bits mean in the bridge register
-  is not named by this code: it shows only that bit 3 is always set, the channel number fills the low bits and the
-  separately counted fields carry one more bit. Established.
+  lands at +1488 and +1492). It releases with `mutex_io_spinunlock`. In the chip register each 4-bit field is bit 3 enable, bit 2 virtual channel and bits 1:0 the device pair `slot >> 1` on the Bridge and XBridge; on the PIC bits 2:1 are the virtual channel and bit 0 the device pair ([response buffer fields](https://github.com/jamesbraid/chips/blob/main/devices/bridge/README.md#register-inventory)). The code here fills bits 1:0 with the channel number c, which is that device pair. Established.
 - `pcibr_dmard_error` (`6.5.30/unix.IP35`, address 0xc0000000000a8934, 296 bytes, 80-byte frame): handles a DMA read
   error reported by the bridge: fills in the error record, passes it to the PCI error handler, disables the offending
   device when the handler asks for that, resets the read-response buffer that took the error and returns the handler's
@@ -204,8 +205,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   number as a sign-extended word, it reads `pcireg_rrb_get(soft, b & 1)` (0xc0000000000b4ac4), keeps the value at 32(sp),
   clears in it the four bits starting at bit 4 x (b >> 1) (mask `~(15 << (4 x (b >> 1)))`) and writes that with
   `pcireg_rrb_set(soft, b & 1, value)` (0xc0000000000b4cd4), then writes the saved value back with a second
-  `pcireg_rrb_set`. It returns the handler's result from 64(sp) (single exit 0xc0000000000a8a54). The hardware state of the
-  read-response buffer that the clear and restore touches: unknown here. Established.
+  `pcireg_rrb_set`. It returns the handler's result from 64(sp) (single exit 0xc0000000000a8a54). Bit 3 of that field is the buffer's enable, so this switches the failed buffer off and back on; that this is how the driver discards its contents is inferred. A Bridge capture of the buffer status register (0x290) around the two writes would settle what the chip drops. Established.
 
 ## Bridge attach
 
@@ -220,17 +220,15 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   any asynchronous-attach record with `async_attach_get_info`. It takes the identification EEPROM address from
   `pcireg_nic_addr`; when `is_iobrick` (arguments: that address bits 38:33 and bits 27:24) says it is an I/O brick it
   records the EEPROM through `eeprom_vertex_info_set(0x400, node, a0, 0, widget)`, otherwise it takes the string from
-  `nic_bridge_vertex_info`. It asks `pcibr_hints_get(a0, 0)` for administrator hints and returns -1 when a hint record
-  exists whose word at +12 is nonzero. It builds the revision code from the identification word (bits 31:28 then part
+  `nic_bridge_vertex_info`. It asks `pcibr_hints_get(a0, 0)` for administrator hints and returns -1 when a hint record exists whose word at +12 (`ph_hands_off`) is nonzero. It builds the revision code from the identification word (bits 31:28 then part
   number in bits 27:12 shifted left 4) and labels the vertex "_pcibr_asic_rev" with it. `kmem_zalloc(0xac0)` gives the
   2752-byte soft state, attached to the vertex with `hwgraph_fastinfo_set`; it stores the vertex name copy (soft +16),
   the vertex handles (+0, +4), the highest slot 7 (+57) and lowest slot 0 (+56), the window (+8), the bridge type and
   mode (+114 for ATE count 0x80 or 0x400 and +112 for the type), the revision code (+120) and the speed and mode
   halfword (+116 from `pcireg_mode_get` and `pcireg_speed_get`). Types differ: the 0xd002 XBridge gets 0x400 internal
   ATEs and the Bridge 0x80; for a revision below 0xc0024 the two words at +2724 and +2720 (`bs_pio_end_*`) are 0x2000.
-  It pushes the soft state on a global list (a 24-byte node swapped in at gp+0x4010 with `swap_int64`), derives the
-  ASIC name from the revision code by comparison (0xc0021 to 0xc0024 pick successive two-byte names, 0xd0021 and
-  0xd0022 two more, anything else "unknown"), reads the widget numbers from `xwidget_info_*` (+40 id, +44 master, +48
+  It pushes the soft state on a global list (a 24-byte node swapped in with `swap_int64`), derives the
+  ASIC name from the revision code by comparison (0xc0021 to 0xc0024 are Bridge revisions A to D, 0xd0021 and 0xd0022 XBridge A and B, anything else "unknown"), reads the widget numbers from `xwidget_info_*` (+40 id, +44 master, +48
   master id, +51 set to 3) and the ELSC (`get_elsc`, +128), the brick type (`iobrick_l1type_get_nasid`, +138; negative
   logs "bricktype was unknown by L1") and module (`iobrick_module_get_nasid`, +136). For a positive brick type 35 to
   89 it indexes a 55-entry jump table (at 0xc00000000049b090): types 37 and 80 set the first slot 1, last slot 2 and
@@ -243,14 +241,11 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   into the slot table (host slot and flags), then clears every slot entry (words +1288 relatives, such as the window
   bases and flags). It registers the error handler with `xwidget_error_register`, clears the timeout field for
   revisions below 0xc0024 with `pcireg_timeout_bit_clr(0x3ff)`, resets interrupts (`pcireg_intr_reset_set(0x7f)`,
-  `pcireg_intr_device_set(0xffffffff)`), initialises the direct map (`pcibr_directmap_init`), sets control bit
-  0x200000, zeroes every internal ATE (`pcireg_int_ate_set`), and, for the Bridge, initialises external ATE RAM
+  `pcireg_intr_device_set(0xffffffff)`), initialises the direct map (`pcibr_directmap_init`), sets control bit 0x200000 (bit 21, 16 KB translation pages), zeroes every internal ATE (`pcireg_int_ate_set`), and, for the Bridge, initialises external ATE RAM
   (`pcibr_init_ext_ate_ram`); the ATE pools are made with `rmallocmap` and `pcibr_ate_free`. It allocates the error
   interrupt with `xtalk_intr_alloc` (name "Bridge error", flag 1 set on a duplicated device descriptor), connects it
-  with `xtalk_intr_connect` and ORs the enable bits at gp+0x6ed0 into the interrupt enable (`pcireg_intr_enable_set`),
-  sets interrupt mode 0 and reads the flush register (`pcireg_tflush_get`). It sets the DMA control word at +124 from
-  the revision (0x80000 below 0xc0022, 0x800 below that threshold, with the word at gp+0x4010 merged in by an OR, plus
-  0x20000 for the same condition). It creates the three window maps with `pciio_device_win_map_new` and
+  with `xtalk_intr_connect` and ORs 0x00003eff7ffffe00 (the pool word at 0xc000000001644418) into the interrupt enable (`pcireg_intr_enable_set`),
+  sets interrupt mode 0 and reads the flush register (`pcireg_tflush_get`). It sets the DMA restriction flags at +124 from the revision: 0x80000 (no prefetch for this bridge's own mappings) below 0xc0022, otherwise 0x800 (no prefetch) below 0xc0023, plus 0x20000 (no write gathering) below 0xc0024. The two thresholds are `pcibr_prefetch_enable_rev` (3) and `pcibr_wg_enable_rev` (4) ORed with 0xc0020. It creates the three window maps with `pciio_device_win_map_new` and
   `pciio_device_win_populate`: soft +2160 (0x10000000 bytes, populated 0xff00000 from 0x200000), +2128 (0x100000,
   populated 0xfc000 from 0x4000) and +2144 (0x40000000 bytes, populated 0x3ff00000 from 0x200000). It creates the
   bridge's own info record (`pcibr_device_info_new` with slot 0xff), registers it (`pciio_device_info_register`;
@@ -262,8 +257,8 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   2 with 8 when the widget id is 14, else channel 0 with 1; and channel 1 with 8 when the EEPROM string contains
   "030-1275-"). It runs `pcibr_slot_call_device_attach` for each slot. If any slot's first function is vendor 0x11c1
   with device 0x5801 or 0x5802 (a USB part) it logs, clears and sets the bridge timeout fields
-  (`pcireg_timeout_bit_clr(0x1f0000)`, `pcireg_timeout_bit_set(0x40000)`) and rewrites the hub's IXTT field through
-  `hubii_ixtt_get` and `hubii_ixtt_set` to 0x4e2 in bits 47:36 (the rest masked by gp+0x6ed8). It returns 0 after
+  (`pcireg_timeout_bit_clr(0x1f0000)`, `pcireg_timeout_bit_set(0x40000)`: the PCI retry hold field, bits 20:16, set to 4) and rewrites the hub's IXTT field through
+  `hubii_ixtt_get` and `hubii_ixtt_set` to 0x4e2 in bits 47:36 (bits 32 to 54 are cleared first, mask 0xff800000ffffffff). It returns 0 after
   `pciio_device_attach(handle, 0)`, bracketing it with `async_attach_add_info` and `async_attach_del_info` when an
   asynchronous record existed. The order and constants were read from the decompiled body and the jump table; the
   string-pool addresses and slot structure offsets are from the DWARF. Inferred.
@@ -285,8 +280,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   `pcireg_dirmap_add512_set(soft)` (0xc0000000000af5f8) and stores the doubleword 0x20000000 at +80. For any other
   result it calls `pcireg_dirmap_add512_clr(soft)` (0xc0000000000af778) and stores the result ANDed with
   0xffffffff80000000 at +80. It has one exit, and the return value is whatever the last `pcireg_dirmap_add512_*` call
-  returned (nothing the caller is known to read). Which bridge register the diroff and add512 setters write: unknown
-  here. Established.
+  returned (nothing the caller is known to read). All three setters write the direct map register, the 32-bit word at slot 0x80 (read at +0x84): bits 16:0 take XIO address bits 47:31 (the `diroff`), bit 17 adds 512 MB and bits 23:20 are the target widget. Established.
 - `pcibr_init_ext_ate_ram` (`6.5.30/unix.IP35`, address 0xc0000000000a2158, 352 bytes, 64-byte frame): finds how much
   external address-translation RAM the bridge has, programs that size, clears the entries and returns their count (0
   when there is none). `a0` is the bridge soft state: the word at +4 is the vertex used by the debug call and the
@@ -311,9 +305,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   to 12 and the manufacturer number its bits 11 to 1. When the part is 0xd102 or 0xd112 and the manufacturer number is 36
   (0x24), and `a1` (saved at 8(sp)) equals 1, it returns the mapped address plus 0x800000 (the sum is formed in the
   delay slot at 0xc0000000000a1d3c). In every other case, including either of those parts with another manufacturer
-  number or a different `a1`, it returns the mapped address unchanged. Which chips carry those two part numbers, and
-  that `a1` of 1 picks the second bus, are inferred from the two-bus layout the offset suggests; no name in the
-  binary says so. It has one exit, 0xc0000000000a1d10. Established.
+  number or a different `a1`, it returns the mapped address unchanged. Those two part numbers are the PIC ([PIC identity](https://github.com/jamesbraid/chips/blob/main/devices/pic/README.md#what-identifies-a-pic-established-pic_attach2-in-pico-read-in-full)), a two-bus chip whose second bus has its registers 0x800000 up. It has one exit, 0xc0000000000a1d10. Established.
 - `pcibr_detach` (`6.5.30/unix.IP35`, address 0xc00000000009e5ac, 404 bytes, 64-byte frame): tears down one PCI
   bridge: disables its interrupts, detaches every slot, frees its soft state and removes the hardware-graph entries it
   made. It returns 1 when the bridge has no "pci" entry and 0 once it has finished. `a0` is the bridge vertex
@@ -336,7 +328,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   `hwgraph_edge_remove(a0, "pci", 0)`, and returns 0 (0xc00000000009e73c). None of the results other than the
   traverse is tested. Established.
 - `pciiox_init` (`6.5.30/unix.IP35`, occupies 32 bytes at address 0xc00000000009d648): registers one board-part number prefix with the NIC code.
-  It takes no argument. It calls `nic_vmc_add(string, routine)`, where the string is the pool word at 0xc00000000163e770 (gp-20480), "030-1062-" at 0xc00000000049b248, and the routine is the pool word at gp-20472, 0xc00000000009d668, the address right after this routine (set in the delay slot). It returns what `nic_vmc_add` returns. The routine at 0xc00000000009d668 was not read for this entry. The frame is 16 bytes. No instruction is branch-likely. Established.
+  It takes no argument. It calls `nic_vmc_add(string, routine)`, where the string is the pool word at 0xc00000000163e770 (gp-20480), "030-1062-" at 0xc00000000049b248, and the routine is the pool word at gp-20472, 0xc00000000009d668, the address right after this routine (set in the delay slot). It returns what `nic_vmc_add` returns. The routine at 0xc00000000009d668 (`pciiox_vmc` in the IRIX source) calls `pcibr_hints_fix_rrbs` on the vertex, maps the widget with `xtalk_piotrans_addr(vertex, 0, 0, 0x1000000, 0)` and writes 0x999888 to the even response buffer register (+0x284) and 0x888 to the odd one (+0x28c): three buffers each for slots 0, 2 and 1. The frame is 16 bytes. No instruction is branch-likely. Established.
 
 ## Interrupt connections
 
@@ -368,7 +360,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   a word at record +36 is set to 1 when an erased entry was reused), logging whether it was the first, second or Nth
   user of the bit and whether it replaced an erased entry. When the loop is done and the object is a threaded one it
   calls an unnamed static routine that sits just before `pcibr_intr_alloc` in `pcibr.o` (it takes the object, the bit
-  mask and the switch level; it is the likely creator of the interrupt thread, and its body was not read) and then
+  mask and the switch level; it creates the interrupt thread, see [interrupt thread and address translation](#interrupt-thread-and-address-translation)) and then
   logs completion with the interrupt name from the descriptor (+16) or an empty string. Several branches were
   summarised from the decompiled body, not from the instructions; the list-append loop was not stepped instruction by
   instruction. Inferred.
@@ -404,9 +396,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   (named `p_slice` in the klconfig notes) and halfword at +1068 (the cpu's node, used as a NASID) are read. The routine
   then writes one doubleword, the vector (sign-extended halfword) ORed with 0x100 and truncated to 32 bits, to the
   address `0x9200000001800000 + (that halfword << 33) + 0x90`, with 0x200000 added when bit 1 of the byte at +1320 is
-  set (the pool word at 0xc000000001644268 is the negated base; the arithmetic is `dsubu` of it). So the write goes to
-  one of two 64-bit locations in that node's Hub register block, chosen by that bit. Which Hub register these are:
-  unknown here. It returns no value on any path (the exits at 0xc0000000000a4d70 leave `v0` as the callee left it).
+  set (the pool word at 0xc000000001644268 is the negated base; the arithmetic is `dsubu` of it). The register is the Bedrock processor interface's interrupt pending modify (`PI+0x90`): bits 6:0 name a pending bit and bit 8 set sets it, and `+0x200000` is the second processor interface ([Bedrock PI](https://github.com/jamesbraid/chips/blob/main/devices/bedrock_pi/README.md)). So a Bridge (type 0), which has no force register, gets its missed interrupt by the driver setting the CPU's pending bit for that vector. It returns no value on any path (the exits at 0xc0000000000a4d70 leave `v0` as the callee left it).
   Established.
 - `pcibr_intr_func` (`6.5.30/unix.IP35`, address 0xc0000000000a5cfc, 592 bytes, 96-byte frame): the handler that
   `pcibr_intr_connect` registers with the crosstalk interrupt for each bridge interrupt bit; it runs every PCI interrupt
@@ -433,8 +423,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   argument. After the second pass, when the word at wrapper +24 is still zero, it calls `pcibr_force_interrupt(wrapper)`
   (0xc0000000000a4d38). When no entry was handled at all (the list is empty, or every entry was skipped) it takes the
   soft state's lock, calls `pcireg_intr_enable_bit_clr(soft, 1 << n)`, reads `pcireg_tflush_get(soft)`
-  (0xc0000000000ae584) and releases the lock, which turns the bit off. Every path ends at 0xc0000000000a5ed8. The code the woken thread of the threaded
-  kind then runs: unknown here. Established.
+  (0xc0000000000ae584) and releases the lock, which turns the bit off. Every path ends at 0xc0000000000a5ed8. The woken thread's code is in [interrupt thread and address translation](#interrupt-thread-and-address-translation). Established.
 - `pcibr_close` (`6.5.30/unix.IP35`, address 0xc00000000009dc64, 8 bytes, no stack frame): close entry of the PCI bridge
   device. It reads nothing and returns 0 (`or v0,zero,zero` in the delay slot of `jr ra`). Established.
 - `pcibr_provider_startup` (`6.5.30/unix.IP35`, address 0xc0000000000a1164, 8 bytes, no stack frame): the bridge's
@@ -442,6 +431,45 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   read, nothing is stored, `v0` is untouched. Established.
 - `pcibr_provider_shutdown` (`6.5.30/unix.IP35`, address 0xc0000000000a116c, 8 bytes, no stack frame): the matching
   provider shutdown routine, with the same body (`jr ra`, `nop` delay slot, nothing read or stored, `v0` untouched). Established.
+
+## Interrupt thread and address translation
+
+Static routines of `pcibr.o` that the entries above call. Their names are the IRIX source's where it has one; the binary
+has no symbol for them.
+
+- Thread creation (`6.5.30/unix.IP35`, address 0xc0000000000a4f14): called by `pcibr_intr_alloc` with the object, the
+  bit mask and the switch level. It names the thread with `sprintf`, stores the level at object +72, ORs 0x300 into the
+  flag word at +40 and calls `xthread_setup` with the start routine at 0xc0000000000a4e98. Established.
+- Thread start (address 0xc0000000000a4e98): binds the thread to the CPU in the halfword at object +80 with
+  `setmustrun`, replaces the thread function with the loop body, copies the handler's name into the thread, sets bit
+  0x400 of the flags (which `pcibr_intr_free` waits for) and sleeps on the semaphore at +48. Established.
+- Thread loop (address 0xc0000000000a4e20): calls the handler at object +24 with the argument at +32, takes the next
+  bit wrapper with `pcibr_wrap_get(object + 104)`, decrements the wrapper's pending count at +24 atomically, and when the
+  count reaches zero calls `pcibr_force_interrupt` on the wrapper (which re-raises a pin still asserted) before sleeping
+  on the semaphore again. So a level interrupt is re-delivered only after every handler on the bit has run.
+  Established.
+- `pcibr_pioerr_check` (address 0xc0000000000a710c): returns at once unless the interrupt status has a bit of
+  0x4400008800 (PCI master time-out bits 11 and 34, abort bits 15 and 38). Otherwise it reads the PCI error address
+  and walks every slot, function and PIO map record (chain at info record +528, next at +56), adding the slot's BAR base
+  (spaces 8 to 13) or ROM base (space 1) to the record's PCI address, and atomically adds 1 to the record's word at +72
+  for each record that covers the address. It does not clear the status. Established.
+- `pcibr_addr_pci_to_xio` (address 0xc00000000009e910): turns (slot, space, PCI address, size, flags) into a crosstalk
+  address, -1 when it cannot. It runs under the soft state's lock and follows a sub-slot to its host slot. Space 7
+  (configuration) needs address plus size to be at most 0x100 and no byte-stream flag (0x1000): 0x20000 (0x820000 on the second
+  bus) + slot x 0x1000 (one higher slot on type 2) + address. Space 1 (ROM) is bounded by the record's ROM size and
+  becomes memory space. Spaces 8 to 13 are BAR numbers, resolved through the record's window entries. Then it looks
+  for a DevIO window, up to twice over all windows starting at the slot's own: windows 0 and 1 are 2 MB, the rest 1 MB.
+  The first round reuses a window already pointing at a compatible space, base and byte order; the second may claim an
+  unassigned one (its own, or an empty slot's) by writing Device(window) with the address in the offset field (bits
+  31:20 for I/O, 29:20 otherwise), bit 12 for memory, bit 13 for byte stream, then reading the flush register. The
+  result is 0x200000 + n x 0x200000 for windows 0 and 1, 0x400000 + n x 0x100000 for the others, 0x800000 higher on the
+  second bus, plus the offset in the window. With no window it uses the fixed ranges (types 0 and 1): memory spaces 4
+  and 5 at 0x40000000 and space 6 at 0x80000000, both for the first 1 GB of PCI memory, and I/O space 2 at
+  0x100000000 on revisions above 0xc0023 for the first 4 GB. The first user of a fixed range fixes the byte order for
+  it: it sets or clears control bit 22 (memory) or 23 (I/O) and records it at soft +2724 or +2720, and a later request
+  for the other order fails. Revisions below 0xc0024 start with both records already fixed to not swapped. Type 2 uses
+  other bases and refuses space 2 ([PIC](https://github.com/jamesbraid/chips/blob/main/devices/pic/README.md#pic-widget-space-and-pio-windows)). Established for types 0 and 1,
+  read in full in the disassembly against the IRIX 6.5.7m source of the same name.
 
 ## Slot information export
 
@@ -469,7 +497,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   copies the report to `a2` with `copyout(report, a2, 0x19f0)`: on success it frees the report and returns 0, on
   failure it returns 14 without freeing it (address 0xc0000000000a9a68). Every slot-entry member name above is the
   `pcibr_soft_slot_s` member at that offset, except slot +32 and +40, which lie inside the unnamed structure
-  `bss_devio`. What each report field holds beyond the member name: unknown here. Inferred.
+  `bss_devio`. The members mean: `has_host`/`host_slot`, the slot is a sub-slot of another that owns its REQ/GNT/INT lines; `bss_devio`, which DevIO window the slot's PCI space and base currently sit in; `bss_device`, the shadow of Device(x); `bss_pri_uctr` the priority references; `bss_pmu_uctr`, `bss_d32_uctr`, `bss_d64_uctr` count users of the page-mapped, 32-bit direct and 64-bit direct DMA paths (negative means a permanent translation holds it); `bss_d64_base`/`flags` and `bss_d32_base`/`flags` are the values such a translation locked in; `bss_ext_ates_active`, `bss_cmd_pointer` and `bss_cmd_shadow` serve the Bridge workaround for external translation RAM, which keeps a shadow of the device's PCI command word; the four words at soft +1392 + 16 x slot are the valid-RRB pairs and soft +1328 the reserved count. Inferred.
 
 ## Error interrupt, slot attach and mappings
 
@@ -504,7 +532,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   `pcireg_intr_reset_set(a0, pcibr_errintr_group(status))` and for type 2 `pcireg_intr_reset_set(a0, status | 0x40)`;
   for type 2 with bit 40 set and the revision test above it also calls `pcireg_arbitration_bit_set(a0, 0xf00000)`. It
   ends by writing 0 to the 64-bit word at soft +2120 (`bserr_intstat`, with `test_and_set_int64`), which re-arms the
-  dump in `pcibr_error_dump`. Which bridge revision the test `1 << (rev & 0xf) & 2` means is not stated by the code.
+  dump in `pcibr_error_dump`. The test `1 << (rev & 0xf) & 2` is true for revision number 1 alone (the low nibble of the revision code), so on a type 2 chip it selects revision 1 of the PIC.
   Inferred.
 - `pcibr_slot_attach` (`6.5.30/unix.IP35`, address 0xc0000000000aba1c, 700 bytes): powers up and attaches one bridge
   slot, such as for a hot-plugged card, and returns a status code. `a0` is the bridge vertex, `a1` the slot number,
@@ -540,8 +568,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   soft state with `pciio_info_mfast_get`. A size of 0 in either `a4` or `a5` logs
   "pcibr_piomap_alloc: req_size | req_size_max < 1" with
   `pcibr_debug` (mask 0x8000000) and returns 0. It converts the PCI range to a crosstalk address with an unnamed
-  static routine at 0xc00000000009e910 (arguments: `a0`, slot, space, PCI address, size, flags); an answer of -1 logs
-  "xio_addr == XIO_NOWHERE" and returns 0. It then takes the soft state's lock (+140) and searches the info record's
+  static routine at 0xc00000000009e910 (arguments: `a0`, slot, space, PCI address, size, flags); an answer of -1 logs "xio_addr == XIO_NOWHERE" and returns 0. It then takes the soft state's lock (+140) and searches the info record's
   chain of 96-byte map records (next pointer at record +56) for one whose size doubleword at +24 is zero, which it
   reuses; when there is none it releases the lock, allocates a new record with `kmem_zalloc(0x60)` and, after filling
   it, links it at the head of the chain under the lock again. A record is filled with the flags at +0, the vertex at
@@ -552,7 +579,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   goes in the record at +48 and the crosstalk address at +40. On a type 2 bridge with flag bit 0x10 set it calls
   `pic_pio_flush_new(record, info)` (address 0xc00000000009c550) and, if that returns 0, logs "pcibr_piomap_alloc:
   flush-on-pio setup failed" at `cmn_err` level 4 and carries on. The result is the record, or 0 on any earlier
-  failure. The unnamed routine at 0xc00000000009e910 was not read. Inferred.
+  failure. The routine at 0xc00000000009e910 is under [interrupt thread and address translation](#interrupt-thread-and-address-translation). Inferred.
 - `pcibr_priority_bits_set` (`6.5.30/unix.IP35`, address 0xc0000000000a1518, 344 bytes): raises or lowers a slot's DMA
   priority by counting users of the priority setting and changing one bit of the slot's device register when the count
   crosses 1 and 0. `a0` is the bridge soft state,
@@ -582,16 +609,14 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   `(S >> 1) | 8`, meaning the valid bit is set and the device bits equal the slot's device number. For each match it
   calls `do_pcibr_rrb_flush(window, n)` (address 0xc0000000000a30ac), where n starts at `S & 1` and rises by 2 per
   field (so it names the RRB of that half), and then goes on with the next field. After the eighth field it releases
-  the lock with `mutex_io_spinunlock`. Which bridge register the assignment word is and what the nibble bits other
-  than the valid bit mean: unknown here. Established.
+  the lock with `mutex_io_spinunlock`. The assignment word is register 0x280 (even slots) or 0x288 (odd); its field layout is under [response buffer fields](https://github.com/jamesbraid/chips/blob/main/devices/bridge/README.md#register-inventory). Established.
 - `pcibr_piotrans_addr` (`6.5.30/unix.IP35`, address 0xc00000000009f4f8, 204 bytes, 64-byte frame): turns a PCI
   address on a bridge into a processor-side address for programmed I/O without allocating a mapping. `a0` is the PCI
   connection vertex (`s2`), `a1` is not read, `a2` the address space, `a3` the PCI address, `a4` the size and `a5` the
   flags. `pciio_piotrans_addr` calls it. It gets the PCI information record with `pciio_hostinfo_get(a0)`
   (0xc0000000000c1124), keeps the byte at record +540 (the slot) at 56(sp), takes the bridge soft state from
   `pciio_info_mfast_get(record)` (0xc0000000000c122c) and keeps the word at soft +0 at 0(sp). It then calls the static
-  routine at 0xc00000000009e910 with (`a0`, slot, space, PCI address, size, flags), which has no symbol and whose body this
-  entry does not cover, and takes its result as the crosstalk address. A result of -1 calls `pcibr_debug(0x10000000, a0,
+  routine at 0xc00000000009e910 with (`a0`, slot, space, PCI address, size, flags), which has no symbol (see [interrupt thread and address translation](#interrupt-thread-and-address-translation)), and takes its result as the crosstalk address. A result of -1 calls `pcibr_debug(0x10000000, a0,
   "pcibr_piotrans_addr: xio_addr == XIO_NOWHERE\n")` (0xc0000000000a1978; the string is at 0xc00000000152a3f0) and
   returns 0. Otherwise it returns `xtalk_piotrans_addr(the word at soft +0, 0, crosstalk address, size, flags & 0x1f)`
   (0xc0000000000970e8). The routine has one exit, 0xc00000000009f5a4. Established.
@@ -606,8 +631,8 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
 - `pcibr_piomap_probe` (`6.5.30/unix.IP35`, occupies 80 bytes at address 0xc0000000000ac0a4): checks that a probe range lies inside a bridge PIO map and hands it to a probing routine.
   `a0` is the map record, `a1` an offset, `a2` a length and `a3` a pointer that is passed through unchanged. It returns -1 when `a1 + a2` is above the doubleword at map +24 (unsigned). Otherwise it calls the unnamed static routine
   at 0xc0000000000ac0f4 with `a0` set to the doubleword at +8 of the soft state whose pointer is at map +64, `a1` set to `a1` plus the doubleword at map +32 (set in the delay slot) and `a2`, `a3` unchanged, and returns its result.
-  That static routine returns -1 unless `a2` is 1, 2, 4 or 8 and `a1` is a multiple of `a2` (`a1 & (a2 - 1)` is zero). Otherwise it calls the unnamed static routine at 0xc0000000000ac208 with `a0`, keeps its result, calls
-  `badaddr_val(a1, a2, a3)`, calls `pcireg_intr_reset_set(a0, 64)`, calls the static routine at 0xc0000000000ac25c when the kept result is nonzero, and returns 1 when the probe's result was nonzero and 0 when it was zero. The two static routines at 0xc0000000000ac208 and 0xc0000000000ac25c are the pair the `pcibr_disable_mst_timeout`/`pcibr_enable_mst_timeout` symbols fold together; only 0xc0000000000ac25c was read. The frame is 16 bytes. No instruction is branch-likely. Established.
+  That static routine returns -1 unless `a2` is 1, 2, 4 or 8 and `a1` is a multiple of `a2` (`a1 & (a2 - 1)` is zero). Otherwise it calls the unnamed static routine at 0xc0000000000ac208 with `a0` (it clears the master time-out interrupt enable and returns 1 if that changed the register), keeps its result, calls
+  `badaddr_val(a1, a2, a3)`, calls `pcireg_intr_reset_set(a0, 64)`, calls the static routine at 0xc0000000000ac25c when the kept result is nonzero, and returns 1 when the probe's result was nonzero and 0 when it was zero. The two static routines at 0xc0000000000ac208 and 0xc0000000000ac25c are the two halves of the `pcibr_disable_mst_timeout`/`pcibr_enable_mst_timeout` pair: 0xc0000000000ac208 clears bits 0x400000800 of the interrupt enable and 0xc0000000000ac25c sets them again. The frame is 16 bytes. No instruction is branch-likely. Established.
 - `pcibr_map` (`6.5.30/unix.IP35`, occupies 204 bytes at address 0xc00000000009dc6c): maps a window of the bridge's registers into a process, and switches on a bridge control bit for a large window.
   `a0` is a vertex, `a1` the first argument for `v_mapphys` (kept in `s7`), `a2` an offset (`s1`) and `a3` a length (`s8`). It calls `hwgraph_connectpt_get(a0)`, then `hwgraph_fastinfo_get` on that result (soft state `s2`), saves the
   doubleword at soft +8 (the bridge register window) at sp+40 and drops the vertex with `hwgraph_vertex_unref`. The length is rounded up to 16 kilobytes (`a3 + 16383` ANDed with -16384, kept at sp+0). It calls
@@ -631,7 +656,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   `a0` is a vertex. It calls `hwgraph_connectpt_get(a0)` (kept in `s7`), `hwgraph_fastinfo_get` on the result (soft state, `s0`) and `hwgraph_vertex_unref(connect point)`. When the halfword at soft +114 is nonzero it returns 0. Otherwise it calls `pcireg_control_get(soft)` and, when bit 31 (0x80000000) of the result is set, `pcireg_control_bit_clr(soft, 0x80000000)`. `v0` is 0 on every path. The frame is 32 bytes. No instruction is branch-likely. Established.
 - `pcibr_enable_mst_timeout` (`6.5.30/unix.IP35`, occupies 36 bytes at address 0xc0000000000ac1e4): sets two bits in the bridge's interrupt enable register and reports whether the register changed.
   `a0` goes unchanged to `hwgraph_fastinfo_get`; the doubleword at +8 of the result (the register window, loaded in the delay slot of the next call) is the argument of the unnamed static routine at 0xc0000000000ac25c, whose result is returned. That routine reads `pcireg_intr_enable_get`, sets the bits 0x400000800 (the doubleword at gp+3408, 0xc0000000016444c0;
-  the name suggests the master timeout, which the bits' layout here does not confirm) with `pcireg_intr_enable_bit_set` and reads the enable register again; it returns 1 when the value changed and 0 when it did not. The frame is 16 bytes. No instruction is branch-likely. Established.
+  bit 11 is the PCI master time-out and bit 34 its PCI-X counterpart ([PIC protected read](https://github.com/jamesbraid/chips/blob/main/devices/pic/README.md#config-read-to-an-empty-slot))) with `pcireg_intr_enable_bit_set` and reads the enable register again; it returns 1 when the value changed and 0 when it did not. The frame is 16 bytes. No instruction is branch-likely. Established.
 - `pcibr_piomap_addr` (`6.5.30/unix.IP35`, occupies 44 bytes at address 0xc00000000009f4b0): converts an offset inside a bridge programmed-I/O map into a kernel address, by re-basing the offset and asking the crosstalk layer.
   `a0` is the map record and `a1` the offset. Before the frame is built it loads three doublewords of the record: +40 into `a4`, +16 into `a3` and +48 into `a0` (the crosstalk map). It then forms `a1` plus the doubleword at +40 minus the doubleword at +16: the add (`daddu` at 0xc00000000009f4c0) runs before the call and the subtract (`dsubu`) sits in the delay slot of the call. `a2` (the length) is not touched. It calls `xtalk_piomap_addr` (0xc0000000000970b0) with those registers, so `a3` and `a4` also arrive holding the record's +16 and +40 doublewords, and returns its result. There is no conditional branch, the frame is 16 bytes and no instruction is branch-likely. The only direct call found is in `pciio_piomap_addr` (0xc0000000000c0608). Established.
 - `pcibr_dma_enabled` (`6.5.30/unix.IP35`, occupies 44 bytes at address 0xc0000000000a194c): reports whether DMA is enabled for the crosstalk widget behind a PCI device.
@@ -654,7 +679,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   port block) to the mode, and rewrites the counter register through its pointer with bits 22:20 set to the port
   number minus 8, and saves the counter's low 20 bits (the old count) at +0x20. It finishes by arming a repeating poll
   with `timeout(xbow_update_perf_counters, a0, 4)` (the routine at address 0xc0000000000998c8) and returns 0, even
-  when the mode is 0 (stop). What the two modes 1 and 2 count: unknown here. Inferred.
+  when the mode is 0 (stop). Mode 1 counts micropackets the source link receives and mode 2 those the destination link sends, administrative packets excluded ([Crossbow link control](https://github.com/jamesbraid/chips/blob/main/devices/xbow/README.md)). Inferred.
 - `xbow_ioctl` (`6.5.30/unix.IP35`, address 0xc000000000098434, 876 bytes): the control-request handler of the
   crossbar's device node. `a0` is the crossbar vertex, `a1` the request number, `a2` the user argument address,
   `a3` the open mode (bit 0 read, bit 1 write), `a4` the caller's credentials and `a6` a pointer to a result word that
@@ -674,8 +699,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   two words at the start into widget numbers with `xbow_widget_num_get` (address 0xc000000000098370) and call
   `xbow_prio_bw_alloc` (address 0xc000000000099fe8) once for each direction (widgets swapped): request 0x6701 passes 0
   as the fourth argument and the 64-bit value at user offset 8 as the fifth, and request 0x6702 passes the 64-bit
-  value at offset 8 as the fourth argument and its negation as the fifth. Both return 0. What the 64-bit values mean
-  (bytes or a priority amount): unknown here. Inferred.
+  value at offset 8 as the fourth argument and its negation as the fifth. Both return 0. The two requests are `GIOCSETBW` and `GIOCRELEASEBW`, and the 64-bit values are a bandwidth in bytes per second: the request reserves it in both directions, the release passes the old figure and its negation. The allocator turns it into guaranteed-rate ring counts of 4,000,000 bytes per second each (`xbow_gbr_to_bytes`). Inferred.
 - `pcibr_intr_disconnect` (`6.5.30/unix.IP35`, address 0xc0000000000a5a24, 476 bytes): disconnects a PCI interrupt
   object from the bridge interrupt bits it uses, leaving shared bits alone. `a0` is the interrupt object and the
   routine returns nothing. It zeroes the four words at object +24, +28, +32 and +36, clears bit 0 of the object's
@@ -726,7 +750,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   0xc000000000499cc8 plus 1880) and the status in `a4` is the register loaded for the test, not reloaded. That test runs only
   when bit 31 was set. After link 7, when the word at soft +452 is nonzero, it calls
   `timeout(itself, a0 as an unsigned 32-bit value, 100)`; the routine's own address is the pool word at 0xc00000000163e6e0 (gp-20624).
-  The routine sets no value of its own: `v0` is the result of `timeout` when that call is made. The frame is 64 bytes. No instruction is branch-likely. Established.
+  Slot +300 is the status read-and-clear register (link offset 0x12c) and +316 the auxiliary status (0x13c), whose top byte counts receive errors and bits 23:16 transmit retries. The routine sets no value of its own: `v0` is the result of `timeout` when that call is made. The frame is 64 bytes. No instruction is branch-likely. Established.
 - `xbow_update_perf_counters` (`6.5.30/unix.IP35`, occupies 264 bytes at address 0xc0000000000998c8): timer routine that adds each active crossbar link counter's change since the last visit to a running total, then re-arms itself.
   `a0` is the crossbar vertex, kept in `s8`; `hwgraph_fastinfo_get(a0)` gives the soft state (`s4`). The two 16-byte counter records start at
   soft +32 (`s0`), and the lock is the address soft +448. For counter 0 then 1 it skips a record whose byte at +5 is zero. For an active one it takes the
@@ -777,8 +801,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   `xtalk_intr_connect(interrupt, 0xc000000000098c24, record, 0xc00000000009884c, register base, 0)` (0xc000000000097398;
   both routines are static with no symbol; the pool words are 0xc00000000163e6c0 and 0xc00000000163e6c8), frees the
   descriptor (`device_desc_free`, 0xc00000000021cf1c) and registers 0xc000000000099218 (pool word 0xc00000000163e6d0,
-  also static) with `xwidget_error_register(vertex, 0xc000000000099218, record)` (0xc000000000097b38). It stores 36
-  at register base +36 and creates the switch information with `xswitch_info_new(connection point)`
+  also static) with `xwidget_error_register(vertex, 0xc000000000099218, record)` (0xc000000000097b38). It stores 36 (0x24: the widget 0 access-error and crosstalk-error interrupt enables) at register base +36 and creates the switch information with `xswitch_info_new(connection point)`
   (0xc000000000097e24). For ports 8 to 15 it calls the static routine at 0xc000000000098804, which returns bit 31 of
   the word at register base + 64 x (port & 7) + 276; when that is nonzero it calls `xbow_widget_present`
   (0xc0000000000987a0) and, when that is nonzero, `xswitch_info_link_is_ok(info, port & 0xff)` (0xc000000000097ee4) and
@@ -798,8 +821,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   (0xc000000000044370; 66 is 0x42, the Linux name `KLTYPE_PBRICK_XBOW`) and returns 0 when none is found. Otherwise
   it calls `find_component(board, 0, 4)` (0xc0000000000444b8) and returns 0 when there is none; with one it reads the
   byte at component + 8 x port - 6 and returns 1 only when both bit 0 and bit 2 (0x1 and 0x4) of that byte are set,
-  otherwise 0. The port number is not range-checked. What the +72 doubleword, the word at +20 and the byte at 8 x
-  port - 6 are in the configuration layout: inferred only from the Linux names for type 66 and component type 4.
+  otherwise 0. The port number is not range-checked. The doubleword at +72 of the hub's configuration area points at the KLCONFIG header, its word at +20 is `ch_board_info`, and the byte read is the port's flag byte in the crossbar component (`XBOW_PORT_IO` 0x1, `XBOW_PORT_ENABLE` 0x4). That board type 66 is the PCI brick's crossbar board is inferred from the Linux name.
   Inferred.
 - `xbow_xmit_retry_error` (`6.5.30/unix.IP35`, address 0xc000000000098b20, 260 bytes, 32-byte frame): counts and
   acknowledges a transmit-retry error reported against one crossbar port, and returns 1 when the error was one it
@@ -842,12 +864,11 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   writes the saved word back to +268 and returns 0 (exit 0xc000000000099e5c). Otherwise, when the elapsed ticks (the
   difference of the low 32 bits, since the counter read after the first delay) exceed the calibrated word, that is more
   than about a millisecond, it returns -1 without restoring +268; if not it delays
-  `xbow_reset_delay` microseconds again and repeats. What the words at +268, +276 and +308 are in the crossbar's link
-  registers: unknown here. Established.
+  `xbow_reset_delay` microseconds again and repeats. In the crossbar's per-link block, +268 is link control (0x10c), +276 link status (0x114, bit 31 alive) and +308 link reset (0x134); so it saves control, pulses the reset, waits for the link to report alive and restores control. Established.
 - `xbow_gbr_to_bytes` (`6.5.30/unix.IP35`, occupies 24 bytes at address 0xc000000000099fd0): converts a guaranteed-rate count into bytes by multiplying it by four million.
   `a0` is the count. The multiplier comes from `lui at,0x3d` and `ori at,at,0x900` (0x3d0900, 4,000,000). `mult a0,at` is the 32-bit signed multiply, and `mflo v0` returns its low word, so the product wraps at 32 bits and the high word is never read. It makes no call, has no frame, and has no branch other than the return. Its three call sites are inside `xbow_prio_bw_alloc` (0xc00000000009a08c, 0xc00000000009a120 and 0xc00000000009a148). Established.
 - `xbow_init` (`6.5.30/unix.IP35`, occupies 80 bytes at address 0xc000000000097f90): registers the crossbar widget driver under three widget codes.
-  The routine takes no argument. It calls `xwidget_driver_register(code, 0, name, 1)` three times, where name is "xbow_" at 0xc000000000499cc8 (the pool word at gp-20664 loaded with no offset added) and the last argument is 1 each time. The codes, in call order, are 0xd100 (set before the frame is built), 0xd000 (set in the delay slot of the second `jal`, at 0xc000000000097fb8) and 0 (a `move` of `zero` into `a0` at 0xc000000000097fc0). The third call is the last instruction before the return, so its result is returned. The frame is 16 bytes and no instruction is branch-likely. The meaning of the three codes is not read here. Established.
+  The routine takes no argument. It calls `xwidget_driver_register(code, 0, name, 1)` three times, where name is "xbow_" at 0xc000000000499cc8 (the pool word at gp-20664 loaded with no offset added) and the last argument is 1 each time. The codes, in call order, are 0xd100 (set before the frame is built), 0xd000 (set in the delay slot of the second `jal`, at 0xc000000000097fb8) and 0 (a `move` of `zero` into `a0` at 0xc000000000097fc0). The third call is the last instruction before the return, so its result is returned. The frame is 16 bytes and no instruction is branch-likely. They are crosstalk part numbers: 0xd100 the PIC's crossbar function, 0xd000 the XBridge's crossbar and 0 the Crossbow. Established.
 - `xbridge_init` (`6.5.30/unix.IP35`, occupies 84 bytes at address 0xc00000000009c858): registers the PCI bridge widget driver for two widget identities after a debug message.
   The routine takes no argument. It calls `pcibr_debug(1, 0, "pcibr_init()\n")` (string at 0xc00000000049adc0, pool word at gp-20528; `a1` is cleared in the delay slot of the call at 0xc00000000009c868). It then calls `xwidget_driver_register(0xd002, 36, "xbridge_", 0)` at 0xc00000000009c880 and `xwidget_driver_register(0xc002, 54, "xbridge_", 0)` at 0xc00000000009c898, where "xbridge_" is at 0xc00000000049add0 (the same pool word plus 16, added in each delay slot). Those two pairs are the part number and the 11-bit field at bits 1 to 11 of the widget ID word that the register accessors in `pcibr.o` test together: in `pcireg_wrb_flush_get` both pairs select the eight-device register layout. The result of the second registration is returned. The frame is 16 bytes and no instruction is branch-likely. Established.
 - `xbow_open` (`6.5.30/unix.IP35`, occupies 52 bytes at address 0xc0000000000982e8): permission check for opening the crossbar device; returns 0 when the caller holds the capability and 1 when not.
@@ -1063,4 +1084,40 @@ The reserve call for a BAR the firmware already placed, the Octane 6.5.21 defect
 ## Guarded reads of absent PCI devices (6.5.30 IP35)
 
 - `_badaddr_val` (`6.5.30/unix.IP35`, 276 bytes at `0xc000000000077680`): saves the status register and writes a masked value to it, sets a per-CPU no-fault halfword (offset `0xf6` of the per-CPU record whose pointer is at a fixed low address), then performs one load of 1, 2, 4 or 8 bytes chosen by the size argument (`lb` at `0xc0000000000776bc`, `lh` at `0xc0000000000776dc`, `lw` at `0xc0000000000776fc`, `ld` at `0xc00000000007771c`) and stores the value through the third argument; on return it clears the marker, restores the status register and returns 0. A load that faults never reaches the store. Established for the instruction stream; inferred that the fault path (the code at `0xc000000000077730`) makes the routine return nonzero, because the callers treat a nonzero result as "no device" (see `pcibr_piomap_probe` above) and the stream above returns 0 only on the completed path.
-- The `lw` at `0xc0000000000776fc` is the instruction that faults when the kernel reads the configuration word of an empty slot behind a PIC. Established that the kernel reaches the PCI bus-error classification through its trap path for it; the Bedrock records the classifier reads are in the PI error notes of the chips repository. Unknown: what the PIC returns to the processor on a configuration cycle no device claims (a bus error is inferred).
+- The `lw` at `0xc0000000000776fc` is the instruction that faults when the kernel reads the configuration word of an empty slot behind a PIC. Established that the kernel reaches the PCI bus-error classification through its trap path for it; the Bedrock records the classifier reads are in the PI error notes of the chips repository. Unknown: what the PIC returns to the processor on a configuration cycle no device claims (a bus error is inferred); a PIC specification, or the Bedrock error records captured for such a read, would settle it.
+
+## Behaviour checklist
+
+The hardware facts live on the chips repository's device pages; the rows point there and to this page's driver side.
+
+| Section | Answer |
+|---|---|
+| register map | [Bridge and XBridge register inventory](https://github.com/jamesbraid/chips/blob/main/devices/bridge/README.md#register-inventory), [PIC](https://github.com/jamesbraid/chips/blob/main/devices/pic/README.md#register-inventory), [Crossbow](https://github.com/jamesbraid/chips/blob/main/devices/xbow/README.md); the kernel's accessors are [below](#bridge-register-accessors-in-the-6522-ip35-pcibr-object) and in [ip35-pcibr-registers.md](ip35-pcibr-registers.md) |
+| reset values | [Bridge and XBridge reset expectations](https://github.com/jamesbraid/chips/blob/main/devices/bridge/README.md#reset-expectations), [PIC reset expectations](https://github.com/jamesbraid/chips/blob/main/devices/pic/README.md#reset-expectations); what the driver assumes is in [Bridge attach](#bridge-attach) |
+| bring-up sequence | [Bridge attach](#bridge-attach), [slot probing](#slot-probing), [crossbar attach and links](#crossbar-attach-and-links) |
+| interrupts | [Interrupt connections](#interrupt-connections), [interrupt thread](#interrupt-thread-and-address-translation), [error interrupt](#error-interrupt-slot-attach-and-mappings) |
+| DMA and descriptor formats | [How IRIX picks a DMA translation](https://github.com/jamesbraid/chips/blob/main/devices/bridge/README.md#how-irix-6523-picks-a-dma-translation), [translation entries](https://github.com/jamesbraid/chips/blob/main/devices/bridge/routing-and-diagnostics.md#translation-entries); direct map and ATE RAM in [Bridge attach](#bridge-attach) |
+| byte order | [The five controls](https://github.com/jamesbraid/chips/blob/main/devices/bridge/byte-order.md#the-five-controls); the programmed-I/O side is [address translation](#interrupt-thread-and-address-translation) |
+| error behaviour | [Error reporting](#error-reporting), [error interrupt](#error-interrupt-slot-attach-and-mappings) |
+| timing and ordering | Flush reads after device-register and map writes ([interrupt connections](#interrupt-connections), [slot probing](#slot-probing)), write request buffer flush per slot, the 500 ms settle after slot power-on ([slot attach](#error-interrupt-slot-attach-and-mappings)) and the 1 ms link reset wait ([crossbar](#crossbar-attach-and-links)) |
+| revision differences | [Bridge attach](#bridge-attach), [family differences](https://github.com/jamesbraid/chips/blob/main/devices/bridge/family.md#differences-in-one-place), [PIC revisions](https://github.com/jamesbraid/chips/blob/main/devices/pic/README.md#revision-differences-what-the-24-era-sgi-driver-sources-say) |
+| software expectations | This page is IRIX 6.5.30 and 6.5.22; Linux and OpenBSD are compared on the [Bridge page](https://github.com/jamesbraid/chips/blob/main/devices/bridge/README.md#against-the-public-drivers) |
+| pixel formats and arithmetic | Not applicable: the bridge and crossbar move bus transactions and carry no pixel data |
+| algorithms | [Address translation](#interrupt-thread-and-address-translation), [response buffer allocation](#read-response-buffers), bandwidth allocation in [crossbar counters](#crossbar-performance-counters) |
+| errata and driver workarounds | Revision gates in [Bridge attach](#bridge-attach), USB retry-hold workaround there, interrupt toggle on PIC revision 1 in [interrupt connections](#interrupt-connections), master time-out masking around probes ([slot probing](#slot-probing)) |
+| board wiring | Brick types and slot limits in [Bridge attach](#bridge-attach), [interrupt pins](https://github.com/jamesbraid/chips/blob/main/devices/bridge/routing-and-diagnostics.md#interrupts), [PIC pin assignment](https://github.com/jamesbraid/chips/blob/main/devices/pic/README.md#which-pic-pin-an-inta-to-intd-lands-on-and-what-sal-call-0x02000057-returns-snprom-1054-and-443-shub-1) |
+
+Checklist: complete
+
+## Cold read
+
+Last read at d23cf8e on 2026-12-28: 21 gaps fixed, 2 hardware-only, 5 model approximations listed below.
+
+The two hardware-only gaps: what the chip discards when a response buffer's enable bit is switched off and on, and what
+the PIC returns for a configuration cycle no device claims. Read against QEMU's `sgi-xbridge` and `sgi-xbridge-xbow`.
+
+- XBridge: the error command word is never set, so the error dump and the error handler's ignored-error test read zero.
+- XBridge: the response buffer error registers read zero, so the DMA read error path cannot be driven.
+- XBridge: the response buffer registers store only; their status reads zero, so the flush routines finish at once.
+- XBridge: a force write to a disabled interrupt pin sends nothing.
+- Crossbar: the performance counters keep the link select and never count.

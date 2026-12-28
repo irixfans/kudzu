@@ -14731,7 +14731,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":29748,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":29749,"section":"QLogic SCSI controller","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pciio.o.md#readings-6522usrcpusysgenip27bootpciioo","grade":"named-only","row":29750,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pciio.o`","state":"To do"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":29751,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-pci-bridge.md#interrupt-thread-and-address-translation","grade":"located","row":29751,"section":"Interrupt thread and address translation","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":29752,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"located","row":29753,"section":"Readings: `6.5.22/unix.IP30`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":29754,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -14822,7 +14822,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":29839,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":29840,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#heart-bridge-gio-bridge-and-cache-error-routines","grade":"understood","row":29841,"section":"Heart, Bridge, GIO bridge and cache-error routines","state":"Done"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":29842,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-pci-bridge.md#interrupt-thread-and-address-translation","grade":"located","row":29842,"section":"Interrupt thread and address translation","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-xbridge.o.md#readings-6522usrcpusysgenip27bootxbridgeo","grade":"named-only","row":29843,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/xbridge.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":29844,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":29845,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
@@ -25428,7 +25428,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":42496,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":42497,"section":"QLogic SCSI controller","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pciio.o.md#readings-6522usrcpusysgenip27bootpciioo","grade":"named-only","row":42498,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pciio.o`","state":"To do"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":42499,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-pci-bridge.md#interrupt-thread-and-address-translation","grade":"located","row":42499,"section":"Interrupt thread and address translation","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":42500,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"located","row":42501,"section":"Readings: `6.5.22/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":42502,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -25516,7 +25516,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":42584,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":42585,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#heart-bridge-gio-bridge-and-cache-error-routines","grade":"understood","row":42586,"section":"Heart, Bridge, GIO bridge and cache-error routines","state":"Done"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":42587,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-pci-bridge.md#interrupt-thread-and-address-translation","grade":"located","row":42587,"section":"Interrupt thread and address translation","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-xbridge.o.md#readings-6522usrcpusysgenip27bootxbridgeo","grade":"named-only","row":42588,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/xbridge.o`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip35bootpcibro","grade":"located","row":42589,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":42590,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
@@ -102154,7 +102154,7 @@
 {"doc":"software/kernel/ip27-kernel-io.md#pci-bridge-interrupts-and-address-translation","grade":"understood","row":195968,"section":"PCI bridge interrupts and address translation","state":"Done"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":195969,"section":"QLogic SCSI controller","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"understood","row":195970,"section":"Hub address checks, error counters and kick set-up","state":"Done"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195971,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-pci-bridge.md#interrupt-thread-and-address-translation","grade":"located","row":195971,"section":"Interrupt thread and address translation","state":"Partial"}
 {"doc":"software/kernel/ip27-kernel-io.md#pci-bridge-pio-maps-and-device-settings","grade":"understood","row":195972,"section":"PCI bridge PIO maps and device settings","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"located","row":195973,"section":"Readings: `6.5.30/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27-kernel-io.md#node-special-file-close-and-unmap-crosstalk-and-pio-map-forwarders","grade":"understood","row":195974,"section":"Node special-file close and unmap, crosstalk and PIO map forwarders","state":"Done"}
@@ -102245,7 +102245,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":196059,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#pci-bridge-error-reporting","grade":"understood","row":196060,"section":"PCI bridge error reporting","state":"Done"}
 {"doc":"software/kernel/ip30-kernel-functions.md#heart-bridge-gio-bridge-and-cache-error-routines","grade":"understood","row":196061,"section":"Heart, Bridge, GIO bridge and cache-error routines","state":"Done"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":196062,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-pci-bridge.md#interrupt-thread-and-address-translation","grade":"located","row":196062,"section":"Interrupt thread and address translation","state":"Partial"}
 {"doc":"software/kernel/ip27-kernel-io.md#node-driver-control-calls","grade":"understood","row":196063,"section":"Node driver control calls","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":196064,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"understood","row":196065,"section":"Hub address checks, error counters and kick set-up","state":"Done"}
@@ -112603,7 +112603,7 @@
 {"doc":"software/kernel/ip30-kernel-functions.md#heart-bridge-gio-bridge-and-cache-error-routines","grade":"understood","row":208877,"section":"Heart, Bridge, GIO bridge and cache-error routines","state":"Done"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-bring-up-xbridge-and-crossbar-registration-and-bridge-helpers","grade":"understood","row":208878,"section":"IOC3 bring-up, Xbridge and crossbar registration, and Bridge helpers","state":"Done"}
 {"doc":"software/kernel/ip30-kernel-functions.md#heart-bridge-gio-bridge-and-cache-error-routines","grade":"understood","row":208879,"section":"Heart, Bridge, GIO bridge and cache-error routines","state":"Done"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":208880,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-pci-bridge.md#interrupt-thread-and-address-translation","grade":"located","row":208880,"section":"Interrupt thread and address translation","state":"Partial"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"understood","row":208881,"section":"IOC3 serial ports: the `ioc3` driver","state":"Done"}
 {"doc":"software/kernel/ip30/readings/6.5.30-unix.IP30.md#readings-6530unixip30","grade":"located","row":208882,"section":"Readings: `6.5.30/unix.IP30`","state":"Partial"}
 {"doc":"software/kernel/ip30-kernel-functions.md#graphics-board-odyssey-attach-as-the-kernel-sees-it","grade":"understood","row":208883,"section":"Graphics board (Odyssey) attach as the kernel sees it","state":"Done"}
@@ -112694,7 +112694,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":208968,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#interrupt-mask-and-assertion-support-hearto-and-the-kernel-core","grade":"understood","row":208969,"section":"Interrupt-mask and assertion support: `heart.o` and the kernel core","state":"Done"}
 {"doc":"software/kernel/ip30-kernel-functions.md#heart-bridge-gio-bridge-and-cache-error-routines","grade":"understood","row":208970,"section":"Heart, Bridge, GIO bridge and cache-error routines","state":"Done"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":208971,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-pci-bridge.md#interrupt-thread-and-address-translation","grade":"located","row":208971,"section":"Interrupt thread and address translation","state":"Partial"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"understood","row":208972,"section":"IOC3 serial ports: the `ioc3` driver","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"located","row":208973,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip30-kernel-functions.md#heart-bridge-gio-bridge-and-cache-error-routines","grade":"understood","row":208974,"section":"Heart, Bridge, GIO bridge and cache-error routines","state":"Done"}
@@ -123577,7 +123577,7 @@
 {"doc":"software/kernel/ip35-pci-bridge.md#bridge-attach","grade":"understood","row":222520,"section":"Bridge attach","state":"Done"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":222521,"section":"QLogic SCSI controller","state":"To do"}
 {"doc":"software/kernel/ip35-pci-bridge.md#error-interrupt-slot-attach-and-mappings","grade":"understood","row":222522,"section":"Error interrupt, slot attach and mappings","state":"Done"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":222523,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-pci-bridge.md#interrupt-thread-and-address-translation","grade":"located","row":222523,"section":"Interrupt thread and address translation","state":"Partial"}
 {"doc":"software/kernel/ip35-pci-bridge.md#error-interrupt-slot-attach-and-mappings","grade":"understood","row":222524,"section":"Error interrupt, slot attach and mappings","state":"Done"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":222525,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip35-pci-bridge.md#error-interrupt-slot-attach-and-mappings","grade":"understood","row":222526,"section":"Error interrupt, slot attach and mappings","state":"Done"}
@@ -123648,7 +123648,7 @@
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-bring-up-xbridge-and-crossbar-registration-and-bridge-helpers","grade":"understood","row":222591,"section":"IOC3 bring-up, Xbridge and crossbar registration, and Bridge helpers","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":222592,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#pci-bridge-interrupts-and-address-translation","grade":"named-only","row":222593,"section":"PCI bridge interrupts and address translation","state":"To do"}
-{"doc":"software/kernel/ip35-pci-interrupt-repost.md#the-re-post","grade":"understood","row":222594,"section":"The re-post","state":"Done"}
+{"doc":"software/kernel/ip35-pci-bridge.md#interrupt-connections","grade":"understood","row":222594,"section":"Interrupt connections","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":222595,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":222596,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":222597,"section":"","state":"To do"}
@@ -123665,7 +123665,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":222608,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-pci-bridge.md#error-reporting","grade":"understood","row":222609,"section":"Error reporting","state":"Done"}
 {"doc":"software/kernel/ip30-kernel-functions.md#heart-bridge-gio-bridge-and-cache-error-routines","grade":"understood","row":222610,"section":"Heart, Bridge, GIO bridge and cache-error routines","state":"Done"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":222611,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-pci-bridge.md#interrupt-thread-and-address-translation","grade":"located","row":222611,"section":"Interrupt thread and address translation","state":"Partial"}
 {"doc":"software/kernel/ip35-pci-bridge.md#error-interrupt-slot-attach-and-mappings","grade":"understood","row":222612,"section":"Error interrupt, slot attach and mappings","state":"Done"}
 {"doc":"software/kernel/ip35/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip35bootpcibro","grade":"located","row":222613,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/pcibr.o`","state":"Partial"}
 {"doc":"software/kernel/ip35-pci-bridge.md#error-interrupt-slot-attach-and-mappings","grade":"understood","row":222614,"section":"Error interrupt, slot attach and mappings","state":"Done"}
