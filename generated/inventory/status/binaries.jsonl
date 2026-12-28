@@ -778,7 +778,7 @@
 {"doc":"software/userland/userland.md#6530usretceventmond","grade":"named-only","row":7375,"section":"`6.5.30/usr/etc/eventmond`","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcexportfs","grade":"understood","row":7376,"section":"`6.5.30/usr/etc/exportfs`","state":"Done"}
 {"doc":"references/irix-files.md#1-irix-6530-primary","grade":"named-only","row":7377,"section":"1. IRIX 6.5.30 (primary)","state":"To do"}
-{"doc":"software/kernel/hollywood-dsp-driver.md#what-else-uses-the-interface","grade":"named-only","row":7378,"section":"What else uses the interface","state":"To do"}
+{"doc":"questions/README.md#triage","grade":"named-only","row":7378,"section":"Triage","state":"To do"}
 {"doc":"references/irix-files.md#1-irix-6530-primary","grade":"named-only","row":7379,"section":"1. IRIX 6.5.30 (primary)","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":7380,"section":"How a program is started","state":"To do"}
 {"doc":"references/irix-files.md#1-irix-6530-primary","grade":"named-only","row":7381,"section":"1. IRIX 6.5.30 (primary)","state":"To do"}
@@ -811,7 +811,7 @@
 {"doc":"software/userland/userland-libraries-and-isa.md#where-each-part-lives","grade":"named-only","row":7426,"section":"Where each part lives","state":"To do"}
 {"doc":"references/irix-files.md#1-irix-6530-primary","grade":"named-only","row":7427,"section":"1. IRIX 6.5.30 (primary)","state":"To do"}
 {"doc":"references/irix-files.md#1-irix-6530-primary","grade":"named-only","row":7429,"section":"1. IRIX 6.5.30 (primary)","state":"To do"}
-{"doc":"software/kernel/hollywood-dsp-driver.md#what-is-and-is-not-held","grade":"named-only","row":7431,"section":"What is and is not held","state":"To do"}
+{"doc":"references/irix-files.md#1-irix-6530-primary","grade":"named-only","row":7431,"section":"1. IRIX 6.5.30 (primary)","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-on-disk-format-and-the-user-tools","grade":"named-only","row":7432,"section":"The on-disk format and the user tools","state":"To do"}
 {"doc":"references/irix-files.md#1-irix-6530-primary","grade":"named-only","row":7433,"section":"1. IRIX 6.5.30 (primary)","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-on-disk-format-and-the-user-tools","grade":"named-only","row":7434,"section":"The on-disk format and the user tools","state":"To do"}

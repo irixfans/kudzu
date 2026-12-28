@@ -14,7 +14,7 @@
 | [fibre-channel-driver-objects.md](kernel/fibre-channel-driver-objects.md) | Fibre Channel driver objects in the 6.5.30 boot sets | This page is about how IRIX sees SGI's native XIO Fibre Channel board: which driver binds it, what `hinv` prints... |
 | [hardware-register-use.md](kernel/hardware-register-use.md) | How the IRIX kernel uses registers owned by other repositories | The register maps for the hardware that IRIX drives (the hub, the PCI bridge, the one-wire parts, the R10000 timer... |
 | [headless-keyboard-ip22-ip32.md](kernel/headless-keyboard-ip22-ip32.md) | Indy, Indigo2 and O2 kernels with no PS/2 keyboard or mouse | Question. |
-| [hollywood-dsp-driver.md](kernel/hollywood-dsp-driver.md) | SGI Hollywood DSP audio driver and its user interface | Not the Sonic Solutions HDSP PCI audio card, which is a different product. |
+| [hollywood-dsp-driver.md](kernel/hollywood-dsp-driver.md) | SGI Hollywood DSP audio driver and its user interface | The IRIX driver for the Indigo's audio, the "Iris Audio Processor": a Motorola DSP56001 behind the HPC1. |
 | [host-identity.md](kernel/host-identity.md) | Host identity, serial strings and raw-socket link addresses | How a 6.5.30 program learns its host id, its serial number and its Ethernet address from the kernel: the `sysinfo`... |
 | [hwgraph-names.md](kernel/hwgraph-names.md) | Hardware-graph names in the 6.5.30 kernels | This page lists the names that the 6.5.30 IP27, IP30 and IP35 kernels put into the hardware graph (the `/hw` tree)... |
 | [hwgraph-paths.md](kernel/hwgraph-paths.md) | Hardware-graph path and edge names in the 6.5.30 kernels | Which names the 6.5.30 kernels put into the hardware graph, where each one is added, and which path shapes each... |

@@ -5,8 +5,6 @@ software/kernel/2106-core-time.md	label-line	1	existing when the check was added
 software/kernel/boot-time-nsd-getpwuid.md	heading-dated	1	existing when the check was added
 software/kernel/checkpoint-restart.md	heading-check-record	1	existing when the check was added
 software/kernel/checkpoint-restart.md	label-line	1	existing when the check was added
-software/kernel/hollywood-dsp-driver.md	heading-check-record	1	existing when the check was added
-software/kernel/hollywood-dsp-driver.md	label-line	1	existing when the check was added
 software/kernel/input-path.md	label-line	1	existing when the check was added
 software/kernel/ip35-tod-clock.md	heading-review	1	existing when the check was added
 software/kernel/kernel-tracing-and-modules.md	heading-check-record	1	existing when the check was added
