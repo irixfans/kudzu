@@ -11,6 +11,7 @@
 {"doc":"software/kernel/ip22/readings/6.5.22-hwgfs.a-hwgvfsops.o.md#readings-6522usrcpusysgenip22boothwgfsahwgvfsopso","grade":"named-only","row":211,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/hwgfs.a(hwgvfsops.o)`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-hwgfs.a-hwgsubr.o.md#readings-6522usrcpusysgenip22boothwgfsahwgsubro","grade":"named-only","row":212,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/hwgfs.a(hwgsubr.o)`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-idbg.o.md#readings-6522usrcpusysgenip22bootidbgo","grade":"named-only","row":213,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/idbg.o`","state":"To do"}
+{"doc":"software/kernel/network-adapter-drivers-by-platform.md#presence-by-kernel-class","grade":"named-only","row":217,"section":"Presence by kernel class","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-io.a-alenlist.o.md#readings-6522usrcpusysgenip22bootioaalenlisto","grade":"named-only","row":224,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/io.a(alenlist.o)`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-io.a-ddi.o.md#readings-6522usrcpusysgenip22bootioaddio","grade":"named-only","row":225,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/io.a(ddi.o)`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-io.a-devsupport.o.md#readings-6522usrcpusysgenip22bootioadevsupporto","grade":"named-only","row":226,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/io.a(devsupport.o)`","state":"To do"}

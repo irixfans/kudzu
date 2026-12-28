@@ -16152,7 +16152,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31175,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31176,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31177,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/network-adapter-drivers-by-platform.md#eg-tigon2-sgi-device-0x10a90x0009","grade":"named-only","row":31178,"section":"`eg` (Tigon2, SGI device 0x10a9:0x0009)","state":"To do"}
+{"doc":"software/kernel/network-adapter-drivers-by-platform.md#presence-by-kernel-class","grade":"named-only","row":31178,"section":"Presence by kernel class","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":31179,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31180,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31181,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -27276,7 +27276,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44621,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44622,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44623,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/network-adapter-drivers-by-platform.md#eg-tigon2-sgi-device-0x10a90x0009","grade":"named-only","row":44624,"section":"`eg` (Tigon2, SGI device 0x10a9:0x0009)","state":"To do"}
+{"doc":"software/kernel/network-adapter-drivers-by-platform.md#presence-by-kernel-class","grade":"named-only","row":44624,"section":"Presence by kernel class","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":44625,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44626,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44627,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -48923,7 +48923,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":74925,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":74926,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":74927,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/network-adapter-drivers-by-platform.md#eg-tigon2-sgi-device-0x10a90x0009","grade":"named-only","row":74928,"section":"`eg` (Tigon2, SGI device 0x10a9:0x0009)","state":"To do"}
+{"doc":"software/kernel/network-adapter-drivers-by-platform.md#presence-by-kernel-class","grade":"named-only","row":74928,"section":"Presence by kernel class","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":74929,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":74930,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":74931,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -62637,7 +62637,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":93843,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":93844,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":93845,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/network-adapter-drivers-by-platform.md#eg-tigon2-sgi-device-0x10a90x0009","grade":"named-only","row":93846,"section":"`eg` (Tigon2, SGI device 0x10a9:0x0009)","state":"To do"}
+{"doc":"software/kernel/network-adapter-drivers-by-platform.md#presence-by-kernel-class","grade":"named-only","row":93846,"section":"Presence by kernel class","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":93847,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":93848,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":93849,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -84417,7 +84417,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":124936,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":124937,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":124938,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/network-adapter-drivers-by-platform.md#eg-tigon2-sgi-device-0x10a90x0009","grade":"named-only","row":124939,"section":"`eg` (Tigon2, SGI device 0x10a9:0x0009)","state":"To do"}
+{"doc":"software/kernel/network-adapter-drivers-by-platform.md#presence-by-kernel-class","grade":"named-only","row":124939,"section":"Presence by kernel class","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":124940,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":124941,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":124942,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -103642,7 +103642,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197471,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197472,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197473,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/network-adapter-drivers-by-platform.md#eg-tigon2-sgi-device-0x10a90x0009","grade":"named-only","row":197474,"section":"`eg` (Tigon2, SGI device 0x10a9:0x0009)","state":"To do"}
+{"doc":"software/kernel/network-adapter-drivers-by-platform.md#presence-by-kernel-class","grade":"named-only","row":197474,"section":"Presence by kernel class","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":197475,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197476,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197477,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -114075,7 +114075,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210394,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210395,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210396,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/network-adapter-drivers-by-platform.md#eg-tigon2-sgi-device-0x10a90x0009","grade":"named-only","row":210397,"section":"`eg` (Tigon2, SGI device 0x10a9:0x0009)","state":"To do"}
+{"doc":"software/kernel/network-adapter-drivers-by-platform.md#presence-by-kernel-class","grade":"named-only","row":210397,"section":"Presence by kernel class","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":210398,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210399,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210400,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -125321,8 +125321,8 @@
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#pcireg_intr_addr_addr_set-in-6530unixip35-at-0xc0000000000b3458","grade":"located","row":224582,"section":"`pcireg_intr_addr_addr_set` in `6.5.30/unix.IP35` at 0xc0000000000b3458","state":"Partial"}
 {"doc":"software/kernel/resource-control.md#job-limits","grade":"named-only","row":224682,"section":"Job limits","state":"To do"}
 {"doc":"software/kernel/network-adapter-drivers-by-platform.md#xg-xframe-10-gigabit-6530-ip35-only","grade":"named-only","row":224694,"section":"`xg` (Xframe 10 Gigabit, 6.5.30 IP35 only)","state":"To do"}
-{"doc":"software/kernel/network-adapter-drivers-by-platform.md#xg-xframe-10-gigabit-6530-ip35-only","grade":"named-only","row":224700,"section":"`xg` (Xframe 10 Gigabit, 6.5.30 IP35 only)","state":"To do"}
-{"doc":"software/kernel/network-adapter-drivers-by-platform.md#xg-xframe-10-gigabit-6530-ip35-only","grade":"named-only","row":224702,"section":"`xg` (Xframe 10 Gigabit, 6.5.30 IP35 only)","state":"To do"}
+{"doc":"software/kernel/network-adapter-drivers-by-platform.md#presence-by-kernel-class","grade":"named-only","row":224700,"section":"Presence by kernel class","state":"To do"}
+{"doc":"software/kernel/network-adapter-drivers-by-platform.md#presence-by-kernel-class","grade":"named-only","row":224702,"section":"Presence by kernel class","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":224704,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#5-ip27-and-ip30","grade":"named-only","row":224705,"section":"5. IP27 and IP30","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#14-transmit-path","grade":"named-only","row":224720,"section":"1.4 Transmit path","state":"To do"}
@@ -125418,7 +125418,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224824,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224825,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224826,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/network-adapter-drivers-by-platform.md#eg-tigon2-sgi-device-0x10a90x0009","grade":"named-only","row":224827,"section":"`eg` (Tigon2, SGI device 0x10a9:0x0009)","state":"To do"}
+{"doc":"software/kernel/network-adapter-drivers-by-platform.md#presence-by-kernel-class","grade":"named-only","row":224827,"section":"Presence by kernel class","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":224828,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224829,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224830,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -136810,7 +136810,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":240982,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":240983,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":240984,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/network-adapter-drivers-by-platform.md#eg-tigon2-sgi-device-0x10a90x0009","grade":"named-only","row":240985,"section":"`eg` (Tigon2, SGI device 0x10a9:0x0009)","state":"To do"}
+{"doc":"software/kernel/network-adapter-drivers-by-platform.md#presence-by-kernel-class","grade":"named-only","row":240985,"section":"Presence by kernel class","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":240986,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":240987,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":240988,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -150557,7 +150557,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":260808,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":260809,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":260810,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/network-adapter-drivers-by-platform.md#eg-tigon2-sgi-device-0x10a90x0009","grade":"named-only","row":260811,"section":"`eg` (Tigon2, SGI device 0x10a9:0x0009)","state":"To do"}
+{"doc":"software/kernel/network-adapter-drivers-by-platform.md#presence-by-kernel-class","grade":"named-only","row":260811,"section":"Presence by kernel class","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":260812,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":260813,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":260814,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -173778,7 +173778,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":295889,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":295890,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":295891,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/network-adapter-drivers-by-platform.md#eg-tigon2-sgi-device-0x10a90x0009","grade":"named-only","row":295892,"section":"`eg` (Tigon2, SGI device 0x10a9:0x0009)","state":"To do"}
+{"doc":"software/kernel/network-adapter-drivers-by-platform.md#presence-by-kernel-class","grade":"named-only","row":295892,"section":"Presence by kernel class","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":295893,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":295894,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":295895,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -173940,8 +173940,8 @@
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#pcireg_intr_addr_addr_set-in-6530unixip35-at-0xc0000000000b3458","grade":"located","row":296212,"section":"`pcireg_intr_addr_addr_set` in `6.5.30/unix.IP35` at 0xc0000000000b3458","state":"Partial"}
 {"doc":"software/kernel/resource-control.md#job-limits","grade":"named-only","row":296312,"section":"Job limits","state":"To do"}
 {"doc":"software/kernel/network-adapter-drivers-by-platform.md#xg-xframe-10-gigabit-6530-ip35-only","grade":"named-only","row":296324,"section":"`xg` (Xframe 10 Gigabit, 6.5.30 IP35 only)","state":"To do"}
-{"doc":"software/kernel/network-adapter-drivers-by-platform.md#xg-xframe-10-gigabit-6530-ip35-only","grade":"named-only","row":296330,"section":"`xg` (Xframe 10 Gigabit, 6.5.30 IP35 only)","state":"To do"}
-{"doc":"software/kernel/network-adapter-drivers-by-platform.md#xg-xframe-10-gigabit-6530-ip35-only","grade":"named-only","row":296332,"section":"`xg` (Xframe 10 Gigabit, 6.5.30 IP35 only)","state":"To do"}
+{"doc":"software/kernel/network-adapter-drivers-by-platform.md#presence-by-kernel-class","grade":"named-only","row":296330,"section":"Presence by kernel class","state":"To do"}
+{"doc":"software/kernel/network-adapter-drivers-by-platform.md#presence-by-kernel-class","grade":"named-only","row":296332,"section":"Presence by kernel class","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":296334,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#5-ip27-and-ip30","grade":"named-only","row":296335,"section":"5. IP27 and IP30","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#14-transmit-path","grade":"named-only","row":296350,"section":"1.4 Transmit path","state":"To do"}
