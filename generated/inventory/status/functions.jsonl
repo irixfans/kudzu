@@ -15991,7 +15991,7 @@
 {"doc":"","grade":"named-only","row":31011,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-debugger-commands.md#commands-per-object","grade":"named-only","row":31012,"section":"Commands per object","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":31013,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":31014,"section":"","state":"To do"}
+{"doc":"software/kernel/ql-scsi-probe-and-disk-open.md#qlogic-scsi-ql-isp10401020-bus-scan-and-what-a-disk-open-sends-afterwards","grade":"named-only","row":31014,"section":"QLogic SCSI (`ql`, ISP1040/1020) bus scan, and what a disk open sends afterwards","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31015,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31016,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":31017,"section":"","state":"To do"}
@@ -27028,7 +27028,7 @@
 {"doc":"","grade":"named-only","row":44196,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-debugger-commands.md#commands-per-object","grade":"named-only","row":44197,"section":"Commands per object","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":44198,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":44199,"section":"","state":"To do"}
+{"doc":"software/kernel/ql-scsi-probe-and-disk-open.md#qlogic-scsi-ql-isp10401020-bus-scan-and-what-a-disk-open-sends-afterwards","grade":"named-only","row":44199,"section":"QLogic SCSI (`ql`, ISP1040/1020) bus scan, and what a disk open sends afterwards","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44200,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44201,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":44202,"section":"","state":"To do"}
@@ -56588,7 +56588,7 @@
 {"doc":"","grade":"named-only","row":84580,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-debugger-commands.md#commands-per-object","grade":"named-only","row":84581,"section":"Commands per object","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":84582,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":84583,"section":"","state":"To do"}
+{"doc":"software/kernel/ql-scsi-probe-and-disk-open.md#qlogic-scsi-ql-isp10401020-bus-scan-and-what-a-disk-open-sends-afterwards","grade":"named-only","row":84583,"section":"QLogic SCSI (`ql`, ISP1040/1020) bus scan, and what a disk open sends afterwards","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":84584,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":84585,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":84586,"section":"","state":"To do"}
@@ -68878,7 +68878,7 @@
 {"doc":"","grade":"named-only","row":101955,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-debugger-commands.md#commands-per-object","grade":"named-only","row":101956,"section":"Commands per object","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":101957,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":101958,"section":"","state":"To do"}
+{"doc":"software/kernel/ql-scsi-probe-and-disk-open.md#qlogic-scsi-ql-isp10401020-bus-scan-and-what-a-disk-open-sends-afterwards","grade":"named-only","row":101958,"section":"QLogic SCSI (`ql`, ISP1040/1020) bus scan, and what a disk open sends afterwards","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":101959,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":101960,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":101961,"section":"","state":"To do"}
@@ -91999,7 +91999,7 @@
 {"doc":"","grade":"named-only","row":134442,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-debugger-commands.md#commands-per-object","grade":"named-only","row":134443,"section":"Commands per object","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":134444,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":134445,"section":"","state":"To do"}
+{"doc":"software/kernel/ql-scsi-probe-and-disk-open.md#qlogic-scsi-ql-isp10401020-bus-scan-and-what-a-disk-open-sends-afterwards","grade":"named-only","row":134445,"section":"QLogic SCSI (`ql`, ISP1040/1020) bus scan, and what a disk open sends afterwards","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":134446,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":134447,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":134448,"section":"","state":"To do"}
@@ -103478,7 +103478,7 @@
 {"doc":"","grade":"named-only","row":197326,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-debugger-commands.md#commands-per-object","grade":"named-only","row":197327,"section":"Commands per object","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":197328,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":197329,"section":"","state":"To do"}
+{"doc":"software/kernel/ql-scsi-probe-and-disk-open.md#qlogic-scsi-ql-isp10401020-bus-scan-and-what-a-disk-open-sends-afterwards","grade":"named-only","row":197329,"section":"QLogic SCSI (`ql`, ISP1040/1020) bus scan, and what a disk open sends afterwards","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197330,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"understood","row":197331,"section":"QLogic SCSI controller","state":"Done"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":197332,"section":"","state":"To do"}
@@ -113831,7 +113831,7 @@
 {"doc":"","grade":"named-only","row":210160,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-debugger-commands.md#commands-per-object","grade":"named-only","row":210161,"section":"Commands per object","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":210162,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":210163,"section":"","state":"To do"}
+{"doc":"software/kernel/ql-scsi-probe-and-disk-open.md#qlogic-scsi-ql-isp10401020-bus-scan-and-what-a-disk-open-sends-afterwards","grade":"named-only","row":210163,"section":"QLogic SCSI (`ql`, ISP1040/1020) bus scan, and what a disk open sends afterwards","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210164,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210165,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":210166,"section":"","state":"To do"}
@@ -125148,7 +125148,7 @@
 {"doc":"","grade":"named-only","row":224377,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-debugger-commands.md#commands-per-object","grade":"named-only","row":224378,"section":"Commands per object","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":224379,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":224380,"section":"","state":"To do"}
+{"doc":"software/kernel/ql-scsi-probe-and-disk-open.md#qlogic-scsi-ql-isp10401020-bus-scan-and-what-a-disk-open-sends-afterwards","grade":"named-only","row":224380,"section":"QLogic SCSI (`ql`, ISP1040/1020) bus scan, and what a disk open sends afterwards","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224381,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224382,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":224383,"section":"","state":"To do"}
@@ -144396,7 +144396,7 @@
 {"doc":"","grade":"named-only","row":250665,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-debugger-commands.md#commands-per-object","grade":"named-only","row":250666,"section":"Commands per object","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":250667,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":250668,"section":"","state":"To do"}
+{"doc":"software/kernel/ql-scsi-probe-and-disk-open.md#qlogic-scsi-ql-isp10401020-bus-scan-and-what-a-disk-open-sends-afterwards","grade":"named-only","row":250668,"section":"QLogic SCSI (`ql`, ISP1040/1020) bus scan, and what a disk open sends afterwards","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":250669,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":250670,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":250671,"section":"","state":"To do"}
@@ -156766,7 +156766,7 @@
 {"doc":"","grade":"named-only","row":269003,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-debugger-commands.md#commands-per-object","grade":"named-only","row":269004,"section":"Commands per object","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":269005,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":269006,"section":"","state":"To do"}
+{"doc":"software/kernel/ql-scsi-probe-and-disk-open.md#qlogic-scsi-ql-isp10401020-bus-scan-and-what-a-disk-open-sends-afterwards","grade":"named-only","row":269006,"section":"QLogic SCSI (`ql`, ISP1040/1020) bus scan, and what a disk open sends afterwards","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":269007,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":269008,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":269009,"section":"","state":"To do"}
@@ -181290,7 +181290,7 @@
 {"doc":"","grade":"named-only","row":305648,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-debugger-commands.md#commands-per-object","grade":"named-only","row":305649,"section":"Commands per object","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":305650,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":305651,"section":"","state":"To do"}
+{"doc":"software/kernel/ql-scsi-probe-and-disk-open.md#qlogic-scsi-ql-isp10401020-bus-scan-and-what-a-disk-open-sends-afterwards","grade":"named-only","row":305651,"section":"QLogic SCSI (`ql`, ISP1040/1020) bus scan, and what a disk open sends afterwards","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":305652,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":305653,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":305654,"section":"","state":"To do"}
