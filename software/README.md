@@ -57,7 +57,7 @@
 | [ip35-router.md](kernel/ip35-router.md) | Router driver routines of the IP35 kernel | Also called: the NUMAlink router, the SN1 router, the Origin 3000 R-brick router, the router with part number... |
 | [ip35-rtc-and-cycle-counter.md](kernel/ip35-rtc-and-cycle-counter.md) | IP35: how the kernel reads the real-time counter's period and exposes the cycle counter | Scope. |
 | [ip35-tg-driver.md](kernel/ip35-tg-driver.md) | IP35: what the gigabit Ethernet driver (`tg`) expects of its controller at attach and open | Scope. |
-| [ip35-tod-clock.md](kernel/ip35-tod-clock.md) | IP35: the kernel's time-of-day clock reader and writer | Scope. |
+| [ip35-tod-clock.md](kernel/ip35-tod-clock.md) | IP35: the kernel's time-of-day clock reader and writer | How IRIX drives the battery-backed time-of-day clock (TOD chip, real-time clock or RTC, the Timekeeper NVRAM) on... |
 | [ip35-xtalk.md](kernel/ip35-xtalk.md) | IP35: the crosstalk layer and its Bedrock provider | What the IRIX 6.5.30 IP35 kernel (`6.5.30/unix.IP35`) does with the Bedrock's XIO port and the crossbar behind it. |
 | [kernel-debug-signatures.md](kernel/kernel-debug-signatures.md) | Kernel routine signatures from debug information | Each entry gives what the IRIX 6.5.30 debug information records for one routine: its return type and its formal... |
 | [kernel-debugger-commands.md](kernel/kernel-debugger-commands.md) | Kernel debugger command tables | The commands the optional kernel debugger registers, read from the relocatable objects `idbg.o` and the `*idbg`... |

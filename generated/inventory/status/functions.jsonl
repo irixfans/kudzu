@@ -8781,7 +8781,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":21754,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":21755,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":21757,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":21758,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":21758,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":21761,"section":"","state":"To do"}
 {"doc":"software/kernel/vfs-layering.md#5-page-cache-mapping-and-exec","grade":"named-only","row":21762,"section":"5. Page cache, mapping and exec","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":21763,"section":"","state":"To do"}
@@ -9086,7 +9086,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":22122,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":22123,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":22124,"section":"Kernel probe points: a function reference table","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":22125,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":22125,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":22126,"section":"System calls","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":22127,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":22128,"section":"Kernel probe points: a function reference table","state":"To do"}
@@ -11232,7 +11232,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":24866,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":24867,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#52-the-static-path","grade":"named-only","row":24868,"section":"5.2 The static path","state":"To do"}
-{"doc":"software/kernel/native-fs-flush-and-loading.md#1-disk-write-cache-there-is-no-flush-and-no-barrier","grade":"named-only","row":24871,"section":"1. Disk write cache: there is no flush and no barrier","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":24871,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":24872,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":24873,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":24874,"section":"","state":"To do"}
@@ -11508,7 +11508,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":25417,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":25418,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":25419,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":25420,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":25420,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":25421,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":25422,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":25423,"section":"","state":"To do"}
@@ -13718,7 +13718,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":28693,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":28694,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":28695,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":28696,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":28696,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":28697,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":28698,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":28699,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -19634,7 +19634,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":34800,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":34801,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":34802,"section":"Kernel probe points: a function reference table","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":34803,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":34803,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":34804,"section":"System calls","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":34805,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":34806,"section":"Kernel probe points: a function reference table","state":"To do"}
@@ -19851,7 +19851,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":35084,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":35085,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":35087,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35088,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":35088,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#loading-and-symbol-resolution","grade":"named-only","row":35089,"section":"Loading and symbol resolution","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":35090,"section":"B. Where it lives","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#hooks-in-the-rest-of-the-kernel","grade":"named-only","row":35091,"section":"Hooks in the rest of the kernel","state":"To do"}
@@ -21573,7 +21573,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":37343,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":37344,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#52-the-static-path","grade":"named-only","row":37345,"section":"5.2 The static path","state":"To do"}
-{"doc":"software/kernel/native-fs-flush-and-loading.md#1-disk-write-cache-there-is-no-flush-and-no-barrier","grade":"named-only","row":37348,"section":"1. Disk write cache: there is no flush and no barrier","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":37348,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":37349,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":37350,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":37351,"section":"","state":"To do"}
@@ -21849,7 +21849,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":37894,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":37895,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":37896,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":37897,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":37897,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":37898,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":37899,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":37900,"section":"","state":"To do"}
@@ -24524,7 +24524,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":41563,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41564,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":41565,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41566,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":41566,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41567,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41568,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41569,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -30904,7 +30904,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":48473,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":48474,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":48476,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":48477,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":48477,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":48480,"section":"","state":"To do"}
 {"doc":"software/kernel/vfs-layering.md#5-page-cache-mapping-and-exec","grade":"named-only","row":48481,"section":"5. Page cache, mapping and exec","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":48482,"section":"","state":"To do"}
@@ -31215,7 +31215,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":48850,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":48851,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":48852,"section":"Kernel probe points: a function reference table","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":48853,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":48853,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":48854,"section":"System calls","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":48855,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":48856,"section":"Kernel probe points: a function reference table","state":"To do"}
@@ -33333,7 +33333,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":51565,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":51566,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#52-the-static-path","grade":"named-only","row":51567,"section":"5.2 The static path","state":"To do"}
-{"doc":"software/kernel/native-fs-flush-and-loading.md#1-disk-write-cache-there-is-no-flush-and-no-barrier","grade":"named-only","row":51570,"section":"1. Disk write cache: there is no flush and no barrier","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":51570,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":51571,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":51572,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":51573,"section":"","state":"To do"}
@@ -33609,7 +33609,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":52116,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":52117,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":52118,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":52119,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":52119,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":52120,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":52121,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":52122,"section":"","state":"To do"}
@@ -38667,7 +38667,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":59908,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"located","row":59909,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":59913,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":59915,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":59915,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"named-only","row":59916,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":59924,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":59925,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -40936,7 +40936,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":63090,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":63091,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":63092,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":63093,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":63093,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":63094,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":63095,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":63096,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -42522,7 +42522,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":65066,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":65067,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":65069,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65070,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":65070,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65071,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65072,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":65074,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -42594,7 +42594,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":65154,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/process-model.md#waitsys-how-it-chooses-and-reaps-a-child","grade":"named-only","row":65155,"section":"`waitsys`: how it chooses and reaps a child","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":65156,"section":"Kernel probe points: a function reference table","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65157,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":65157,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":65158,"section":"System calls","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65159,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":65160,"section":"Kernel probe points: a function reference table","state":"To do"}
@@ -45396,7 +45396,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":69759,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":69761,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#52-the-static-path","grade":"named-only","row":69762,"section":"5.2 The static path","state":"To do"}
-{"doc":"software/kernel/native-fs-flush-and-loading.md#1-disk-write-cache-there-is-no-flush-and-no-barrier","grade":"named-only","row":69765,"section":"1. Disk write cache: there is no flush and no barrier","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":69765,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":69766,"section":"","state":"To do"}
 {"doc":"software/kernel/process-model.md#loopback-and-per-process-mount-views","grade":"named-only","row":69767,"section":"Loopback and per-process mount views","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":69768,"section":"","state":"To do"}
@@ -50579,7 +50579,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":77137,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":77138,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":77139,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":77140,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":77140,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":77141,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":77142,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":77143,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -53463,7 +53463,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":80776,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":80777,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":80778,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":80779,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":80779,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":80780,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":80781,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":80782,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -55108,7 +55108,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":82791,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":82792,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":82794,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82795,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":82795,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82796,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82797,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":82799,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -55186,7 +55186,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":82887,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/process-model.md#waitsys-how-it-chooses-and-reaps-a-child","grade":"named-only","row":82888,"section":"`waitsys`: how it chooses and reaps a child","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":82889,"section":"Kernel probe points: a function reference table","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82890,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":82890,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":82891,"section":"System calls","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82892,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":82893,"section":"Kernel probe points: a function reference table","state":"To do"}
@@ -59299,7 +59299,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":89109,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":89111,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#52-the-static-path","grade":"named-only","row":89112,"section":"5.2 The static path","state":"To do"}
-{"doc":"software/kernel/native-fs-flush-and-loading.md#1-disk-write-cache-there-is-no-flush-and-no-barrier","grade":"named-only","row":89115,"section":"1. Disk write cache: there is no flush and no barrier","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":89115,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":89116,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":89117,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":89118,"section":"","state":"To do"}
@@ -63407,7 +63407,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":95153,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":95154,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":95155,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95156,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":95156,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":95157,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":95158,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":95159,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -65976,7 +65976,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":98452,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":98453,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":98454,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":98455,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":98455,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":98456,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":98457,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":98458,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -67491,7 +67491,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":100312,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":100313,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":100315,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100316,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":100316,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100317,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100318,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":100320,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -67568,7 +67568,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":100405,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/process-model.md#waitsys-how-it-chooses-and-reaps-a-child","grade":"named-only","row":100406,"section":"`waitsys`: how it chooses and reaps a child","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":100407,"section":"Kernel probe points: a function reference table","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100408,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":100408,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":100409,"section":"System calls","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100410,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":100411,"section":"Kernel probe points: a function reference table","state":"To do"}
@@ -70874,7 +70874,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":105493,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":105494,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#52-the-static-path","grade":"named-only","row":105495,"section":"5.2 The static path","state":"To do"}
-{"doc":"software/kernel/native-fs-flush-and-loading.md#1-disk-write-cache-there-is-no-flush-and-no-barrier","grade":"named-only","row":105498,"section":"1. Disk write cache: there is no flush and no barrier","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":105498,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":105499,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":105500,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":105501,"section":"","state":"To do"}
@@ -74698,7 +74698,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":111395,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip32bootkernelo","grade":"understood","row":111396,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":111402,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111404,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":111404,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111405,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111406,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":111407,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -76689,7 +76689,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":113808,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":113809,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":113810,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":113811,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":113811,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":113812,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":113813,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":113814,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -78202,7 +78202,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":115705,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":115706,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":115708,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":115709,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":115709,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":115711,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":115713,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":115715,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -78274,7 +78274,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":115795,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/process-model.md#waitsys-how-it-chooses-and-reaps-a-child","grade":"named-only","row":115796,"section":"`waitsys`: how it chooses and reaps a child","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":115797,"section":"Kernel probe points: a function reference table","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":115798,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":115798,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":115799,"section":"System calls","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":115800,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":115801,"section":"Kernel probe points: a function reference table","state":"To do"}
@@ -81009,7 +81009,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":119991,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":119992,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#52-the-static-path","grade":"named-only","row":119993,"section":"5.2 The static path","state":"To do"}
-{"doc":"software/kernel/native-fs-flush-and-loading.md#1-disk-write-cache-there-is-no-flush-and-no-barrier","grade":"named-only","row":119996,"section":"1. Disk write cache: there is no flush and no barrier","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":119996,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":119997,"section":"","state":"To do"}
 {"doc":"software/kernel/process-model.md#loopback-and-per-process-mount-views","grade":"named-only","row":119998,"section":"Loopback and per-process mount views","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":119999,"section":"","state":"To do"}
@@ -85967,7 +85967,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":127066,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127067,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":127068,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":127069,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":127069,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127070,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127071,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127072,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -89004,7 +89004,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":130790,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":130791,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":130792,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":130793,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":130793,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":130794,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":130795,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":130796,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -90556,7 +90556,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":132685,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":132686,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":132688,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":132689,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":132689,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":132690,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":132691,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":132693,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -90634,7 +90634,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":132780,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/process-model.md#waitsys-how-it-chooses-and-reaps-a-child","grade":"named-only","row":132781,"section":"`waitsys`: how it chooses and reaps a child","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":132782,"section":"Kernel probe points: a function reference table","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":132783,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":132783,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":132784,"section":"System calls","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":132785,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":132786,"section":"Kernel probe points: a function reference table","state":"To do"}
@@ -94892,7 +94892,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":139199,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":139200,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#52-the-static-path","grade":"named-only","row":139201,"section":"5.2 The static path","state":"To do"}
-{"doc":"software/kernel/native-fs-flush-and-loading.md#1-disk-write-cache-there-is-no-flush-and-no-barrier","grade":"named-only","row":139204,"section":"1. Disk write cache: there is no flush and no barrier","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":139204,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":139205,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":139206,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":139207,"section":"","state":"To do"}
@@ -101328,7 +101328,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":195107,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195108,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":195109,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":195110,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":195110,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195111,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195112,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195113,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -107137,7 +107137,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":201142,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":201143,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":201145,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201146,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":201146,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201149,"section":"","state":"To do"}
 {"doc":"software/kernel/vfs-layering.md#5-page-cache-mapping-and-exec","grade":"named-only","row":201150,"section":"5. Page cache, mapping and exec","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201151,"section":"","state":"To do"}
@@ -107442,7 +107442,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201515,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":201516,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":201517,"section":"Kernel probe points: a function reference table","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201518,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":201518,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":201519,"section":"System calls","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201520,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":201521,"section":"Kernel probe points: a function reference table","state":"To do"}
@@ -109499,7 +109499,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":204167,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":204168,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#52-the-static-path","grade":"named-only","row":204169,"section":"5.2 The static path","state":"To do"}
-{"doc":"software/kernel/native-fs-flush-and-loading.md#1-disk-write-cache-there-is-no-flush-and-no-barrier","grade":"named-only","row":204172,"section":"1. Disk write cache: there is no flush and no barrier","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":204172,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":204173,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":204174,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":204175,"section":"","state":"To do"}
@@ -109786,7 +109786,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":204751,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":204752,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":204753,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":204754,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":204754,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":204755,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":204758,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":204759,"section":"","state":"To do"}
@@ -111593,7 +111593,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":207811,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":207812,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":207813,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":207814,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":207814,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":207815,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":207816,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":207817,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -117653,7 +117653,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214202,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":214203,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":214204,"section":"Kernel probe points: a function reference table","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214205,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":214205,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":214206,"section":"System calls","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214207,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":214208,"section":"Kernel probe points: a function reference table","state":"To do"}
@@ -117870,7 +117870,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":214489,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":214490,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":214492,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214493,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":214493,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#loading-and-symbol-resolution","grade":"named-only","row":214494,"section":"Loading and symbol resolution","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":214495,"section":"B. Where it lives","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#hooks-in-the-rest-of-the-kernel","grade":"named-only","row":214496,"section":"Hooks in the rest of the kernel","state":"To do"}
@@ -119538,7 +119538,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":216688,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":216689,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#52-the-static-path","grade":"named-only","row":216690,"section":"5.2 The static path","state":"To do"}
-{"doc":"software/kernel/native-fs-flush-and-loading.md#1-disk-write-cache-there-is-no-flush-and-no-barrier","grade":"named-only","row":216693,"section":"1. Disk write cache: there is no flush and no barrier","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":216693,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":216694,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":216695,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":216696,"section":"","state":"To do"}
@@ -119813,7 +119813,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":217254,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":217255,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":217256,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":217257,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":217257,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":217258,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":217261,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":217262,"section":"","state":"To do"}
@@ -122678,7 +122678,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":221573,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221574,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":221575,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221576,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":221576,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221577,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221578,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221579,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -129145,7 +129145,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":228915,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":228916,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":228918,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":228919,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":228919,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":228922,"section":"","state":"To do"}
 {"doc":"software/kernel/vfs-layering.md#5-page-cache-mapping-and-exec","grade":"named-only","row":228923,"section":"5. Page cache, mapping and exec","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":228924,"section":"","state":"To do"}
@@ -131471,7 +131471,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":231906,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":231907,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#52-the-static-path","grade":"named-only","row":231908,"section":"5.2 The static path","state":"To do"}
-{"doc":"software/kernel/native-fs-flush-and-loading.md#1-disk-write-cache-there-is-no-flush-and-no-barrier","grade":"named-only","row":231911,"section":"1. Disk write cache: there is no flush and no barrier","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":231911,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":231912,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":231913,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":231914,"section":"","state":"To do"}
@@ -131746,7 +131746,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":232472,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":232473,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":232474,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":232475,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":232475,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":232476,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":232479,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":232480,"section":"","state":"To do"}
@@ -138477,7 +138477,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":243199,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243200,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":243201,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":243202,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":243202,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243203,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243204,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243205,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -141300,7 +141300,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":246821,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":246822,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":246823,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":246824,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":246824,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":246825,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":246829,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":246830,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -142943,7 +142943,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":248869,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":248870,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":248872,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248873,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":248873,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248874,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248875,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":248877,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -143021,7 +143021,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":248965,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/process-model.md#waitsys-how-it-chooses-and-reaps-a-child","grade":"named-only","row":248966,"section":"`waitsys`: how it chooses and reaps a child","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":248967,"section":"Kernel probe points: a function reference table","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248968,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":248968,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":248969,"section":"System calls","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248970,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":248971,"section":"Kernel probe points: a function reference table","state":"To do"}
@@ -147143,7 +147143,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":255639,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":255641,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#52-the-static-path","grade":"named-only","row":255642,"section":"5.2 The static path","state":"To do"}
-{"doc":"software/kernel/native-fs-flush-and-loading.md#1-disk-write-cache-there-is-no-flush-and-no-barrier","grade":"named-only","row":255645,"section":"1. Disk write cache: there is no flush and no barrier","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":255645,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":255646,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":255647,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":255648,"section":"","state":"To do"}
@@ -151332,7 +151332,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":262117,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":262118,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":262119,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262120,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":262120,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":262121,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":262122,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":262123,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -153893,7 +153893,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":265462,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":265463,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":265464,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":265465,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":265465,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":265466,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":265470,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":265471,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -155405,7 +155405,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":267353,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":267354,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":267356,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267357,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":267357,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267358,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267359,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":267361,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -155482,7 +155482,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":267446,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/process-model.md#waitsys-how-it-chooses-and-reaps-a-child","grade":"named-only","row":267447,"section":"`waitsys`: how it chooses and reaps a child","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":267448,"section":"Kernel probe points: a function reference table","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267449,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":267449,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":267450,"section":"System calls","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267451,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":267452,"section":"Kernel probe points: a function reference table","state":"To do"}
@@ -158875,7 +158875,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":273064,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":273065,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#52-the-static-path","grade":"named-only","row":273066,"section":"5.2 The static path","state":"To do"}
-{"doc":"software/kernel/native-fs-flush-and-loading.md#1-disk-write-cache-there-is-no-flush-and-no-barrier","grade":"named-only","row":273069,"section":"1. Disk write cache: there is no flush and no barrier","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":273069,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":273070,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":273071,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":273072,"section":"","state":"To do"}
@@ -163064,7 +163064,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":279864,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/ip32/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip32bootkernelo","grade":"understood","row":279865,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":279871,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279873,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":279873,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279874,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279875,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":279876,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -165196,7 +165196,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":282601,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":282602,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":282603,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":282604,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":282604,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":282605,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":282609,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":282610,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -166777,7 +166777,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":284623,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":284624,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":284626,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284627,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":284627,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284629,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284631,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":284633,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -166849,7 +166849,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":284713,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/process-model.md#waitsys-how-it-chooses-and-reaps-a-child","grade":"named-only","row":284714,"section":"`waitsys`: how it chooses and reaps a child","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":284715,"section":"Kernel probe points: a function reference table","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284716,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":284716,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":284717,"section":"System calls","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284718,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":284719,"section":"Kernel probe points: a function reference table","state":"To do"}
@@ -170217,7 +170217,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":290225,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":290227,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#52-the-static-path","grade":"named-only","row":290228,"section":"5.2 The static path","state":"To do"}
-{"doc":"software/kernel/native-fs-flush-and-loading.md#1-disk-write-cache-there-is-no-flush-and-no-barrier","grade":"named-only","row":290231,"section":"1. Disk write cache: there is no flush and no barrier","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":290231,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":290232,"section":"","state":"To do"}
 {"doc":"software/kernel/process-model.md#loopback-and-per-process-mount-views","grade":"named-only","row":290233,"section":"Loopback and per-process mount views","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":290234,"section":"","state":"To do"}
@@ -175340,7 +175340,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":298222,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298223,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":298224,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":298225,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":298225,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298226,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298227,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298228,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -178322,7 +178322,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":301956,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":301957,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":301958,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":301959,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":301959,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":301960,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":301964,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":301965,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -179872,7 +179872,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":303884,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":303885,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":303887,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303888,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":303888,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303889,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303890,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":303892,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -179950,7 +179950,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":303979,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/process-model.md#waitsys-how-it-chooses-and-reaps-a-child","grade":"named-only","row":303980,"section":"`waitsys`: how it chooses and reaps a child","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":303981,"section":"Kernel probe points: a function reference table","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303982,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":303982,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":303983,"section":"System calls","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303984,"section":"","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":303985,"section":"Kernel probe points: a function reference table","state":"To do"}
@@ -184216,7 +184216,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":310853,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":310854,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#52-the-static-path","grade":"named-only","row":310855,"section":"5.2 The static path","state":"To do"}
-{"doc":"software/kernel/native-fs-flush-and-loading.md#1-disk-write-cache-there-is-no-flush-and-no-barrier","grade":"named-only","row":310858,"section":"1. Disk write cache: there is no flush and no barrier","state":"To do"}
+{"doc":"software/kernel/ip35-tod-clock.md#when-the-kernel-reads-and-writes","grade":"named-only","row":310858,"section":"When the kernel reads and writes","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":310859,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":310860,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":310861,"section":"","state":"To do"}
