@@ -24071,7 +24071,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"located","row":41100,"section":"Readings: `6.5.22/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":41101,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"located","row":41102,"section":"Readings: `6.5.22/unix.IP35`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41103,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-memory-error-address-decode.md#the-two-accessibility-checks","grade":"named-only","row":41103,"section":"The two accessibility checks","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":41104,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"located","row":41105,"section":"Readings: `6.5.22/unix.IP35`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41106,"section":"","state":"To do"}
@@ -24623,7 +24623,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"understood","row":41675,"section":"Readings: `6.5.22/unix.IP35`","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41676,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41677,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41678,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-memory-error-address-decode.md#the-three-decode-routines","grade":"located","row":41678,"section":"The three decode routines","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41679,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41680,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"formats/klconfig/README.md#memory-and-numa-start-up","grade":"named-only","row":41681,"section":"Memory and NUMA start-up","state":"To do"}
@@ -50026,7 +50026,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"located","row":76572,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":76573,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"located","row":76574,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":76575,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-memory-error-address-decode.md#the-two-accessibility-checks","grade":"named-only","row":76575,"section":"The two accessibility checks","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":76576,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"located","row":76577,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":76578,"section":"","state":"To do"}
@@ -50676,7 +50676,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"located","row":77245,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":77246,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":77247,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":77248,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-memory-error-address-decode.md#the-three-decode-routines","grade":"located","row":77248,"section":"The three decode routines","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":77249,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":77250,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":77251,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
@@ -85532,7 +85532,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"located","row":126603,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":126604,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"located","row":126605,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":126606,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-memory-error-address-decode.md#the-two-accessibility-checks","grade":"named-only","row":126606,"section":"The two accessibility checks","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":126607,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"located","row":126608,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":126609,"section":"","state":"To do"}
@@ -86084,7 +86084,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"understood","row":127178,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127179,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127180,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127181,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-memory-error-address-decode.md#the-three-decode-routines","grade":"located","row":127181,"section":"The three decode routines","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127182,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":127183,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"formats/klconfig/README.md#memory-and-numa-start-up","grade":"named-only","row":127184,"section":"Memory and NUMA start-up","state":"To do"}
@@ -100787,7 +100787,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"located","row":194538,"section":"Readings: `6.5.30/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":194539,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"located","row":194540,"section":"Readings: `6.5.30/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":194541,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-memory-error-address-decode.md#the-two-accessibility-checks","grade":"named-only","row":194541,"section":"The two accessibility checks","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":194542,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"located","row":194543,"section":"Readings: `6.5.30/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":194544,"section":"","state":"To do"}
@@ -101442,7 +101442,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"understood","row":195217,"section":"Readings: `6.5.30/unix.IP27`","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195218,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195219,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195220,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-memory-error-address-decode.md#the-three-decode-routines","grade":"located","row":195220,"section":"The three decode routines","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195221,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":195222,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"formats/klconfig/README.md#early-platform-setup","grade":"understood","row":195223,"section":"Early platform setup","state":"Done"}
@@ -122239,7 +122239,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":221106,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":221107,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":221108,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221109,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-memory-error-address-decode.md#the-two-accessibility-checks","grade":"named-only","row":221109,"section":"The two accessibility checks","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":221110,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":221111,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221112,"section":"","state":"To do"}
@@ -122796,7 +122796,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#readings-6530unixip35","grade":"located","row":221687,"section":"Readings: `6.5.30/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221688,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221689,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221690,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-memory-error-address-decode.md#the-three-decode-routines","grade":"located","row":221690,"section":"The three decode routines","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221691,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221692,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"formats/klconfig/README.md#memory-and-numa-start-up","grade":"named-only","row":221693,"section":"Memory and NUMA start-up","state":"To do"}
@@ -137936,7 +137936,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"located","row":242630,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":242631,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"located","row":242632,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":242633,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-memory-error-address-decode.md#the-two-accessibility-checks","grade":"named-only","row":242633,"section":"The two accessibility checks","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":242634,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"located","row":242635,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":242636,"section":"","state":"To do"}
@@ -138591,7 +138591,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.30-kernel.o.md#silence_all_audio-in-6530usrcpusysgenip27bootkernelo-at-0x1898","grade":"understood","row":243309,"section":"`silence_all_audio` in `6.5.30/usr/cpu/sysgen/IP27boot/kernel.o` at 0x1898","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243310,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243311,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243312,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-memory-error-address-decode.md#the-three-decode-routines","grade":"located","row":243312,"section":"The three decode routines","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243313,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":243314,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":243315,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
@@ -174917,7 +174917,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"located","row":297755,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":297756,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"located","row":297757,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":297758,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-memory-error-address-decode.md#the-two-accessibility-checks","grade":"named-only","row":297758,"section":"The two accessibility checks","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":297759,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip35bootkernelo","grade":"located","row":297760,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":297761,"section":"","state":"To do"}
@@ -175474,7 +175474,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.30-kernel.o.md#readings-6530usrcpusysgenip35bootkernelo","grade":"located","row":298336,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298337,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298338,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298339,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip35-memory-error-address-decode.md#the-three-decode-routines","grade":"located","row":298339,"section":"The three decode routines","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298340,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":298341,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"formats/klconfig/README.md#memory-and-numa-start-up","grade":"named-only","row":298342,"section":"Memory and NUMA start-up","state":"To do"}
