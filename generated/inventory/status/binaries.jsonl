@@ -837,6 +837,7 @@
 {"doc":"COVERAGE.md#scope","grade":"named-only","row":7490,"section":"Scope","state":"To do"}
 {"doc":"COVERAGE.md#scope","grade":"named-only","row":7492,"section":"Scope","state":"To do"}
 {"doc":"COVERAGE.md#scope","grade":"named-only","row":7493,"section":"Scope","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#34-the-jack-control-block-0x18-0x19-e","grade":"named-only","row":7494,"section":"3.4 The jack control block (0x18, 0x19) (E)","state":"To do"}
 {"doc":"COVERAGE.md#scope","grade":"named-only","row":7495,"section":"Scope","state":"To do"}
 {"doc":"COVERAGE.md#scope","grade":"named-only","row":7496,"section":"Scope","state":"To do"}
 {"doc":"COVERAGE.md#scope","grade":"named-only","row":7497,"section":"Scope","state":"To do"}
@@ -872,13 +873,14 @@
 {"doc":"COVERAGE.md#scope","grade":"named-only","row":7592,"section":"Scope","state":"To do"}
 {"doc":"COVERAGE.md#scope","grade":"named-only","row":7593,"section":"Scope","state":"To do"}
 {"doc":"COVERAGE.md#scope","grade":"named-only","row":7594,"section":"Scope","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#8-unknowns-and-what-would-settle-each","grade":"named-only","row":7595,"section":"8. Unknowns, and what would settle each","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#6-cross-check-against-libdigvidso","grade":"named-only","row":7595,"section":"6. Cross-check against `libdigvid.so`","state":"To do"}
 {"doc":"COVERAGE.md#scope","grade":"named-only","row":7596,"section":"Scope","state":"To do"}
 {"doc":"COVERAGE.md#scope","grade":"named-only","row":7597,"section":"Scope","state":"To do"}
 {"doc":"COVERAGE.md#scope","grade":"named-only","row":7599,"section":"Scope","state":"To do"}
 {"doc":"COVERAGE.md#scope","grade":"named-only","row":7600,"section":"Scope","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#6-cross-check-against-libdigvidso","grade":"named-only","row":7695,"section":"6. Cross-check against `libdigvid.so`","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#8-unknowns-and-what-would-settle-each","grade":"named-only","row":7718,"section":"8. Unknowns, and what would settle each","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#8-unknowns-and-what-would-settle-each","grade":"named-only","row":7639,"section":"8. Unknowns, and what would settle each","state":"To do"}
+{"doc":"software/video/dmedia-video-drivers.md#what-was-read","grade":"named-only","row":7718,"section":"What was read","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":7721,"section":"Sources","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":7722,"section":"Sources","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#what-was-read","grade":"named-only","row":7724,"section":"What was read","state":"To do"}
 {"doc":"COVERAGE.md#scope","grade":"named-only","row":7729,"section":"Scope","state":"To do"}

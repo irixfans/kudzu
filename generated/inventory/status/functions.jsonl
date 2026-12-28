@@ -9807,7 +9807,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":23080,"section":"","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":23081,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":23082,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":23083,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":23083,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime_dma.o.md#readings-6522usrcpusysgenip32bootcrimeacrime_dmao","grade":"named-only","row":23084,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime_dma.o)`","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":23085,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":23086,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
@@ -13034,7 +13034,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":27518,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":27519,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":27520,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":27522,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":27522,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":27524,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":27525,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":27526,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
@@ -13890,7 +13890,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":28893,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":28894,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":28895,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e-for-sizes-i-for-fields","grade":"named-only","row":28896,"section":"3.3 The event record (0x05, 0x06, 0x07) (E for sizes, I for fields)","state":"To do"}
+{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":28896,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":28897,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":28898,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":28899,"section":"","state":"To do"}
@@ -14018,7 +14018,7 @@
 {"doc":"software/kernel/ip30/readings/6.5.22-unix.IP30.md#readings-6522unixip30","grade":"understood","row":29031,"section":"Readings: `6.5.22/unix.IP30`","state":"Done"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#engineering-inference","grade":"named-only","row":29032,"section":"Engineering inference","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":29033,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":29034,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":29034,"section":"Sources","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":29035,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":29036,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":29037,"section":"","state":"To do"}
@@ -20383,7 +20383,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35792,"section":"","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":35793,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35794,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":35795,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":35795,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime_dma.o.md#readings-6522usrcpusysgenip32bootcrimeacrime_dmao","grade":"named-only","row":35796,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime_dma.o)`","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":35797,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":35798,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
@@ -23230,7 +23230,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":39784,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":39785,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":39786,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":39788,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":39788,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":39790,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":39791,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":39792,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
@@ -23972,7 +23972,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":41007,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41008,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41009,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e-for-sizes-i-for-fields","grade":"named-only","row":41010,"section":"3.3 The event record (0x05, 0x06, 0x07) (E for sizes, I for fields)","state":"To do"}
+{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":41010,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":41011,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":41012,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":41013,"section":"","state":"To do"}
@@ -24632,7 +24632,7 @@
 {"doc":"software/kernel/interrupts.md#ip35-differences","grade":"named-only","row":41691,"section":"IP35 differences","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#engineering-inference","grade":"named-only","row":41692,"section":"Engineering inference","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":41693,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":41694,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":41694,"section":"Sources","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":41695,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41696,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":41697,"section":"","state":"To do"}
@@ -31909,7 +31909,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":49784,"section":"","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":49785,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":49786,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":49787,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":49787,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime_dma.o.md#readings-6522usrcpusysgenip32bootcrimeacrime_dmao","grade":"named-only","row":49788,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime_dma.o)`","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":49789,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":49790,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
@@ -35174,7 +35174,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":54232,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":54233,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":54234,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":54236,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":54236,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":54238,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":54239,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":54240,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
@@ -37011,7 +37011,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":57102,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":57103,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":57104,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":57106,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":57106,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":57108,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":57109,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":57110,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
@@ -38312,7 +38312,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":59092,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":59095,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":59118,"section":"","state":"To do"}
-{"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":59132,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#45-log_write-0x20-e","grade":"named-only","row":59132,"section":"4.5 LOG_WRITE (0x20) (E)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":59142,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":59156,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":59177,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -38596,7 +38596,7 @@
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":59784,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":59785,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":59786,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e-for-sizes-i-for-fields","grade":"named-only","row":59787,"section":"3.3 The event record (0x05, 0x06, 0x07) (E for sizes, I for fields)","state":"To do"}
+{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":59787,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":59788,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":59789,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":59790,"section":"","state":"To do"}
@@ -38861,7 +38861,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":60187,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":60188,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":60191,"section":"","state":"To do"}
-{"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":60192,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":60192,"section":"Sources","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":60193,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":60194,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":60200,"section":"","state":"To do"}
@@ -42555,7 +42555,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65119,"section":"","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":65120,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65121,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":65122,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":65122,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime_dma.o.md#readings-6522usrcpusysgenip32bootcrimeacrime_dmao","grade":"named-only","row":65123,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime_dma.o)`","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":65124,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":65125,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
@@ -47513,7 +47513,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":73020,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":73021,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":73022,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":73024,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":73024,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":73026,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":73027,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":73028,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
@@ -49439,7 +49439,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75690,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75693,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":75716,"section":"","state":"To do"}
-{"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":75730,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#45-log_write-0x20-e","grade":"named-only","row":75730,"section":"4.5 LOG_WRITE (0x20) (E)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75740,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75754,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75775,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -50698,7 +50698,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":77280,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#engineering-inference","grade":"named-only","row":77281,"section":"Engineering inference","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":77282,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":77283,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":77283,"section":"Sources","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":77284,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":77285,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":77286,"section":"","state":"To do"}
@@ -55140,7 +55140,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82847,"section":"","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":82848,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82849,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":82850,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":82850,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime_dma.o.md#readings-6522usrcpusysgenip32bootcrimeacrime_dmao","grade":"named-only","row":82851,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime_dma.o)`","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":82852,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":82853,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
@@ -61391,7 +61391,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":92221,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":92222,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":92223,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":92225,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":92225,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":92227,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":92228,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":92229,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
@@ -63060,7 +63060,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94515,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94518,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":94541,"section":"","state":"To do"}
-{"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":94555,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#45-log_write-0x20-e","grade":"named-only","row":94555,"section":"4.5 LOG_WRITE (0x20) (E)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94565,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94579,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94600,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -63570,7 +63570,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95353,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95354,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":95355,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e-for-sizes-i-for-fields","grade":"named-only","row":95356,"section":"3.3 The event record (0x05, 0x06, 0x07) (E for sizes, I for fields)","state":"To do"}
+{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":95356,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":95357,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":95358,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":95359,"section":"","state":"To do"}
@@ -63698,7 +63698,7 @@
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"located","row":95491,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#engineering-inference","grade":"named-only","row":95492,"section":"Engineering inference","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":95493,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":95494,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":95494,"section":"Sources","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":95495,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95496,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":95497,"section":"","state":"To do"}
@@ -67520,7 +67520,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100365,"section":"","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":100366,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100367,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":100368,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":100368,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime_dma.o.md#readings-6522usrcpusysgenip32bootcrimeacrime_dmao","grade":"named-only","row":100369,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime_dma.o)`","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":100370,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":100371,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
@@ -72939,7 +72939,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":108518,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":108519,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":108520,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":108522,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":108522,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":108524,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":108525,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":108526,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
@@ -74067,7 +74067,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":110222,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":110225,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":110248,"section":"","state":"To do"}
-{"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":110262,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#45-log_write-0x20-e","grade":"named-only","row":110262,"section":"4.5 LOG_WRITE (0x20) (E)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":110272,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":110286,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":110307,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -74388,7 +74388,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111009,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":111010,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":111011,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e-for-sizes-i-for-fields","grade":"named-only","row":111012,"section":"3.3 The event record (0x05, 0x06, 0x07) (E for sizes, I for fields)","state":"To do"}
+{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":111012,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":111013,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":111014,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":111015,"section":"","state":"To do"}
@@ -74718,7 +74718,7 @@
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"understood","row":111439,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#engineering-inference","grade":"named-only","row":111440,"section":"Engineering inference","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":111441,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":111442,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":111442,"section":"Sources","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":111443,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":111444,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":111445,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
@@ -78229,7 +78229,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":115760,"section":"","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":115761,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":115762,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":115763,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":115763,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime_dma.o.md#readings-6522usrcpusysgenip32bootcrimeacrime_dmao","grade":"named-only","row":115764,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime_dma.o)`","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":115765,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":115766,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
@@ -82888,7 +82888,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122753,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122754,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122755,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":122757,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":122757,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122759,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122760,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":122761,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
@@ -84929,7 +84929,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125715,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125718,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":125741,"section":"","state":"To do"}
-{"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":125755,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#45-log_write-0x20-e","grade":"named-only","row":125755,"section":"4.5 LOG_WRITE (0x20) (E)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125765,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125779,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":125800,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -85404,7 +85404,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":126510,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":126511,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":126512,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e-for-sizes-i-for-fields","grade":"named-only","row":126513,"section":"3.3 The event record (0x05, 0x06, 0x07) (E for sizes, I for fields)","state":"To do"}
+{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":126513,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":126514,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":126515,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":126516,"section":"","state":"To do"}
@@ -86064,7 +86064,7 @@
 {"doc":"software/kernel/interrupts.md#ip35-differences","grade":"named-only","row":127194,"section":"IP35 differences","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#engineering-inference","grade":"named-only","row":127195,"section":"Engineering inference","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":127196,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":127197,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":127197,"section":"Sources","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":127198,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":127199,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":127200,"section":"","state":"To do"}
@@ -90582,7 +90582,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":132740,"section":"","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":132741,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":132742,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":132743,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":132743,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime_dma.o.md#readings-6522usrcpusysgenip32bootcrimeacrime_dmao","grade":"named-only","row":132744,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime_dma.o)`","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":132745,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":132746,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
@@ -95874,7 +95874,7 @@
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":151055,"section":"QLogic SCSI controller","state":"To do"}
 {"doc":"software/kernel/ip35-graphics-eeprom-label.md#q3-board-area-to-_nic-text-e","grade":"named-only","row":151065,"section":"Q3. Board area to `_nic` text (E)","state":"To do"}
 {"doc":"software/kernel/input-path.md#the-stock-wacom-module-and-the-attach-sequence","grade":"named-only","row":151068,"section":"The stock Wacom module and the attach sequence","state":"To do"}
-{"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":151079,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#45-log_write-0x20-e","grade":"named-only","row":151079,"section":"4.5 LOG_WRITE (0x20) (E)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#why-the-open-fails-when-videod-is-not-serving","grade":"named-only","row":151081,"section":"Why the open fails when `videod` is not serving","state":"To do"}
 {"doc":"software/kernel/hollywood-dsp-driver.md#ioctl-requests","grade":"located","row":151086,"section":"ioctl requests","state":"Partial"}
 {"doc":"software/kernel/checkpoint-restart.md#the-on-disk-format-and-the-user-tools","grade":"named-only","row":151091,"section":"The on-disk format and the user tools","state":"To do"}
@@ -101436,7 +101436,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":195252,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#engineering-inference","grade":"named-only","row":195253,"section":"Engineering inference","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":195254,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":195255,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":195255,"section":"Sources","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":195256,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":195257,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":195258,"section":"","state":"To do"}
@@ -108108,7 +108108,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":202398,"section":"","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":202399,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":202400,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":202401,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":202401,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime_dma.o.md#readings-6522usrcpusysgenip32bootcrimeacrime_dmao","grade":"named-only","row":202402,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime_dma.o)`","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":202403,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":202404,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
@@ -110881,7 +110881,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":206640,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":206641,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":206642,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":206644,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":206644,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":206646,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":206647,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":206648,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
@@ -111745,7 +111745,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":208013,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":208014,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":208015,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e-for-sizes-i-for-fields","grade":"named-only","row":208016,"section":"3.3 The event record (0x05, 0x06, 0x07) (E for sizes, I for fields)","state":"To do"}
+{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":208016,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":208017,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":208018,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":208019,"section":"","state":"To do"}
@@ -111873,7 +111873,7 @@
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":208151,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#engineering-inference","grade":"named-only","row":208152,"section":"Engineering inference","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":208153,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":208154,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":208154,"section":"Sources","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":208155,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":208156,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":208157,"section":"","state":"To do"}
@@ -118333,7 +118333,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":215105,"section":"","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":215106,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":215107,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":215108,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":215108,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime_dma.o.md#readings-6522usrcpusysgenip32bootcrimeacrime_dmao","grade":"named-only","row":215109,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime_dma.o)`","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":215110,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":215111,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
@@ -121364,7 +121364,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":219779,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":219780,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":219781,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":219783,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":219783,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":219785,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":219786,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":219787,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
@@ -122101,7 +122101,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":220992,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221014,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221015,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e-for-sizes-i-for-fields","grade":"named-only","row":221016,"section":"3.3 The event record (0x05, 0x06, 0x07) (E for sizes, I for fields)","state":"To do"}
+{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":221016,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":221017,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":221018,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":221019,"section":"","state":"To do"}
@@ -122766,7 +122766,7 @@
 {"doc":"software/kernel/interrupts.md#ip35-differences","grade":"named-only","row":221703,"section":"IP35 differences","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#the-kernel-debugger","grade":"named-only","row":221704,"section":"The kernel debugger","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":221705,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":221706,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":221706,"section":"Sources","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":221707,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221708,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":221709,"section":"","state":"To do"}
@@ -130081,7 +130081,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":230142,"section":"","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":230143,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":230144,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":230145,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":230145,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime_dma.o.md#readings-6522usrcpusysgenip32bootcrimeacrime_dmao","grade":"named-only","row":230146,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime_dma.o)`","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":230147,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":230148,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
@@ -133304,7 +133304,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":234845,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":234846,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":234847,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":234849,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":234849,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":234851,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":234852,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":234853,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
@@ -135373,7 +135373,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":239075,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":239076,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":239077,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":239079,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":239079,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":239081,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":239082,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":239083,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
@@ -137311,7 +137311,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241742,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241745,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":241768,"section":"","state":"To do"}
-{"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":241782,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#45-log_write-0x20-e","grade":"named-only","row":241782,"section":"4.5 LOG_WRITE (0x20) (E)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241792,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241806,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241827,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -138578,7 +138578,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":243344,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#engineering-inference","grade":"named-only","row":243345,"section":"Engineering inference","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":243346,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":243347,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":243347,"section":"Sources","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":243348,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":243349,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":243350,"section":"","state":"To do"}
@@ -142956,7 +142956,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248925,"section":"","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":248926,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248927,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":248928,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":248928,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime_dma.o.md#readings-6522usrcpusysgenip32bootcrimeacrime_dmao","grade":"named-only","row":248929,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime_dma.o)`","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":248930,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":248931,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
@@ -149274,7 +149274,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":258994,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":258995,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":258996,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":258998,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":258998,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":259000,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":259001,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":259002,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
@@ -150965,7 +150965,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261475,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261478,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":261501,"section":"","state":"To do"}
-{"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":261515,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#45-log_write-0x20-e","grade":"named-only","row":261515,"section":"4.5 LOG_WRITE (0x20) (E)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261525,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261539,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":261560,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -151477,7 +151477,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262319,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262320,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":262321,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e-for-sizes-i-for-fields","grade":"named-only","row":262322,"section":"3.3 The event record (0x05, 0x06, 0x07) (E for sizes, I for fields)","state":"To do"}
+{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":262322,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":262323,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":262324,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":262325,"section":"","state":"To do"}
@@ -151605,7 +151605,7 @@
 {"doc":"software/kernel/ip30/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip30bootkernelo","grade":"located","row":262457,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/kernel.o`","state":"Partial"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#engineering-inference","grade":"named-only","row":262458,"section":"Engineering inference","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":262459,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":262460,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":262460,"section":"Sources","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":262461,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262462,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":262463,"section":"","state":"To do"}
@@ -155415,7 +155415,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267406,"section":"","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":267407,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267408,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":267409,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":267409,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime_dma.o.md#readings-6522usrcpusysgenip32bootcrimeacrime_dmao","grade":"named-only","row":267410,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime_dma.o)`","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":267411,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":267412,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
@@ -161101,7 +161101,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":276537,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":276538,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":276539,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":276541,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":276541,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":276543,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":276544,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":276545,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
@@ -162386,7 +162386,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":278660,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":278663,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":278686,"section":"","state":"To do"}
-{"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":278700,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#45-log_write-0x20-e","grade":"named-only","row":278700,"section":"4.5 LOG_WRITE (0x20) (E)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":278710,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":278724,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":278745,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -162735,7 +162735,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279478,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":279479,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":279480,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e-for-sizes-i-for-fields","grade":"named-only","row":279481,"section":"3.3 The event record (0x05, 0x06, 0x07) (E for sizes, I for fields)","state":"To do"}
+{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":279481,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":279482,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":279483,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":279484,"section":"","state":"To do"}
@@ -163065,7 +163065,7 @@
 {"doc":"software/kernel/ip32/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip32bootkernelo","grade":"understood","row":279908,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#engineering-inference","grade":"named-only","row":279909,"section":"Engineering inference","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":279910,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":279911,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":279911,"section":"Sources","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":279912,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":279913,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":279914,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
@@ -166785,7 +166785,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284678,"section":"","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":284679,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284680,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":284681,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":284681,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime_dma.o.md#readings-6522usrcpusysgenip32bootcrimeacrime_dmao","grade":"named-only","row":284682,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime_dma.o)`","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":284683,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":284684,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
@@ -172234,7 +172234,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293478,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293479,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293480,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":293482,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":293482,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293484,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293485,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":293486,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
@@ -174285,7 +174285,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296817,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296820,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":296843,"section":"","state":"To do"}
-{"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":296857,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#45-log_write-0x20-e","grade":"named-only","row":296857,"section":"4.5 LOG_WRITE (0x20) (E)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296867,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296881,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":296902,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -174754,7 +174754,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"named-only","row":297641,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":297663,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":297664,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e-for-sizes-i-for-fields","grade":"named-only","row":297665,"section":"3.3 The event record (0x05, 0x06, 0x07) (E for sizes, I for fields)","state":"To do"}
+{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":297665,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":297666,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":297667,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":297668,"section":"","state":"To do"}
@@ -175419,7 +175419,7 @@
 {"doc":"software/kernel/interrupts.md#ip35-differences","grade":"named-only","row":298352,"section":"IP35 differences","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#engineering-inference","grade":"named-only","row":298353,"section":"Engineering inference","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":298354,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":298355,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":298355,"section":"Sources","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":298356,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":298357,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":298358,"section":"","state":"To do"}
@@ -179879,7 +179879,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303939,"section":"","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":303940,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303941,"section":"","state":"To do"}
-{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":303942,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":303942,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime_dma.o.md#readings-6522usrcpusysgenip32bootcrimeacrime_dmao","grade":"named-only","row":303943,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime_dma.o)`","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":303944,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":303945,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
@@ -185051,7 +185051,7 @@
 {"doc":"software/userland/miniroot-and-network-install.md#1-order-of-events-in-the-miniroot","grade":"named-only","row":313450,"section":"1. Order of events in the miniroot","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#start-up","grade":"named-only","row":313451,"section":"Start-up","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcmmscd","grade":"named-only","row":313470,"section":"`6.5.30/usr/etc/mmscd`","state":"To do"}
-{"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":313478,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":313478,"section":"Sources","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#quickstart-and-library-versioning","grade":"named-only","row":313480,"section":"Quickstart and library versioning","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":313482,"section":"How a program is started","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":313483,"section":"How a program is started","state":"To do"}
@@ -185299,7 +185299,7 @@
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":323730,"section":"QLogic SCSI controller","state":"To do"}
 {"doc":"software/kernel/ip35-graphics-eeprom-label.md#q3-board-area-to-_nic-text-e","grade":"named-only","row":323743,"section":"Q3. Board area to `_nic` text (E)","state":"To do"}
 {"doc":"software/kernel/input-path.md#the-stock-wacom-module-and-the-attach-sequence","grade":"named-only","row":323746,"section":"The stock Wacom module and the attach sequence","state":"To do"}
-{"doc":"software/kernel/network-dataplane-and-vfs.md#16-streams-versus-bsd-network-drivers","grade":"named-only","row":323757,"section":"1.6 STREAMS versus BSD network drivers","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#45-log_write-0x20-e","grade":"named-only","row":323757,"section":"4.5 LOG_WRITE (0x20) (E)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#why-the-open-fails-when-videod-is-not-serving","grade":"named-only","row":323759,"section":"Why the open fails when `videod` is not serving","state":"To do"}
 {"doc":"software/kernel/hollywood-dsp-driver.md#ioctl-requests","grade":"located","row":323764,"section":"ioctl requests","state":"Partial"}
 {"doc":"software/kernel/checkpoint-restart.md#the-on-disk-format-and-the-user-tools","grade":"named-only","row":323768,"section":"The on-disk format and the user tools","state":"To do"}
@@ -187146,7 +187146,7 @@
 {"doc":"software/userland/miniroot-and-network-install.md#1-order-of-events-in-the-miniroot","grade":"named-only","row":350644,"section":"1. Order of events in the miniroot","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#start-up","grade":"named-only","row":350649,"section":"Start-up","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#pci-bridge-error-reporting","grade":"named-only","row":350652,"section":"PCI bridge error reporting","state":"To do"}
-{"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":350662,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":350662,"section":"Sources","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#quickstart-and-library-versioning","grade":"named-only","row":350664,"section":"Quickstart and library versioning","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":350680,"section":"How a program is started","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":350681,"section":"How a program is started","state":"To do"}
@@ -188096,6 +188096,7 @@
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":357481,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":357483,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":357484,"section":"1. Calling convention (E)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":357485,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":357486,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":357489,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":357490,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
@@ -188108,8 +188109,8 @@
 {"doc":"","grade":"named-only","row":357500,"section":"","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#dm2-xt-digvid-kernel-driver-the-ioctl-contract","grade":"named-only","row":357503,"section":"DM2 (XT-DIGVID) kernel driver: the ioctl contract","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":357504,"section":"Sources","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e-for-sizes-i-for-fields","grade":"named-only","row":357505,"section":"3.3 The event record (0x05, 0x06, 0x07) (E for sizes, I for fields)","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e-for-sizes-i-for-fields","grade":"named-only","row":357506,"section":"3.3 The event record (0x05, 0x06, 0x07) (E for sizes, I for fields)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e","grade":"named-only","row":357505,"section":"3.3 The event record (0x05, 0x06, 0x07) (E)","state":"To do"}
+{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":357506,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":357507,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":357508,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":357511,"section":"1. Calling convention (E)","state":"To do"}
@@ -188119,6 +188120,7 @@
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":357536,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":357538,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":357539,"section":"1. Calling convention (E)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":357540,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":357541,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":357544,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":357545,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
@@ -188131,8 +188133,8 @@
 {"doc":"","grade":"named-only","row":357554,"section":"","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#dm2-xt-digvid-kernel-driver-the-ioctl-contract","grade":"named-only","row":357557,"section":"DM2 (XT-DIGVID) kernel driver: the ioctl contract","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":357558,"section":"Sources","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e-for-sizes-i-for-fields","grade":"named-only","row":357559,"section":"3.3 The event record (0x05, 0x06, 0x07) (E for sizes, I for fields)","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e-for-sizes-i-for-fields","grade":"named-only","row":357560,"section":"3.3 The event record (0x05, 0x06, 0x07) (E for sizes, I for fields)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e","grade":"named-only","row":357559,"section":"3.3 The event record (0x05, 0x06, 0x07) (E)","state":"To do"}
+{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":357560,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":357561,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":357562,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":357565,"section":"1. Calling convention (E)","state":"To do"}
@@ -188142,6 +188144,7 @@
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":357590,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":357592,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":357593,"section":"1. Calling convention (E)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":357594,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":357595,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":357598,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":357599,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
@@ -188154,8 +188157,8 @@
 {"doc":"","grade":"named-only","row":357608,"section":"","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#dm2-xt-digvid-kernel-driver-the-ioctl-contract","grade":"named-only","row":357611,"section":"DM2 (XT-DIGVID) kernel driver: the ioctl contract","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":357612,"section":"Sources","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e-for-sizes-i-for-fields","grade":"named-only","row":357613,"section":"3.3 The event record (0x05, 0x06, 0x07) (E for sizes, I for fields)","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e-for-sizes-i-for-fields","grade":"named-only","row":357614,"section":"3.3 The event record (0x05, 0x06, 0x07) (E for sizes, I for fields)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#33-the-event-record-0x05-0x06-0x07-e","grade":"named-only","row":357613,"section":"3.3 The event record (0x05, 0x06, 0x07) (E)","state":"To do"}
+{"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":357614,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-kernel-driver-xtdigvido","grade":"named-only","row":357615,"section":"DM2 kernel driver (`xtdigvid.o`)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":357616,"section":"1. Calling convention (E)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":357619,"section":"1. Calling convention (E)","state":"To do"}
@@ -188241,7 +188244,7 @@
 {"doc":"software/video/dm2-ioctl.md#31-read-and-write-word-0x01-0x02-e","grade":"named-only","row":358202,"section":"3.1 Read and write word (0x01, 0x02) (E)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#6-cross-check-against-libdigvidso","grade":"named-only","row":358204,"section":"6. Cross-check against `libdigvid.so`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#42-reset-0x0b-e-names-i","grade":"named-only","row":358206,"section":"4.2 RESET (0x0b) (E, names I)","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#32-raster-parameters-0x04-e-for-offsets-and-names-i-for-the-unnamed-fields","grade":"named-only","row":358208,"section":"3.2 Raster parameters (0x04) (E for offsets and names, I for the unnamed fields)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#32-raster-parameters-0x04-e","grade":"named-only","row":358208,"section":"3.2 Raster parameters (0x04) (E)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":358210,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#6-cross-check-against-libdigvidso","grade":"named-only","row":358216,"section":"6. Cross-check against `libdigvid.so`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#44-set_xferpid_info-0x16-and-get_xferpid_info-0x17-e-for-the-table-i-for-the-purpose","grade":"named-only","row":358218,"section":"4.4 SET_XFERPID_INFO (0x16) and GET_XFERPID_INFO (0x17) (E for the table, I for the purpose)","state":"To do"}
@@ -188262,8 +188265,6 @@
 {"doc":"software/video/dmedia-video-drivers.md#dm2-user-side","grade":"named-only","row":358267,"section":"DM2 user side","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#2-command-table","grade":"named-only","row":358270,"section":"2. Command table","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#6-cross-check-against-libdigvidso","grade":"named-only","row":358271,"section":"6. Cross-check against `libdigvid.so`","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#6-cross-check-against-libdigvidso","grade":"named-only","row":358278,"section":"6. Cross-check against `libdigvid.so`","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#8-unknowns-and-what-would-settle-each","grade":"named-only","row":358279,"section":"8. Unknowns, and what would settle each","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-user-side","grade":"named-only","row":358284,"section":"DM2 user side","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-user-side","grade":"named-only","row":358290,"section":"DM2 user side","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#31-read-and-write-word-0x01-0x02-e","grade":"named-only","row":358302,"section":"3.1 Read and write word (0x01, 0x02) (E)","state":"To do"}
@@ -188274,7 +188275,7 @@
 {"doc":"software/video/dm2-ioctl.md#31-read-and-write-word-0x01-0x02-e","grade":"named-only","row":358327,"section":"3.1 Read and write word (0x01, 0x02) (E)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#6-cross-check-against-libdigvidso","grade":"named-only","row":358329,"section":"6. Cross-check against `libdigvid.so`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#42-reset-0x0b-e-names-i","grade":"named-only","row":358331,"section":"4.2 RESET (0x0b) (E, names I)","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#32-raster-parameters-0x04-e-for-offsets-and-names-i-for-the-unnamed-fields","grade":"named-only","row":358333,"section":"3.2 Raster parameters (0x04) (E for offsets and names, I for the unnamed fields)","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#32-raster-parameters-0x04-e","grade":"named-only","row":358333,"section":"3.2 Raster parameters (0x04) (E)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here","grade":"named-only","row":358335,"section":"4.1 START_DMA (0x03) (E for the wrapper, body not read here)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#6-cross-check-against-libdigvidso","grade":"named-only","row":358341,"section":"6. Cross-check against `libdigvid.so`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#44-set_xferpid_info-0x16-and-get_xferpid_info-0x17-e-for-the-table-i-for-the-purpose","grade":"named-only","row":358343,"section":"4.4 SET_XFERPID_INFO (0x16) and GET_XFERPID_INFO (0x17) (E for the table, I for the purpose)","state":"To do"}
@@ -188295,21 +188296,17 @@
 {"doc":"software/video/dmedia-video-drivers.md#dm2-user-side","grade":"named-only","row":358392,"section":"DM2 user side","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#2-command-table","grade":"named-only","row":358394,"section":"2. Command table","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#6-cross-check-against-libdigvidso","grade":"named-only","row":358395,"section":"6. Cross-check against `libdigvid.so`","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#6-cross-check-against-libdigvidso","grade":"named-only","row":358402,"section":"6. Cross-check against `libdigvid.so`","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#8-unknowns-and-what-would-settle-each","grade":"named-only","row":358403,"section":"8. Unknowns, and what would settle each","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-user-side","grade":"named-only","row":358408,"section":"DM2 user side","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-user-side","grade":"named-only","row":358414,"section":"DM2 user side","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#31-read-and-write-word-0x01-0x02-e","grade":"named-only","row":358426,"section":"3.1 Read and write word (0x01, 0x02) (E)","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#31-read-and-write-word-0x01-0x02-e","grade":"named-only","row":358427,"section":"3.1 Read and write word (0x01, 0x02) (E)","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-user-side","grade":"named-only","row":358429,"section":"DM2 user side","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-user-side","grade":"named-only","row":358436,"section":"DM2 user side","state":"To do"}
-{"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":358439,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
+{"doc":"software/video/dm2-ioctl.md#sources","grade":"named-only","row":358439,"section":"Sources","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#6-cross-check-against-libdigvidso","grade":"named-only","row":358440,"section":"6. Cross-check against `libdigvid.so`","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-user-side","grade":"named-only","row":358441,"section":"DM2 user side","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-user-side","grade":"named-only","row":358442,"section":"DM2 user side","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-user-side","grade":"named-only","row":358444,"section":"DM2 user side","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#6-cross-check-against-libdigvidso","grade":"named-only","row":358446,"section":"6. Cross-check against `libdigvid.so`","state":"To do"}
-{"doc":"software/video/dm2-ioctl.md#8-unknowns-and-what-would-settle-each","grade":"named-only","row":358448,"section":"8. Unknowns, and what would settle each","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#dm2-user-side","grade":"named-only","row":358452,"section":"DM2 user side","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":358464,"section":"How a program is started","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#hooks-on-the-system-call-path","grade":"named-only","row":358465,"section":"Hooks on the system call path","state":"To do"}

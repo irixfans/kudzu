@@ -5,8 +5,10 @@ Status: **draft, not independently reviewed.** Part of the DM2 scoping datasheet
 software overview is [dmedia-video-drivers.md](dmedia-video-drivers.md). This page maps every command number that
 `xtdigvid_ioctl` accepts to its argument block, its effect on the board and its return codes, and cross-checks each command against the call sites in
 `libdigvid.so`. Labels follow [AGENTS.md](../../AGENTS.md): established, inferred, unknown. Codes on this page: **E** established, **I** inferred, **U** unknown.
-Names in the "Name" column come from strings in the objects where one is given and are otherwise my own labels. Field names and offsets are my own.
-The Ghidra export was used only to find the function boundaries; every fact below was read from `objdump -d` output.
+Names in the "Name" column come from strings in the objects where one is given and are otherwise my own labels. Block field names are the members of the request union recorded in the debug information of the debug media library (tag D);
+offsets were checked against the kernel's reads. The Ghidra export was used only to find the function boundaries; code facts were read from `objdump -d` output.
+
+Also known as: the DMediaPro DM2 (and DM3) ioctl interface, XT-DIGVID, the `xtdigvid` driver, the XTHD ioctls behind the `libdigvid.so` (`xhd*`) calls.
 
 ## Sources
 
@@ -16,6 +18,7 @@ The Ghidra export was used only to find the function boundaries; every fact belo
 | K27 | `usr/cpu/sysgen/IP27boot/xtdigvid.o` | `138ab5488ed6263b14582c61cf324a79929459ba62f29f92113fed36630f38ae` |
 | K35 | `usr/cpu/sysgen/IP35boot/xtdigvid.o` | `64c024a59b6b1dd7962af6d7857e83ff93ef29e498816b91c524a4d00fab1976` |
 | L | `usr/lib32/mlmodule/libdigvid.so` (n32, dynsym only) | `aacf8d4a64dcd34b523c4b2b7bc66153104b710171d42f7e65a588bcb95bc2ca` |
+| D | `usr/lib32/mlmodule/debug/libdigvid.so` (DWARF) | `a6bcd5d2da2531c9191c5bec8e4c76bea8816d42f109ba4841b46fe6524fbc24` |
 
 K addresses are `.text` offsets in the relocatable object. L addresses are virtual addresses. `xtdigvid_ioctl` is K30 0xac88 (23,240 bytes, 0x5ac8),
 K27 0xb174 and K35 0xab80 (23,316 bytes, 0x5b14). `xtdigvid_eval_ioctl` (the second-level dispatcher, 448 bytes) is K30 0x10750, K27 0x10c3c, K35 0x10694.
@@ -27,8 +30,9 @@ The jump table is in `.rodata` of each object: K30 0x1a38, K27 0x1ca8, K35 0x19f
   (K30 0xac88 to 0xacc4: `s2 = a0`, `s3 = a1`, `a2` spilled to `896(sp)`, `s6 = a5`). The vertex goes through `hwgraph_fastinfo_get`, which yields a 16-byte info record: type word at +0, pointer at +8.
 - **Return and `rvalp`.** On most error paths the handler stores the errno at `*rvalp` and also returns it. The success path returns 0 and leaves `*rvalp` untouched (K30 0xad10 and 0xaf3c). Three paths return -1 without touching `*rvalp`
   (a failed `xtdigvid_init_xg` or `xtdigvid_invalidate_mapram` or `xtdigvid_init_gif`, all in the reset command). A library caller therefore sees errno 11, 12, 14, 16, 19 or 22 through `oserror()`, or an unspecific -1.
-- **The vertex type.** Type 2 is the board node (created by `xtdigvid_attach`, K30 0x524, with the info pointer set to the board). Type 1 is refused with errno 22 (K30 0xad04 to 0xad10). Type 3 is accepted like type 2 (K30 0xacf8). Any other value hits an assertion
-  ("bad xthd vertex type", `../src/hd_ioctl.c` line 153) and then continues. `xtdigvid_open` treats type 1 as the pipe (it takes the pipe's open semaphore with `cpsema`, which is the "pipe already opened" check), so **I**: type 1 is the pipe node and **ioctls go to the board node, not the pipe nodes**. The library agrees: it opens two descriptors per path, the board node (`open` of the path string at path +8, kept at path +1056) for every ioctl and the mmap, and a second node named `<dir>p<N>` (format `%sp%d`, kept at path +1788) that it only `select`s on (L 0x4096f0 to 0x4097e0, 0x40cf0..0x40d034). Who creates a type-3 vertex is **U**; settled by listing `xtdigvid_vertex_create` call sites in K30 and the node list of a running board.
+- **The vertex type.** Type 2 is the board node (created by `xtdigvid_attach`, K30 0x524, with the info pointer set to the board). Type 1 is refused with errno 22 (K30 0xad04 to 0xad10). Type 3 is accepted like type 2 (K30 0xacf8), but no code creates one (**E**): the object sets vertex information in two places only, `xtdigvid_vertex_create`, called once by attach with type 2, and the pipe-node setup in `xtdigvid_init_board`,
+which gives `pipe0` and `pipe1` type 1 with the pipe record (K30 0x19d4 to 0x1980; the same two call sites in K27 and K35). Any other value hits an assertion
+  ("bad xthd vertex type", `../src/hd_ioctl.c` line 153) and then continues. `xtdigvid_open` treats type 1 as the pipe (it takes the pipe's open semaphore with `cpsema`, which is the "pipe already opened" check), so type 1 is the pipe node and **ioctls go to the board node, not the pipe nodes** (**E**, from the type the pipe setup stores). The library agrees: it opens two descriptors per path, the board node (`open` of the path string at path +8, kept at path +1056) for every ioctl and the mmap, and a second node named `<dir>p<N>` (format `%sp%d`, kept at path +1788) that it only `select`s on (L 0x4096f0 to 0x4097e0, 0x40cf0..0x40d034).
   A null info pointer logs "null info pointer", returns errno 19 (ENODEV).
 - **The `'mhwg'` command.** If `cmd == 0x6d687767` the copy-in is skipped and the static routine at K30 text 0xa4c8 (the one that prints "ioconfig()" and "exit ioconfig()") runs; its value is returned and stored at `*rvalp`.
   It is not a `hdv` command. It names the unit: `device_controller_num_get` into board +32, then builds hardware-graph links named `<unit>p<pipe>` to `../pipe0` and `../pipe1` and the `irix_unit` attribute. Returns 22 for an invalid unit number ("unit number %d from ioconfig is invalid"),
@@ -53,36 +57,36 @@ The jump table is in `.rodata` of each object: K30 0x1a38, K27 0x1ca8, K35 0x19f
 |---|---|---|---|---|
 | 0x01 | DIAG_READ_WORD (L string `XTHD_IOCTL_DIAG_READ_WORD`) | +8 u64 byte offset in; +16 u32 value, out | `lw` of window +offset, aligned, below 0xc00000 | 0; 12 if offset >= 0xc00000; 22 if not a multiple of 4 |
 | 0x02 | DIAG_WRITE_WORD (L `XTHD_IOCTL_DIAG_WRITE_WORD`) | +8 u64 offset; +16 u32 value | `sw` of value to window +offset, then `sync` | as 0x01 |
-| 0x03 | START_DMA (K "start dma") | +8 u64 FIFO handle, must be nonzero; +24 u32 pipe; +32 u64 and +40 u64 and other words passed through to `xtdigvid_dma` | Sets the pipe's in-call word (pipe record +2088 = 1), calls `xtdigvid_dma(pipe record, block+8)`, clears it. **Blocks until the stream ends.** | the value returned by `xtdigvid_dma` (section 4.1) |
-| 0x04 | RASTER_PARAMS (L `XTHD_IOCTL_RASTER_PARAMS`) | +8 u32 pipe; +12 u32 field_size; +16 u16 interleaved; +18 u16 (unnamed); +20 u16 line_order; +22 u16 line_length; +24 u16 field_length1; +26 u16 field_length2; +28 u16 (unnamed); +30 u16 progressive; +32 u16 msc_incr; +34 u16 (unnamed) | Copies 28 bytes from +8 into the pipe record and calls `xtdigvid_configure_raster(pipe record)`, which validates them and turns them into start-address and control words | 0; 22 if pipe >= 2; otherwise the status of `xtdigvid_configure_raster` (U which codes) |
-| 0x05 | GET_EVENT (L "ioctl GET_EVENT") | +8 u32 pipe; +16 .. +167 the 152-byte event record, out | Pops one record from the pipe's 256-entry event ring and clears its valid word | 0; 11 (EAGAIN) if the ring is empty; 22 |
+| 0x03 | START_DMA (K "start dma") | +8 u64 `fifoId`, nonzero; +16 u64 `poolId`; +24 u32 `pipe`; +28 u32 `xferSize`; +32 u64 `xferCount`; +40 u64 `initial_device_msc`; +48 u16 `is_DMRB`; +50 u16 `isTriggered`; +56 `vidinfo` (88 bytes); +144 u32 `output_repeat_buffers` | Sets the pipe's in-call word (pipe record +2088 = 1), calls `xtdigvid_dma(pipe record, block+8)`, clears it. The callee reads only `fifoId`, `pipe`, `xferCount`, `initial_device_msc` and `output_repeat_buffers`. **Blocks until the stream ends.** | the value returned by `xtdigvid_dma` (section 4.1) |
+| 0x04 | RASTER_PARAMS (L `XTHD_IOCTL_RASTER_PARAMS`) | +8 u32 `pipe`; +12 u32 `field_size`; +16 u16 `interleaved`; +18 `ffmode`; +20 `line_order`; +22 `line_length` (32-bit words); +24 `field_length1`; +26 `field_length2`; +28 `interlace_mode`; +30 `progressive`; +32 `msc_increment`; +34 `videodominance` | Copies 28 bytes from +8 into the pipe record and calls `xtdigvid_configure_raster(pipe record)`, which validates them and writes start addresses and control words | 0; 22 if pipe >= 2 or a check fails (section 3.2) |
+| 0x05 | GET_EVENT (L "ioctl GET_EVENT") | +8 u32 pipe; +16 .. +167 the 152-byte event, out (section 3.3) | Pops one record from the pipe's 256-entry event ring and clears its type word | 0; 11 (EAGAIN) if the ring is empty; 22 |
 | 0x06 | SET_EVENT_MASK (K "set event mask", L `XTHD_IOCTL_SET_EVENT_MASK`) | +8 u32 pipe; +12 u32 mask | Stores the mask at pipe record +2896 (the interrupt code ANDs it with each posted event) and copies mask bit 8 into bit 16 of the DMA control shadow at pipe record +2568. No register write | 0; 22 |
 | 0x07 | FLUSH_EVENTS (L `FLUSH_EVENTS`) | +8 u32 pipe | Under the pipe's event lock, zeroes the 0x9800-byte ring and both ring indexes | 0; 22 |
-| 0x08 | (no name; unused by L) | +8 u32 value, out | Returns the constant 113 (0x71) | 0 |
+| 0x08 | `get_sw_vers` (unused by L) | +8 u32 `version`, out | Returns the constant 113 (0x71), the driver version (**I**: read as 1.1.3) | 0 |
 | 0x09 | SET_DM_INDEX (K "set_dm_index", L `XTHD_IOCTL_SET_DM_INDEX`) | +8 u32 new dm_index | Finds the inventory entry (class 12, type 14, controller = board +32) and rewrites its unit field with `replace_in_inventory`; sets the hardware-graph attribute `dm_index` on the device vertex to the decimal string | 0; 22 if board +32 is -1 or no entry; 12 if `kern_malloc` fails |
 | 0x0a | GET_UNITS (K "get_units") | +8 u32 controller number out; +12 u32 inventory unit (dm_index) out | Returns the board's controller number (board +32) and the unit field of its inventory entry (`find_inventory(0, 12, 14, controller, -1, -1)`) | 0; 22 if board +32 is -1 or no entry |
 | 0x0b | RESET (K "ioctl_reset") | +8 u32 flags (section 4.2) | Per flags: clears pipe state, resets the XG widget and its map RAM, re-initialises the GIF | 0; -1 if XG init, map RAM invalidate or GIF init fails |
-| 0x0c | SDMA_CONTROL (K "gif_sdma_control pipe %d: %s") | +8 u32 pipe; +12 u32 on/off | Sets or clears bit 15 (0x8000) of the pipe's DMA control shadow and writes the whole shadow to the pipe's DMA control word, window +0x800014 (pipe 0) or +0x80003c (pipe 1) | 0; 22 |
+| 0x0c | SDMA_CONTROL (K "gif_sdma_control pipe %d: %s") | +8 u32 `pipe`; +12 int `mode` | Sets or clears bit 15 (0x8000) of the pipe's DMA control shadow and writes the whole shadow to the pipe's DMA control word, window +0x800014 (pipe 0) or +0x80003c (pipe 1) | 0; 22 |
 | 0x0d | none | | default arm | 22 |
-| 0x0e | GIF_BYTE_WRITE (eval) | +8 u8 byte | Eight rounds of three stores of `byte | 0x200` then three of `byte | 0x300` to window +0x120000, each followed by `sync`. No read. Not used by L (fpga-load.md (chips repository, `devices/dm2/fpga-load.md`) section 6 has the same reading) | 0 |
+| 0x0e | `gif_config_byte` (eval) | +8 u8 byte | Eight rounds of three stores of `byte \| 0x200` then three of `byte \| 0x300` to window +0x120000, each followed by `sync`. No read. Not used by L or by the shipped programs (section 6) | 0 |
 | 0x0f | GET_NIC (L `XTDIGVID_IOCTL_GET_NIC`) | +8 u64 user buffer pointer; +16 u64 buffer size in, bytes copied out | Copies the board's NIC text (`nic_vertex_info_get` on the widget vertex; the string "NOT AVAILABLE" if none) to the user buffer, `min(size, strlen+1)` bytes | 0; 14 if the buffer copy fails |
 | 0x10 | none | | default arm | 22 |
 | 0x11 | none | | default arm | 22 |
-| 0x12 | SET_MCS_INFO (L `SET_MCS_INFO`) | +8 u32 pipe; +12 u16; +14 u16; +16 u32; +20 u32 | Stores the 12 bytes at +12 at pipe record +2664 (board +2744 + pipe*0xa368). **I:** a record of which packer or unpacker image is loaded for that pipe; the library reads it back with 0x13, compares two words with its own path fields and loads `packer_%s.xla` or `unpacker_%s.xla` when they differ (L 0x40a3f8 to 0x40a590) | 0; 22 |
+| 0x12 | SET_MCS_INFO (L `SET_MCS_INFO`) | +8 u32 `pipe`; +12 u16 `hdoc_vif_mcs`; +14 u16 `xcc_mcs`; +16 int `packing`; +20 int `sampling` | Stores the 12 bytes at +12 at pipe record +2664 (board +2744 + pipe*0xa368). No other code in K30 reads them (**I**, from a scan of the displacements): the record is the library's note of which images are loaded, which it compares before loading `packer_%s.xla` or `unpacker_%s.xla` again (L 0x40a3f8 to 0x40a590) | 0; 22 |
 | 0x13 | GET_MCS_INFO (L `GET_MCS_INFO`) | as 0x12, out | Returns that record | 0; 22 |
 | 0x14 | VBOB_WRITE (K "vbob_cmd") | +8 u32 pipe; +12 .. +35 the 24-byte message | Locks the pipe's clink-ack lock, writes twelve halfwords to window +0x803804 + 8k, rings window +0x8038ec, sleeps for the acknowledge (section 4.3) | 0; 11 if the lock is taken or the acknowledge times out; 22 |
 | 0x15 | none | | default arm | 22 |
-| 0x16 | SET_XFERPID_INFO (L `SET_XFERPID_INFO`) | +8 u32 pipe (1 selects pipe 1, anything else pipe 0); +12 u32 slot (1 or 0); +16, +20 u32 pid for pipe 1 slots 1 and 0; +24, +28 u32 pid for pipe 0 slots 1 and 0 | Claims or releases one of four pid words (section 4.4) | 0; 16 (EBUSY) if a claim collides |
+| 0x16 | SET_XFERPID_INFO (L `SET_XFERPID_INFO`) | +8 u32 `pipe` (1 selects pipe 1, anything else pipe 0); +12 u32 `xfer_format` (1 standard definition, 0 high definition); +16 `sdInput` pid; +20 `hdInput`; +24 `sdOutput`; +28 `hdOutput` | Claims or releases one of four pid words (section 4.4) | 0; 16 (EBUSY) if a claim collides |
 | 0x17 | GET_XFERPID_INFO (mine; L `xhdIsPathBusy`, `xhdIsPipeBusy`) | +8 .. +20 four u32 pids, out | Under the pid-table semaphore, returns board +0x14750 .. +0x1475c | 0 |
-| 0x18 | GET_JACK_CONTROLS (L `getJackControls`) | +8 u32 jack index 0..3; +16 .. +71 56-byte block, out | Reads jack block `jack` (board +0x14778 + 56*jack) under the jack semaphore | 0; 22 if jack >= 4 |
-| 0x19 | SET_JACK_CONTROLS (L `SET_JACK_CONTROLS`) | +8 u32 jack; +16 .. +71 56-byte block | Writes that jack block; no register access | 0; 22 |
-| 0x1a | SET_RESYNC_VALUE (L `SET_RESYNC_VALUE`) | +8 u32 low word; +12 u32 high word | Stores both at board +0x14760, +0x14764 | 0 |
+| 0x18 | GET_JACK_CONTROLS (L `getJackControls`) | +8 u32 jack (0 SD input, 1 HD input, 2 SD output, 3 HD output); +16 .. +71 56-byte control block, out (section 3.4) | Reads jack block `jack` (board +0x14778 + 56*jack) under the jack semaphore | 0; 22 if jack >= 4 |
+| 0x19 | SET_JACK_CONTROLS (L `SET_JACK_CONTROLS`) | +8 u32 jack; +16 .. +71 56-byte control block | Writes that jack block; no register access | 0; 22 |
+| 0x1a | SET_RESYNC_VALUE (L `SET_RESYNC_VALUE`) | +8 u32 `h_phase`; +12 u32 `v_phase` | Stores both at board +0x14760, +0x14764 | 0 |
 | 0x1b | GET_RESYNC_VALUE (L `GET_RESYNC_VALUE`) | +8, +12 out | Returns those two words | 0 |
-| 0x1c | SET_VIDEO_TIMING (L "can't ioctl SET_VIDEO_TIMING" after its `xhdInit` calls) | +8 u32 pipe; +12 u32 value | Stores the value at pipe record +2580 (board +2660 + pipe*0xa368). No register write | 0; 22 |
+| 0x1c | SET_VIDEO_TIMING (L "can't ioctl SET_VIDEO_TIMING" after its `xhdInit` calls) | +8 u32 `pipe`; +12 int `timing` | Stores the value at pipe record +2580 (board +2660 + pipe*0xa368). No register write; only 0x1d reads it back | 0; 22 |
 | 0x1d | GET_VIDEO_TIMING (mine) | +8 u32 pipe; +12 u32 value, out | Returns that word | 0; 22 |
-| 0x1e | SET_CUSTOM_FORMAT_DEFS (L string) | +8 u32 pipe; +12 .. +23 12 bytes | Stores 12 bytes at pipe record +2584 (board +2664 + pipe*0xa368) | 0; 22 |
-| 0x1f | GET_CUSTOM_FORMAT_DEFS (L string) | as 0x1e, out | Returns those 12 bytes at +12 | 0; 22 |
-| 0x20 | LOG_WRITE (mine; L `xhdCreateDriverLog`) | +8 u32 pipe label; +12 u32 type 1, 2 or 3; +16 u32 number; +20 u32 length; +24 u32 user pointer | Adds an entry to the driver's event log (section 4.5) | 0; 22 on an unknown type (U which of the paths returns it) |
+| 0x1e | SET_CUSTOM_FORMAT_DEFS (L string) | +8 u32 `pipe`; +12 .. +59 twelve int32 `values` | Stores the first 12 bytes (three values) at pipe record +2584 (board +2664 + pipe*0xa368); the other nine are dropped (section 6) | 0; 22 |
+| 0x1f | GET_CUSTOM_FORMAT_DEFS (L string) | as 0x1e, out | Returns those three values at +12; +24 .. +59 come back as the caller sent them | 0; 22 |
+| 0x20 | LOG_WRITE (`driver_log`; L `xhdCreateDriverLog`) | +8 u32 `pipe`; +12 int `log_what` 1, 2 or 3; +16 int `log_value`; +20 int `log_string_len`; +24 `log_string_addr` | Adds an entry to the driver's event log, then falls into the default arm (section 4.5) | **always 22** (**E**) |
 | outside 1 to 32 | | | default arm | 22 |
 
 Pipe record offsets above are from the start of the record at board +0x50 + pipe*0xa368. The code addresses most of them as board +N + pipe*0xa368 with N 80 larger; both forms are given where they matter.
@@ -91,25 +95,44 @@ Pipe record offsets above are from the start of the record at board +0x50 + pipe
 
 ### 3.1 Read and write word (0x01, 0x02) (E)
 
-K30 0xaf44 (read) and K30 `xtdigvid_eval_ioctl` 0x1081c to 0x10868 (write). The offset is a 64-bit big-endian value at +8. Offsets of 0xc00000 or more return errno 12 (not 22), a misaligned offset returns 22.
+K30 0xaf44 (read) and K30 `xtdigvid_eval_ioctl` 0x1081c to 0x10868 (write). The offset is a 64-bit big-endian value at +8 (`addr`), the data word `val` at +16. Offsets of 0xc00000 or more return errno 12 (not 22), a misaligned offset returns 22.
 The window is the 16 MiB mapping at board +24, so offsets 0xc00000 to 0xffffff are the part of the window the ioctl refuses. L `read_word` (0x4163e0) and `write_word` (0x416470) are the only callers' primitives;
 `xhdReadWord`, `xhdDebugReadWord`, `xhdWriteWord`, `xhdDebugWriteWord` and `xhdSendPIO` build on them. `xhdSendPIO` (L 0x4087e0) calls 0x02 thirteen times.
 
-### 3.2 Raster parameters (0x04) (E for offsets and names, I for the unnamed fields)
+### 3.2 Raster parameters (0x04) (E)
 
 K30 `xtdigvid_eval_ioctl` 0x10848 to 0x108f8. The 28 bytes at block +8 are copied to pipe record +2632 (board +2712 + pipe*0xa368), so block +8 is also the pipe index stored in the record.
-The field names are the ones the driver's own debug dump prints (`raster_params: interleaved %d, line_order %d, line_length %d`, `field_length1 %d, field_length2 %d, field_size %d`, `progressive %d, msc_incr %d`; K30 0x3e3b4 to 0x3e4a8);
-the dump's board-relative offsets 2716, 2720, 2724, 2726, 2728, 2730, 2734 and 2736 are block +12, +16, +20, +22, +24, +26, +30 and +32. `xtdigvid_configure_raster` (K30 0x72cc, 0x2d28 bytes) also reads the halfwords at block +18, +28 and +34, which the dump never prints.
-The library's builder (L `xhdCommitPathControls`, 0x40b9d8 to 0x40bab8) fills the block from the path structure: +12 is a product of two path fields scaled by a float, +22 is `(bytes + 3) >> 2`, +20 is `field != 0`, and +24 and +26 are two path fields. The units of the validated values are the subject of the DMA part.
+`xtdigvid_configure_raster` (K30 0x72cc) returns 22 (EINVAL) when `line_length` is odd, when `progressive` is set and `interleaved` clear, when `line_length`, `field_length1` or `field_length2` is 4096 or more, or when a computed start address is 0x1000000 or more
+("start_addr1 out of range", "start_addr2 out of range"). Those are its only failures; success is 0. What it then computes and which registers it writes (start addresses, video control, DMA control bits 9, 10 and 12) is in the chips repository, `devices/dm2/pipes-timing.md`, "The raster block the kernel keeps".
+The library's builder (L `xhdCommitPathControls`, 0x40b9d8 to 0x40bab8) makes `field_size` image height times bytes per line and `line_length` `(bytes + 3) >> 2`.
 
-### 3.3 The event record (0x05, 0x06, 0x07) (E for sizes, I for fields)
+### 3.3 The event record (0x05, 0x06, 0x07) (E)
 
-The ring holds 256 entries of 152 bytes at pipe record +2904, a read index at +2888 and a write index at +2892, a spin lock at +2900 (K30 0xcfe0 to 0xd0d8, `xtdigvid_post_event` 0x10d50 to 0x10dac).
-An entry is valid when the word at entry +16 is nonzero; dequeue clears it and advances the read index modulo 256. The reply block is the 152 bytes from block +16 to +167, which fills the 168-byte block exactly.
-Entry +0 is a 64-bit value copied from pipe record +2712 (I: the last media stream counter), entry +8 a 64-bit nanosecond time from `ust_to_nano`, entry +16 the event code, the posting routine's second argument, an event bit that is ANDed with the mask in 0x06.
-The rest of the entry is event specific and written by `xtdigvid_post_event` (K30 0x10910, 0x3964 bytes), not read here (U; settled by reading that routine). `xtdigvid_poll` (K30 0x14274) reports readiness for the library's poll.
-The event names the driver prints are TRANSFER_ERROR(BUFFERS_ABORTED), CLINK_DATA_RCVD, VBOB_CLINK_ACK, SYNC_GAINED, SYNC_LOST, XFER_FAILED, SEQUENCE_LOST, TRANSFER_COMPLETE(ust/msc), STREAM_STOP and STREAM_START (K30 .rodata 0x1cd8 to 0x1ea8).
-The library's masks: open sets 0x200 (L 0x4099b8 to 0x4099cc) and a transfer sets 0xfffffeff, all but bit 8 (L 0x40c028 to 0x40c03c); the library's reader of events is the routine at L 0x40cec0 (no symbol), which `select`s on the pipe descriptor at path +1788 and issues 0x05 on the board descriptor at L 0x40d060 (**I** for the select, from the fd-set construction at L 0x40cffc to 0x40d02c).
+The ring holds 256 entries of 152 bytes at pipe record +2904, a read index at +2888, a write index at +2892 and a spin lock at +2900 (K30 0xcfe0 to 0xd0d8, `xtdigvid_post_event` 0x10910). An entry is valid when its type word is nonzero; dequeue clears it and advances the read index modulo 256.
+In the reply block: `msc` u64 at +16 (the field counter, pipe record +2712), `ust` u64 at +24 (nanoseconds), `type` u32 at +32, 128 bytes of data at +40.
+
+`xtdigvid_post_event` does nothing unless the pipe node is open and `type & mask` is nonzero (mask from 0x06, zeroed when the pipe node opens). If the ring is full it **zeroes the mask**, so no further events arrive until 0x06 sets it again, and prints "event overflow!" (K30 0x10d74 to 0x10d80, 0x1421c to 0x14268).
+
+| Type | Name (driver's log string) | Data at +40 | Posted by the driver |
+|---:|---|---|---|
+| 0x001 | STREAM_START | none | yes |
+| 0x002 | STREAM_STOP | none | yes |
+| 0x004 | XFER_FAILED | none | yes |
+| 0x008 | TRANSFER_COMPLETE(ust/msc) | u32 `dma_length` | yes |
+| 0x010 | SEQUENCE_LOST | none | no literal post found (**I**); the library posts its own |
+| 0x020 | TRANSFER_ERROR(BUFFERS_ABORTED) | none | yes: status-ring error or lost input |
+| 0x040 | SYNC_LOST | none | yes: field-interrupt watchdog |
+| 0x080 | SYNC_GAINED | none | no literal post found (**I**) |
+| 0x100 | (no string) field interrupt | u64 `ust` at +40, u64 `msc` at +48 | yes, only while DMA control bit 16 is set |
+| 0x200 | CLINK_DATA_RCVD | the 24-byte VBOB frame (128 bytes copied) | yes, on a CLINK receive flag |
+| 0x400 | VBOB_CLINK_ACK | none | no literal post found (**I**); the acknowledge wakes 0x14 directly |
+
+The interrupt conditions behind each are in the chips repository, `devices/dm2/interrupts-status.md`. The library's masks: open sets 0x200 (L 0x4099b8 to 0x4099cc) and a transfer sets 0xfffffeff (L 0x40c028 to 0x40c03c); its event reader is the routine at L 0x40cec0, which `select`s on the pipe descriptor and issues 0x05 on the board descriptor at L 0x40d060 (**I** for the `select`).
+
+### 3.4 The jack control block (0x18, 0x19) (E)
+
+Block +16 onward, 56 bytes of `int` unless said: `h_phase`, `v_phase`, `ee_mode`, `ee_modeBorrowA`, `ee_modeBorrowB`, `loopback`, `loopbackRouteA`, `loopbackRouteB`, `genlock_timing`, `genlock_source`, `genlock_source_updated`, `reinit_vbob`, then int64 `output_default` at block +64. The kernel stores and returns the block without looking inside.
+`xhdInit` writes all four jacks zeroed, except that the two output jacks (2, 3) get `genlock_timing` 2 and 10, `genlock_source` 3 and `output_default` 2 (L 0x4083e4 to 0x40853c).
 
 ## 4. Handlers that do more than store or load a word
 
@@ -117,7 +140,7 @@ The library's masks: open sets 0x200 (L 0x4099b8 to 0x4099cc) and a transfer set
 
 K30 0xd0dc to 0xd650. After the pipe check the handler logs "in/out: start dma", sets pipe record +2088 to 1, calls `xtdigvid_dma` (K30 0x15878, 97,484 bytes) with the pipe record and `block + 8`, clears +2088, logs "end dma" and returns the callee's value.
 `xtdigvid_dma` reads from its second argument: +0 a 64-bit FIFO value (zero is refused: "dma missing fifo argument", errno 22), +16 a word (block +24, the pipe), +24 and +32 64-bit values (block +32 and +40), the last stored at pipe record +2720 and +2752.
-The values the callee can return, collected from its error exits (K30 0x15e8c, 0x18790, 0x1c5a8, 0x21c44, 0x26b34, 0x2c140): 4 (EINTR, interrupted semaphore wait), 5 (EIO), 7 (E2BIG, "too-large transfer size"), 12 (ENOMEM), 16 (EBUSY), 22. That the list is complete is **I**; the assignment of each is for the DMA part.
+The callee's own exits (K30 0x15e8c, 0x18790, 0x1c5a8, 0x21c44, 0x26b34, 0x2c140) return 4 (EINTR, interrupted semaphore wait), 5 (EIO), 7 (E2BIG, "too-large transfer size"), 12 (ENOMEM), 16 (EBUSY) and 22. It also passes through whatever `dms_fifo_attach` or `userdma` fails with, so the set is open (chips repository, `devices/dm2/dma.md`, "Error handling").
 The library issues 0x03 from L `xhdDoTransfer` (0x40bf00): +8 the first word of the fifo structure it keeps at path +1784, +16 -1, +24 the pipe, +28 a path word, +40 100 or 101. **The call blocks for the whole stream**, so the library runs it from a thread.
 
 ### 4.2 RESET (0x0b) (E, names I)
@@ -145,22 +168,22 @@ K30 0xb464 to 0xb528 and 0xe6e0 to 0xe730, 0xfe44. The handler holds the semapho
 
 | Word | Address | Selected by |
 |---|---|---|
-| A | board +0x14750 | pipe 1 (+8 == 1), +12 == 1, value block +16 |
-| B | board +0x14754 | pipe 1, +12 == 0, value block +20 |
-| C | board +0x14758 | any other +8, +12 == 1, value block +24 |
-| D | board +0x1475c | any other +8, +12 == 0, value block +28 |
+| A (`sdInput`) | board +0x14750 | pipe 1 (+8 == 1), +12 == 1, value block +16 |
+| B (`hdInput`) | board +0x14754 | pipe 1, +12 == 0, value block +20 |
+| C (`sdOutput`) | board +0x14758 | any other +8, +12 == 1, value block +24 |
+| D (`hdOutput`) | board +0x1475c | any other +8, +12 == 0, value block +28 |
 
 A value of -1 releases (stores -1, no collision check). Any other value claims: it fails with errno 16 (EBUSY) unless **both** words of that pipe (A and B, or C and D) read -1, then stores the pid. A release of pipe 1 first cancels the clink-ack timer if one is armed (K30 0xfe44 to 0xfe6c).
 The semaphore is released on every path (`vsema`). 0x17 returns the four words in block +8, +12, +16, +20 in the order A, B, C, D.
 The library maps each of six path types to one of the four fields (L `xhdSetPids` 0x40d660 to 0x40d728; types 3 and 5 write +16, 0 and 2 write +20, 4 writes +24, 1 writes +28) and `xhdIsPathBusy` and `xhdIsPipeBusy` read them back; so a pid word is "the process holding that path".
-Why a pipe's slots exclude each other (one transfer direction per pipe at a time) is **I**; settled by the ML layer's path semantics.
+Pipe 1 carries the SD or HD input and pipe 0 the SD or HD output, one at a time (**I** for the reason the two slots exclude each other).
+The words start at -1 (attach), and closing a pipe node releases both words of that pipe without the ioctl (K30 0x4244 to 0x4288 and 0x4ba8).
 
-### 4.5 LOG_WRITE (0x20) (E for the shape, I for the effect)
+### 4.5 LOG_WRITE (0x20) (E)
 
-K30 0xe4d4 to 0xe6e0 (type 1) and 0xf69c to 0xf890, 0xf890 to 0xfb30 (types 2 and 3). Type 1 adds a log entry with code 0x303 carrying the number at +16. Types 2 and 3 allocate `+20` bytes, `copyin` that many bytes from the user pointer at +24 and add an entry with code 0x30b or 0x313
-(only when the driver's event log is enabled, `XTDV_log` nonzero). Any other type logs 0x317 "unknown log type request". The library issues it from `xhdCreateDriverLog` (L 0x40d8c0) with the pipe label from path byte +1044, a type, a number and the length of a string it formats on the stack.
-The tunable `xtdigvid_enable_event_log` controls `XTDV_log`.
-What the types mean beyond "number" and "string" is **U**; settled by the `xtdvlog` and `xtdvsdump` debugger commands' formatting code (K30 near 0x3f018).
+K30 0xaf6c (dispatch), 0xe4d4 to 0xe6e0 (type 1), 0xf69c to 0xf890 (type 2), 0xf890 to 0xfb30 (type 3). Type 1 adds a log entry carrying `log_value`. Types 2 and 3 allocate `log_string_len` bytes, `copyin` that many from `log_string_addr` and add an entry holding the string; the two differ only in the source-line number recorded in the entry. All three add nothing when the event log is off (`XTDV_log`, tunable `xtdigvid_enable_event_log`); any other type adds "unknown log type request".
+
+Every path, the good ones included, then branches into the default arm (K30 0xb154, 0xe6d8, 0xf888 to 0xaec0), which calls `xtdigvid_eval_ioctl`; that rejects command 0x20 with 22. So the ioctl always fails with EINVAL after doing its work, a missing `break` in the driver. K27 and K35 branch the same way. `xhdCreateDriverLog` turns the failure into -1 (L 0x40d9c8).
 
 ## 5. Fields the library reads back or sets, grouped by purpose
 
@@ -217,33 +240,88 @@ Argument shapes seen at library call sites and agreeing with the kernel reads:
 - 0x0f: `+8` the buffer pointer (zero-extended to 64 bits), `+16` the size 1024 (L 0x40985c, 0x409870).
 - 0x14: `+8` pipe, `+12` message of 24 bytes (L 0x4105f0).
 - 0x16: the types-to-field mapping above; every call sends -1 in all four pid fields except the one in use, so a release is "-1 in the field".
-- 0x19: `xhdInit` initialises four jack blocks, setting words at block +24 (0), +48 (2, 3 or 10), +52 (3) and +64 (2) and zero elsewhere. The meaning of the 56 bytes is **U**; settled by the library's `ddGetControls` handler for the jack controls (L 0x413fc0).
-- 0x1a: the two words are the low 12 bits and bits 12 to 22 of the register read at window +0x2060 (`xhdReadWord(0x2060)` at L 0x40816c to 0x408214), so the board's HDOC resync value is a 23-bit quantity split across two words (I).
-- 0x1f: the kernel copies 12 bytes but the library, after the call, reads twelve 32-bit words starting at block +12 (L 0x40f03c to 0x40f094, matching `XTDIGVID_CUSTOM_FORMAT_DEFS_SIZE 12` in `ml_xtdigvid.h`). Either the kernel's count is bytes for the first three entries and the library trusts stale stack contents for the other nine,
-  or the copies are narrower than the interface. This is a **discrepancy** (E for both readings, I for which one is the contract); settled by running a custom-format control against a board and comparing the returned block, or by reading how the library fills the 12 words for 0x1e.
+- 0x19: see section 3.4.
+- 0x1a: `h_phase` is the low 12 bits and `v_phase` bits 12 to 22 of the register read at window +0x2060 (`xhdReadWord(0x2060)`, L 0x40816c to 0x408214).
+- 0x1e and 0x1f: the block declares twelve int32 `values`, `xhdVerifyPathConfig` fills all twelve and `xhdGetCustFormatDefs` reads all twelve (L 0x40f03c to 0x40f094), but the kernel's two `bcopy` calls pass a length of 12 bytes (K30 0xb1a0 and 0xb1fc, **E**). Only the first three values survive. After 0x1f the other nine are the caller's own stack bytes, which the 168-byte copy-in and copy-out echo back; the library does not clear them (**E**, L 0x40f07c to 0x40f0e0). The library only issues 0x1f when the path itself holds no definition.
+
+The diagnostics binary `usr/diags/ml_xtdigvid/bin/xtdigvidtst` issues 0x01 to 0x07, 0x0b and 0x0f, and `vbob_reset`, `vbob_config` and `vbob_flash` issue 0x01, 0x02, 0x05, 0x06, 0x07, 0x0b and 0x14. A scan of every other ELF file in the DM2 1.1.3ml software for the command constants found them only in the two media libraries. **No shipped program issues 0x08, 0x0a, 0x0c or 0x0e** (**E** for the scan).
 
 ## 7. The other two platform builds
 
 - **K27** (`IP27boot`): the instruction stream of `xtdigvid_ioctl` and of `xtdigvid_eval_ioctl` is identical to K30's in length and in every opcode, differing in 48 instructions, all of them `lh` (40) or `daddiu` (8) with a different address immediate (the `.rodata` base, 5088 versus 5712, and the log-flag halfword, -15456 versus -15328).
   The jump table has the same 32 targets at the same relative offsets (+0x2bc, 0x22c, 0x2454 and so on). **E** that the command set, argument layouts and return codes are the same.
 - **K35** (`IP35boot`): 5,789 instructions against 5,770, the same dispatch prelude (the 168-byte copy-in at 0x158, the `'mhwg'` test at 0x134, the 32-entry test at 0x20c) and the same seven default entries. The handler bodies sit at different offsets and the register allocation differs (429 differing instruction runs by difflib after masking addresses; the ones I looked at are register renames).
-  The handler bodies of K35 were **not** compared. **I** that the contract is the same, because `xtdigvid_eval_ioctl` is identical in the three objects (112 instructions, same hash of the instruction words) and the library is one build for all platforms; settled by comparing the K35 handlers' constants (window offsets, pipe record offsets, errno values) one handler at a time.
+  The K35 `xtdigvid_ioctl` uses the same load and store displacements and immediate constants as K30, as counted multisets; the differences are the debug-flag address and register-shuffle counts of `li 1` and two related compares. `xtdigvid_eval_ioctl` is identical in the three objects. **I** (strong) that the contract is the same.
 
 ## 8. Unknowns, and what would settle each
 
-| # | Unknown | Grade | What settles it |
-|---|---|---|---|
-| 1 | Which vertex is type 3 and what it is used for | U | list every `xtdigvid_vertex_create` call and node in a running board's `/hw/video/xt-digvid` |
-| 2 | Meaning of the three unnamed halfwords of the raster block (+18, +28, +34) and the units of the validated lengths | U | `xtdigvid_configure_raster` (K30 0x72cc), which reads them; the DMA part |
-| 3 | The event record beyond +16 (payload per event) | U | read `xtdigvid_post_event` (K30 0x10910, 0x3964 bytes) event by event |
-| 4 | What 0x08's constant 113 means | U | no caller; possibly an interface version. No reader exists in the shipped set |
-| 5 | The 56-byte jack block layout | U | `ddGetControls` and `ddSendControls` (L 0x413fc0, 0x414e80) |
-| 6 | The pipe record words at +2572, +2580 (0x1c), +2584 (0x1e), +2744 (MCS info) and what the interrupt or DMA code does with them | U | the DMA part and the status-ring part read the users of those words |
-| 7 | Which errno `xtdigvid_configure_raster` returns for each bad field | U | read it; its messages "start_addr1 out of range" and "start_addr2 out of range" locate the exits |
-| 8 | The 0x1f block width (12 bytes against twelve words) | U | see section 6 |
-| 9 | Whether K35's handlers equal K30's | I | compare them (section 7) |
-| 10 | What bit 15 of the DMA control word ("sdma control", 0x0c) switches in the GIF | U | the GIF register semantics; the DMA part names the other bits |
-| 11 | The effect of the mask bit 8 to control bit 16 copy (0x06) | U | the DMA control word's bit 16 is not described anywhere; settled by hardware or the FPGA |
-| 12 | Whether 0x0e is reachable from the shipped tools | I | `xtdigvidtst` and `usr/diags` binaries reference a subset of the commands (see below); a negative needs the other diagnostics tools read |
+All are about the board, not the driver.
 
-The diagnostics binary `usr/diags/ml_xtdigvid/bin/xtdigvidtst` (sha256 `7c96c9a69f7d2378c5a0fcbbaf55fe4bfcb8b10f429ce1900a7a09f558b01234`) carries `ori` immediates for 0x01 to 0x07, 0x0b and 0x0f, and `vbob_reset`, `vbob_config` and `vbob_flash` carry 0x01, 0x02, 0x05, 0x06, 0x07, 0x0b and 0x14 (a grep of each disassembly for `ori ...,0x76NN`; not read further, so whether each is an ioctl number is **I**). None carries 0x0e, 0x08, 0x0a or 0x0c. Command 0x0e is therefore unused by the shipped programs I scanned (the other tools in `usr/diags` and `usr/dmedia/bin/vbob` were scanned; `mldaemon` and `libML.so.1` carry no `0x6864` immediates).
+| # | Unknown | What settles it |
+|---|---|---|
+| 1 | What DMA control bit 15, which 0x0c sets, switches in the GIF FPGA | the GIF configuration (`gif_1.xla.mcs`) read as logic |
+| 2 | What DMA control bit 16, which 0x06 copies from mask bit 8, does on the board. The driver side is known: it gates the field-interrupt event (section 3.3) | the same |
+| 3 | What a real GIF does with the byte sequence 0x0e writes to 0x120000 | the same; nothing shipped issues it |
+
+## 9. What the ioctls touch on the board (E)
+
+The whole register map is in the chips repository, `devices/dm2/registers.md`.
+
+| Command | Window accesses |
+|---|---|
+| 0x01, 0x02 | any aligned word below 0xc00000 |
+| 0x03 | DMA control, map RAM and video control, inside `xtdigvid_dma` |
+| 0x04 | +0x80001c, +0x800024, +0x80002c, +0x800034 (pipe 0), +0x800044, +0x80004c, +0x800054, +0x80005c (pipe 1), DMA control |
+| 0x0b | the XG widget reset and init, map RAM, GIF registers (section 4.2) |
+| 0x0c | +0x800014 or +0x80003c |
+| 0x0e | +0x120000 |
+| 0x0f | none: the NIC text comes from the kernel's record of the one-wire part |
+| 0x14 | +0x803804 + 8k, +0x8038ec; on timeout +0x800074 or +0x800064 |
+| the rest | none |
+
+Three commands also wait on or check something the board does. 0x03 returns only when the status ring reports the slots done or aborted. 0x14 sleeps until a ring entry carries the CLINK transmit-done flag. 0x0b, when it re-initialises the GIF, fails unless window +0x800084 reads 0x474946 in its top 24 bits (chips repository, `devices/dm2/fpga-load.md`).
+
+## 10. Reset and start state (E)
+
+The board record is `kmem_zalloc`'d at attach, so jack blocks, resync words, stored timing, MCS and custom-format records and event rings start at zero. Attach sets the unit number and the four pid words to -1. Opening a pipe node zeroes its event mask. The DMA control shadow starts at 0xea040 (pipe 0) and 0xa040 (pipe 1) when the GIF is initialised. 0x0b with bit 0 or bit 2 also zeroes each pipe's video-control shadow (section 4.2). Board register reset values are in the chips register page.
+
+## 11. Byte order, errors and timing (E)
+
+- **Byte order.** The block is in the guest's big-endian order; u64 fields are one big-endian doubleword. 0x14 sends its 24 message bytes as twelve big-endian halfword pairs.
+- **Errors.** 11 empty event ring, clink lock held or acknowledge timeout; 12 offset past 0xc00000, or allocation failure; 14 bad user pointer; 16 pid slot held; 19 null vertex information; 22 everything else invalid, and always for 0x20. 0x0b returns -1 on an XG, map RAM or GIF failure.
+- **Timing.** 0x14 waits 250 clock ticks for the acknowledge. 0x03 blocks for the stream. No other command waits, apart from the semaphores around the pid words and jack blocks.
+
+## 12. Driver defects a user of the interface sees (E)
+
+- 0x20 always fails with 22 (section 4.5).
+- 0x1e and 0x1f carry three of the twelve custom-format values (section 6).
+- The type-3 vertex arm is dead (section 1).
+
+## Behaviour checklist
+
+| Section | Answer |
+|---|---|
+| register map | [What the ioctls touch on the board](#9-what-the-ioctls-touch-on-the-board-e) |
+| reset values | [Reset and start state](#10-reset-and-start-state-e) |
+| bring-up sequence | [RESET and the library's order of calls](#42-reset-0x0b-e-names-i) |
+| interrupts | [Events and the interrupts that raise them](#33-the-event-record-0x05-0x06-0x07-e) |
+| DMA and descriptor formats | [START_DMA](#41-start_dma-0x03-e-for-the-wrapper-body-not-read-here) |
+| byte order | [Byte order, errors and timing](#11-byte-order-errors-and-timing-e) |
+| error behaviour | [Byte order, errors and timing](#11-byte-order-errors-and-timing-e) |
+| timing and ordering | [Byte order, errors and timing](#11-byte-order-errors-and-timing-e) |
+| revision differences | [The other two platform builds](#7-the-other-two-platform-builds) |
+| software expectations | [Cross-check against libdigvid.so](#6-cross-check-against-libdigvidso) |
+| pixel formats and arithmetic | Not applicable: no ioctl moves or converts pixels; 0x12 records the packing and sampling |
+| algorithms | [Raster validation](#32-raster-parameters-0x04-e) |
+| errata and driver workarounds | [Driver defects](#12-driver-defects-a-user-of-the-interface-sees-e) |
+| board wiring | Not applicable: this page is a driver interface |
+
+Checklist: complete
+
+## Cold read
+
+Last read at 754196b32949 on 2026-12-28, against the QEMU model `hw/misc/sgi-xt-digvid.c` (`sgi-origami` d9d70dba130c): 4 gaps fixed, 3 hardware-only, listed below. The custom-format and log commands touch no register, so a board model needs nothing for them.
+
+- DMA control bit 15: what it switches.
+- DMA control bit 16: what it does on the board.
+- The GIF's response to the 0x0e byte sequence.
