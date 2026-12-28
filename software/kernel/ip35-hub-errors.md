@@ -2,20 +2,24 @@
 
 Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel (`6.5.30/unix.IP35`, a linked 64-bit image with DWARF). The routines come from the kernel's node error source files, named in the debug information. Constants held in the global pointer's literal pool are given with the pool word's address.
 
+The Hub of an IP35 node is the Bedrock (the SN1 node controller: Origin 3000, Origin 300 and 350, Onyx 350, Fuel, Tezro). The same things are asked for as Bedrock error handling, `hubpi_eint_handler`, `hubii_eint_handler`, `huberror`, the II and PI error registers (`IIO_*`, `PI_ERR_*`) or the Hub PIO windows. Its units are PI (processor interface), MD (memory and directory), II (I/O interface), NI (network interface), LB (local block) and XB (internal crossbar). Register layouts are in the chips repository ([Bedrock](https://github.com/jamesbraid/chips/blob/main/devices/bedrock/README.md)) and the QEMU manual page `bedrock.rst`; the [register map](#registers-these-routines-touch) below gives the names for the offsets used here.
+
 - `hub_ioerror_handler` (`6.5.30/unix.IP35`, address 0xc000000000077ccc, 1028 bytes, 96-byte frame): the Hub's handler
-  for an I/O error reported against a node. `a0` is the node's vertex, `a1` the error kind, `a2` a handler argument
-  passed through, and `a3` the error record. It fetches the node record with
+  for an I/O error reported against a node. `a0` is the node's vertex, `a1` the error code (5 a PIO read, 6 a PIO write, 9 a DMA read, 10 a DMA write),
+  `a2` the error mode (0 device probe, 1 error on a running system, 2 user-mode access, 3 re-enable pass) and `a3` the
+  [error record](#error-record-modes-and-results). It fetches the node record with
   `hwgraph_info_get_LBL(a0, "_node", &record)` (the string at 0xc000000001527bc0). When no record comes back it goes
   on with the stack word at 16(sp), which this call never stores, prints "Unable to handle IO error: hardware graph
   not setup" if that word equals 8 and returns it. With a record, its halfword at +10 is the node number. Kinds other
   than 5, 6, 9 and
   10 return 4 (at 0xc000000000077d3c), and 9 returns 9. Kind 10 calls `hub_xp_error_handler(a0, node, 10, a2, a3)` and
-  keeps its result. Kind 6 calls `hub_ioerror_local(a0, 6, a2, a3)` when the halfword at record-a3 +6 (the widget
+  keeps its result. Code 6 calls `hub_ioerror_local(a0, 6, a2, a3)` when the halfword at record-a3 +6 (the widget
   number) is 1 and otherwise asks `is_widget_pio_enabled(a3)`; if the widget is not enabled it returns 0 after, when
-  `error_state_get(a0)` is 3, dumping the record with `ioerror_dump("No outbound widget access - ", 6, a2, a3)`, and
+  `error_state_get(a0)` is 3 (re-enable; the state is a label on the
+  vertex that reads 1 when unset, and `error_state_set` to 1 removes it, so it uses the mode numbering, inferred), dumping the record with `ioerror_dump("No outbound widget access - ", 6, a2, a3)`, and
   if it is enabled it calls `hub_xp_error_handler(a0, node, 6, a2, a3)`. Kind 5 first works out which widget and
   offset the failing access names. The error address is the doubleword at a3 +48, masked with 0xf9ffffffffffffff (pool
-  word at 0xc000000001644350). A value inside the uncached window from 0x9000000000000000 up to 0x9000010000000000
+  word at 0xc000000001644350). A value inside the uncached window from 0x9000000000000000 up to 0x9000010000000000 (a kernel address for the small or large I/O windows; the address at +48 is the record's virtual address)
   (the pool word at 0xc000000001644358) is compared with bounds formed as the pool words at 0xc000000001644070,
   0xc000000001644270, 0xc000000001644360 and 0xc000000001644368 plus the node number shifted left 33. The first range
   takes the widget from bits 27:24 of the doubleword at a3 +16 and the offset from its low 24 bits; the second range
@@ -25,17 +29,18 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   neither takes the widget halfword the record already has. Anything outside the 0x9000... window goes on only when
   bit 25 of the record's first word is set (otherwise it returns 5 at 0xc000000000077f0c), reading the window number
   from bits 31:29 of the a3 +16 word: 0 gives widget bits 27:24 and offset bits 23:0, any other number is looked up in
-  the table at pool word 0xc000000001644020 plus node x 2^33 plus 8 x (number-1) + 352, whose low five bits become
+  the II translation table entry at pool word 0xc000000001644020 plus node x 2^33 plus 8 x (number-1) + 352, whose low five bits become
   offset bits 33:29 (added to the low 29 bits of the address) and whose bits 11:8 the widget. All decoded paths store
   the offset at a3 +24 and the widget at a3 +6 and OR the bits 0x40000000 and 0x01000000 into the first word of the
   record. Then a widget of 1 (the Hub itself) goes to `hub_ioerror_local(a0, 5, a2, a3)`; other widgets go through the
   same enabled test, dump and `hub_xp_error_handler` as kind 6, with kind 5. A callee result of 8 prints a second
   message through `printf` (the pool string at 0xc000000001527b88 is the same "hardware graph not setup" text, shared)
   before the result is returned. The bounds arithmetic is read from the instructions at 0xc000000000077d74 to
-  0xc000000000077fe8 and the pool words, but the meaning of the 0x9... windows: unknown here. Inferred.
+  0xc000000000077fe8 and the pool words. The two ranges are the node's small windows (16 MB per widget) and large
+  windows (512 MB each, translated by the II table), and the word at a3 +16 is the hub physical address. Inferred.
 - `hub_error_init` (`6.5.30/unix.IP35`, address 0xc000000000057ad0, 1464 bytes, 128-byte frame): sets up error
   reporting for one node at boot. `a0` is the compact node number. The register block it works in is the node's Hub
-  register space, the pool word 0x9200000001800000 (at 0xc000000001644060) plus the node's NASID shifted left 33; the
+  register space (the node-indexed alias of the registers), the pool word 0x9200000001800000 (at 0xc000000001644060) plus the node's NASID shifted left 33; the
   NASID comes from the halfword table `compact_to_nasid_node` indexed by `a0`. It starts with
   `hub_error_clear(nasid)` (address 0xc00000000005792c). On node 0 only it then allocates, for every node up to
   `numnodes`, a 0x2258-byte error log with
@@ -61,8 +66,13 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   with `hubii_eint_init(a0)` and `hubni_eint_init(a0)`; on node 0 it also stores 0xffff and
   0 at +0x804 and +0x800 of the global block that follows `kl_error_log` and runs `spinlock_init` there with the name
   "error_dump_lock"; and it stores 12000 into the word at +0x884c of the per-processor structure the pointer at
-  absolute address -15360 reaches. Which register each offset is (the names `pi_*err*` are only the kernel's variable
-  names) is unknown here. Inferred.
+  absolute address -15360 reaches. In the [register map](#registers-these-routines-touch): +0x40 and +0x48 are CPU present A and B, +0x50 and +0x58 CPU
+  enable, +0x408 and +0x410 the PI error masks, +0x418/+0x420 the error stack addresses, +0x428 the stack size (the
+  stored value is the spool size in bytes), +0x448/+0x468 the clear aliases of the second error status records, and +0xf0
+  the level 1 remap whose bit 4 forwards memory, network, local-block and crossbar errors to the I/O interface. So a
+  node's masks are loaded for the CPUs that are present and enabled, with the uncached-uncorrectable bit (21 for A, 20
+  for B) cleared from them and the memory-uncorrectable bit (24) set in the first bank only. A remote node's masks are
+  zeroed and its errors forwarded to the II. Inferred.
 - `huberror_process_rrb_error` (`6.5.30/unix.IP35`, address 0xc000000000059ed0, 1344 bytes, 336-byte frame): turns one
   read-response error type into a recovery decision for the memory page that was read. `a0` is the error type and `a1`
   the physical address of the access; the node number is the 7-bit field in bits 39:33 of the address (`dsrl32
@@ -84,7 +94,12 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   0xc00000000025f08c): for a page not yet discarded it prints the memory bank name (`membank_pathname_get`), reports
   with `cmn_err(20, ...)`, calls `error_page_discard(a1, 1, 1)` (address 0xc00000000005ebbc) and gives 6 unless that
   returned 0 or 1, in which case it goes on to `error_check_part_page`, and a zero answer from `error_check_part_page`
-  there gives 0 with no message. What the kinds passed to `partition_handle_error` stand for: unknown here. The fact
+  there gives 0 with no message. The kinds passed to `partition_handle_error` are the partition error types of the 6.5.7 header: 1 read timeout, 2
+  NACK, 4 read directory error, 5 poisoned access, 6 access violation, 7 unknown, 8 partial access. The 6.5.30 kernel
+  also passes 10, which that header does not define; its name is unknown and would be settled by the 6.5.30
+  `ksys/partition.h`. The eight read error types of the PI record are therefore 0 access violation, 1 uncached partial
+  read, 2 directory error, 3 timeout, 4 poisoned access, 5 excessive NACKs, 6 response data error and 7 packet length
+  error, from the codes each returns (see [error names](#error-codes-and-names)). The fact
   sheet reaches only the invalid-type exit, because it does not follow the indirect jump, so the values of the eight
   cases were read from the disassembly alone, so the checker cannot confirm them. Inferred.
 - `huberror_process_wrb_error` (`6.5.30/unix.IP35`, address 0xc00000000005a410, 1148 bytes, 48-byte frame): turns one
@@ -114,11 +129,11 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   `error_check_poisoned_state(a1, 0, 1)` (address 0xc00000000005c9a4); a result of 3 reports "Write timeout, paddr
   0x%x" with `cmn_err(20, ...)` and returns 28, any other result returns 0. Type 6: reports "Write Response Data
   Error, physaddr 0x%x" and returns 38. Type 7: reports "Write Packet Length Error, physaddr 0x%x" and returns 41. Any
-  other type reports "Invalid WRB error type: 0x%x" at level 20 and returns 42. The two-argument calls with the
-  constants 3, 7, 8 and
-  10 give the third argument of `partition_handle_error`; what those kinds stand for: unknown here. Established.
+  other type reports "Invalid WRB error type: 0x%x" at level 20 and returns 42. The third argument of `partition_handle_error` is 3 (write-back error) for types 0 and 3, 10 for type 1, 7
+  (unknown) for type 6 and 8 (partial) for type 7. The write error types of the PI record are 0 write error, 1
+  partial write, 3 write timeout, 6 response data error and 7 packet length error. Established.
 - `hubiio_crb_error_handler` (`6.5.30/unix.IP35`, address 0xc00000000005acd8, 808 bytes): scans the Hub's I/O
-  interface CRB (crosstalk request buffer) table for entries that carry an error and reports or clears each one. The bit positions it tests in each entry's three words (the shifts and masks were re-read in the instructions) are in the chips repository's `bedrock_ii` unit (registers `crb_a`, `crb_b` and `crb_c`); their roles stay as stated here. `a0`
+  interface CRB (crosstalk request buffer) table for entries that carry an error and reports or clears each one. The bit positions it tests in each entry's three words (the shifts and masks were re-read in the instructions) are in the chips repository's `bedrock_ii` unit (registers `crb_a`, `crb_b` and `crb_c`); the [request-buffer words](#request-buffer-entries) names the fields. `a0`
   is the Hub vertex and `a1` the Hub I/O soft state, whose halfword at +10 is the NASID and whose lock at +796 is held
   for the whole scan (`mutex_spinlock_spl` with the spl-error routine `splerr`, then `mutex_spinunlock`). The register
   block is the pool word 0x9200000001c00000 (at 0xc000000001644020) plus the NASID shifted left 33. For each of the 15
@@ -144,7 +159,10 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   to node %d"), each reported at level 0, and no entry state is changed. After the 15th entry it releases the lock and
   returns the count of entries handled by the block-transfer path (0 when none). The record fields built for the
   non-BTE cases (halfwords at +6 and +8 and the doubleword at +24) were read from the stores in the decompiled body.
-  Inferred.
+  The fatal types' message indexes `hub_rw_err_info` (the pool word 0xc00000000163de50) by the CRB error type, so the
+  names it prints are entries of the read and write table, not the CRB names in the eight-string table
+  `hubiio_crb_errors` (0xc0000000015313b8): Directory, Poison, Write, Access, Partial write, Partial read, Timeout and
+  Xtalk error packet, in type order. Inferred.
 - `hubpi_eint_handler` (`6.5.30/unix.IP35`, address 0xc000000000058350, 1624 bytes, 80-byte frame): the handler for
   the processor-interface (PI) error interrupt of a Bedrock Hub; the messages in its body say "BEDROCK PI". It takes
   no arguments and returns nothing. It first calls `check_ni_errors` (address 0xc000000000059040) and, if that finds
@@ -157,7 +175,7 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   same with "cpu B" for the second variable, and if the call returns it prints " bit 0x%x %s" for each entry of the
   table `hub_rw_err_info` (16-byte entries from +0x148; value, name) whose bit is set in the fatal bits until an entry
   above 0x400000000, then calls `kl_panic_setup` (address 0xc00000000005e660) and logs the same two "Fatal PI error
-  interrupt" messages at level 18. Bit 32 of P (`dsll32 ... 7` sign test) calls `log_md_errors(get_nasid())` (address
+  interrupt" messages at level 18. Bit 24 of P (memory or directory uncorrectable; `dsll32 s0,7` at 0xc00000000005846c puts it in the sign) calls `log_md_errors(get_nasid())` (address
   0xc000000000059348) and `md_int_block` (address 0xc00000000005bb4c) and stores -1 into the word at +0x884c of the
   per-processor structure the pointer at absolute address -15360 reaches. Then, for three bit pairs, it tests the bit
   for this side (the first of each pair when S is set, the second when it is clear): bits 1 and 2, bits 0x40 and 0x80,
@@ -172,8 +190,10 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   "Spurious message intr, likely partition reboot" at level 20 and "PANIC: unexpected spurious message" at level 16.
   Bits 0x8000000 and 0x10000000 log "UE_CACHED error interrupt. int pend 0x%x" and bits 0x2000000 and 0x4000000 log
   "SYSAD_BAD_DATA (Data Quality Bad) error interrupt. int pend 0x%x", both at level 20. The bit order of the checks
-  and the side selection come from the instructions at 0xc000000000058464 onward; what each bit of the pending word
-  stands for beyond these message names: unknown here. Inferred.
+  and the side selection come from the instructions at 0xc000000000058464 onward. The pending word is the PI error
+  pending register, and the per-processor byte's bit 0 selects CPU B, so the bit of each pair handled is the running
+  CPU's own. Every bit is named in [error pending bits](#error-pending-bits). The words at +0x4c8 and +0x4d0 are the two
+  spurious-message headers, and +0x20 is the CPU number register (bit 1 selects the interface). Established.
 - `hub_error_clear` (`6.5.30/unix.IP35`, address 0xc00000000005792c, 420 bytes, 32-byte frame): puts one node's Hub
   error registers back to a clean state; `hub_error_init` calls it first. `a0` is the NASID. It returns nothing
   (`v0` is left holding scratch) and has one exit, at 0xc000000000057ac8. Each address it touches is a Hub
@@ -193,8 +213,13 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   word 0xc000000001644038) + 0x4048 and zero at + 0x4050. The last loop (0xc000000000057a98 to 0xc000000000057ac0)
   zeroes fifteen doublewords from 0x9200000001f00000 (pool word 0xc000000001644168) + 0x120 to + 0x190 in ascending
   order, two per pass, the second store sitting in a branch delay slot; the first store of a pass always runs and the pass exits
-  after it, skipping the second, once the incremented index reaches 113. What each register is, in hardware terms, is unknown here; the role (reset the node's error status,
-  masks and counters) is inferred from the routine name and its use by `hub_error_init`. Inferred.
+  after it, skipping the second, once the incremented index reaches 113. In hardware terms: the PI pass writes all ones to error pending (+0x400) and to the clear aliases of the status
+  records (+0x438, +0x458) and zeroes the spurious headers, for both interfaces. The nine registers are the II PIO
+  request buffers, left with 3 credits and an overflow count of 1. The four discarded loads before the loop are the MD
+  clear aliases of the miscellaneous, directory, memory and protocol error records, and the fifth is the NI port error
+  clear register, so they are reads that clear. After the loop come the II error clear register (+0x4001f8), the sent
+  bit 28 of the II interrupt destination (+0x400138), the LB error clear (+0x604048) and first header (+0x604050), and the
+  fifteen crossbar error clear registers (+0x700120 to +0x700190). Inferred.
 - `hub_xp_error_handler` (`6.5.30/unix.IP35`, address 0xc000000000077b7c, 232 bytes, 64-byte frame): forwards a
   crosstalk-side error that `hub_ioerror_handler` or `hub_ioerror_local` found on a node, but only when the Hub says
   the error belongs to the crosstalk port. `a0` is the node vertex, `a1` the NASID and `a2`, `a3` and `a4` the error
@@ -206,7 +231,8 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   address -15360 reaches, takes the word at block +0x8640 and calls `error_state_set(word, state)`. A result of 7
   returns 9 (the `li a7,9` at 0xc000000000077c08 sits before the compare). Otherwise, when the saved state equals 3,
   it first calls `error_state_set(a0, 1)`. In both remaining cases it returns the result of
-  `xtalk_error_handler(word at block +0x8640, a2, a3, a4)`. What the Hub register at +0x1e8 holds: unknown here. Established.
+  `xtalk_error_handler(word at block +0x8640, a2, a3, a4)`. The register is the II miscellaneous error mask (+0x4001e8): bit 0 enables widget 0 and bit 4 transfer engine 0,
+  and the hardware clears a bit to shut a source down. Code 7 is the crosstalk-level failure. Established.
 - `hub_widget_reset` (`6.5.30/unix.IP35`, address 0xc000000000079180, 328 bytes, 80-byte frame): drops the Hub's
   pending request entries for one crosstalk widget and returns that widget's register to its idle setting. `a1` is
   the widget number; `a0` is never read. `xwidget_gfx_reset` is the caller. It calls `master_node_get()` and keeps the
@@ -223,14 +249,14 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   `beqzl`, so the increment of `i` in its delay slot runs only when the bit is clear; on the assert path the `addiu` at
   0xc0000000000792b8, in the delay slot of the branch at 0xc0000000000792b4, supplies it, and the scan always visits all eight
   entries. After the scan it calls `hub_setup_prb(nasid, widget, 3, 2)`, restores the level with `splx` (the same
-  address as `splxecc`, at 0xc000000000079270) and returns the `splx` result. What the entries and the register at
-  +0x388 are in the hardware: unknown here; the string names the register as the kernel's `IIO_IPDR` pending test,
-  which is inferred to be the same register. Established.
+  address as `splxecc`, at 0xc000000000079270) and returns the `splx` result. The entries are the II PIO read address table (+0x400308, bit 63 valid) and the register at +0x400388 is the PIO
+  deallocation register (`IIO_IPDR`): bit 4 is pending, which the hardware clears when it has freed the entry.
+  Established.
 - `hub_ioerror_local` (`6.5.30/unix.IP35`, address 0xc000000000077a80, 252 bytes, 32-byte frame): reports an I/O error
   that a processor caused by touching a Hub register it is not allowed to use. `hub_ioerror_handler` calls it (two
-  sites) for a widget number of 1, the Hub itself. `a2` is the error kind and `a3` the error record; `a0` and `a1` are
-  not read. A kind of 0, 2 or 3 returns 0 (exits through 0xc000000000077ab4 and the fall-through at
-  0xc000000000077aa4, which sets `v0` to zero in the delay slot). Any other kind never gets back normally. It reads
+  sites) for a widget number of 1, the Hub itself. `a2` is the error mode and `a3` the error record; `a0` and `a1` are
+  not read. A mode of 0, 2 or 3 (probe, user access, re-enable) returns 0 (exits through 0xc000000000077ab4 and the fall-through at
+  0xc000000000077aa4, which sets `v0` to zero in the delay slot). Any other mode never gets back normally. It reads
   two halfwords of the record, at +12 and +14, and translates each through the halfword table
   `compact_to_nasid_node` (address from gp-21544), so the first gives a NASID (here `v0`, kept at 8(sp)) and the second
   another (`a1`, kept at 0(sp)). The error address passed to the messages is the doubleword at record +16 when bit 25
@@ -243,7 +269,8 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   (0xc000000001527ae0) and `kl_panic("Hub Register Access Permission error")` (0xc000000001527b40). Only registers a2
   to a6 are loaded for those calls; the format has six conversions. Neither `kl_panic` call is expected to return. If
   one does, the first path falls into the second report, and the routine returns the last `kl_panic` result at
-  0xc000000000077aac. Which Hub register the bit at +0 of that doubleword guards: unknown here. Established. The offset is the first register of the processor interface in the public SN1 register header (`PI_CPU_PROTECT`); that this is the one the routine tests is inferred from the offset alone. A bus error on a doubleword load in the node-named register window reaches this routine through `dobuserre` and `handle_io_buserr`; software/kernel/ip35-crash-dump.md follows that path for the crash dump's Hub register walk.
+  0xc000000000077aac. The doubleword is PI CPU protect (+0): bit n lets the processors of region n reach this interface's registers, so
+  the test is whether the accessing node was allowed. Established. A bus error on a doubleword load in the node-named register window reaches this routine through `dobuserre` and `handle_io_buserr`; software/kernel/ip35-crash-dump.md follows that path for the crash dump's Hub register walk.
 - `huberror_process_stack_entry` (`6.5.30/unix.IP35`, address 0xc00000000005a88c, 248 bytes, 48-byte frame): decodes
   one saved Hub request-buffer error record and hands it to the write-side or read-side error routine. Callers are
   `process_error_spool` and `get_matching_spool_addr`. `a0` is the record's first word, `a1` its second word, `a2` the
@@ -259,8 +286,11 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   With the write flag set it calls `huberror_process_wrb_error(a0 & 7, address)`. With it clear it calls
   `huberror_process_rrb_error(a0 & 7, address, the 0x200 bit as a 32-bit value, field)`. Any layout other than 1 or 2
   calls `cmn_err(20, "huberror_process_stack_entry, bad type 0x%x")` (0xc000000001521ce0); the code after it loads
-  four unset stack words and rejoins the flag test, but the level-20 report is expected not to return. Which hardware condition each
-  record field reports: unknown here. Established.
+  four unset stack words and rejoins the flag test, but the level-20 report is expected not to return. Layout 1 is the error stack entry (address bits 63:31, command 30:23, request status 22:13, write flag 12, type 2:0)
+  and layout 2 the two error status registers (address 61:25 of the first; write flag 42 and request status 52:43 of the
+  second). The two-bit field is the low two bits of the request status (the status word's E bits), passed only when its
+  top bit, bit 9 of the field (the P bit), is set. What the E bits mean is unknown and would be settled by a Bedrock
+  specification. Established.
 - `hubiio_crb_free` (`6.5.30/unix.IP35`, address 0xc00000000005ac38, 160 bytes, 32-byte frame): releases one entry of
   the Hub's table of outstanding I/O requests and waits until the Hub reports the release done. `a0` is the node's
   error record (its halfword at +10 is the NASID) and `a1` the entry number. It returns nothing (single exit,
@@ -270,8 +300,8 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   masking it with 0xfffbfffffffffffd (pool word 0xc000000001644210), which clears bits 50 and 1 and keeps every
   other bit. It then stores `entry | 0x10` into the doubleword at base + 0x390, reads that doubleword back and, while
   bit 4 (0x10) is still set, calls `us_delay(1)` and reads it again; the loop has no bound. When the bit is clear it
-  returns. Which hardware feature the register at +0x390 and bit 1 of the entry word belong to: unknown here. The
-  routine's callers treat bit 50 of the same word as the marker that an entry is already free. Established.
+  returns. The register is the II request-buffer deallocation register (`IIO_ICDR`, +0x400390; entry number in bits 3:0, pending
+  in bit 4) and the two bits cleared are the entry's valid bit (1) and mark bit (50) in its first word. Established.
 
 ## Hub programmed-I/O windows
 
@@ -301,8 +331,9 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   sets bit 0 of the word at +0x28 (bits 0 and 2 when flag bit 0 was set). When none is free it releases the lock and
   either returns 0 (when `a5` & 3 is nonzero, meaning the caller does not want to wait) or releases the lock and
   sleeps on `sv_wait(node record +0x310, 25, node record +0x318, ...)`, and then searches again. The routine returns
-  the entry address in every successful case. Which Hub register the window register at +0x160 is, and what the
-  entry's word at +0x28 holds: unknown here. Inferred.
+  the entry address in every successful case. The window register is II translation table entry (+0x400160 plus 8 per window: offset in bits 4:0, widget in bits
+  11:8). The entry's word at +0x28 is a flag word: 1 valid, 2 large window, 4 fixed. `hub_pio_init` marks the sixteen
+  small-window records valid and the six large ones as large windows and disables their table entries. Inferred.
 - `hubpi_spool_get_next` (`6.5.30/unix.IP35`, address 0xc000000000059ca0, 560 bytes): takes the next entry from the
   Hub's error spool for the current processor side. `a0` points to the doubleword that receives the entry, and `a1` to
   a second doubleword that receives a companion word in one case; the return value is 0, 1 or 2. It gets the node's
@@ -320,26 +351,27 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   0x9200000001000450 and 0x9200000001000460 for side 1); if the first word is negative (bit 63 set) it writes 0 to the
   register at 0x9200000001000448 or 0x9200000001000468, sets the write position to the doubleword read from the
   register at 0x9200000001000418 or 0x9200000001000420, calls `klsave_spool_registers(*a0, *a1, 2)` (address
-  0xc000000000059acc) and returns 2; otherwise it returns 0. What the registers at those addresses are called is
-  unknown here. Inferred.
+  0xc000000000059acc) and returns 2; otherwise it returns 0. They are the two error status records of CPU A (+0x430, +0x440) and CPU B (+0x450, +0x460), bit 63 valid; the writes go
+  to the clear alias of the second record (+0x448, +0x468), which clears both, and +0x418 and +0x420 are the error stack
+  write addresses. Inferred.
 - `hub_setup_prb` (`6.5.30/unix.IP35`, address 0xc000000000062edc, 148 bytes, no frame): rewrites one of the nine
   consecutive 64-bit per-widget registers of the Hub that `hub_error_clear` also reinitialises (same base and
   stride). `a0` is the NASID, `a1` the crosstalk widget number, `a2` the new low byte and `a3` a mode value. It
   returns nothing and has one exit, at 0xc000000000062f68, with the store in its delay slot. Callers are
   `hub_set_piomode`, `hub_widget_flags_set`, `hub_widget_reset` and `kona_attach`. First, when the kernel variable
   `force_fire_and_forget` (word at gp-28884, address 0xc00000000163c69c, initial value 1) is nonzero and
-  `ignore_conveyor_override` (word at gp-28880, address 0xc00000000163c6a0, initial value 1) is zero, a mode of
-  exactly 1 becomes 2 and other modes pass through; with either variable otherwise the mode is unchanged, so at the
-  shipped initial values it is unchanged. The register index is `a1` for a widget below 8 and `a1 - 7` for 8 to 15,
+  `ignore_conveyor_override` (word at gp-28880, address 0xc00000000163c6a0, initial value 0) is zero, a mode of
+  exactly 1 becomes 2 and other modes pass through; with either variable otherwise the mode is unchanged. At the
+  shipped initial values, mode 1 (PIO conveyor-belt flow control) is therefore turned into mode 2 (fire and forget). The register index is `a1` for a widget below 8 and `a1 - 7` for 8 to 15,
   so widgets 8 to 15 use registers 1 to 8 (widgets 1 to 7 share registers 1 to 7 with widgets 8 to 14). The register
   is the doubleword at 0x9200000001c00000 (pool word 0xc000000001644020) + NASID shifted left 33 + 0x198 + 8 x index.
   The new value is built in this order: the old value ANDed with 0xffff07ffffffffff (pool word 0xc000000001644150,
   clearing bits 47 to 43), ORed with bit 43, ANDed with 0xfffffbc000c000ff (pool word 0xc000000001644280), ORed with
   bit 42 when the mode is not 1, ANDed with 0xffffffffffffff00 and ORed with `a2 & 0xff`. The result keeps old bits 63
   to 48, 41 to 38, 23 and 22, has bit 43 set, has bit 42 set exactly when the mode is not 1, has `a2`'s low byte in
-  bits 7 to 0, and has bits 47 to 44, 37 to 24 and 21 to 8 clear. Which hardware feature the register and its bits belong to is
-  unknown here. That each register serves one widget is inferred from the index mapping and the callers' widget
-  arguments. Established.
+  bits 7 to 0, and has bits 47 to 44, 37 to 24 and 21 to 8 clear. The register is the widget's II PIO request buffer (+0x400198 for widget 0, +0x4001a0 up for widgets 8 to 15): bits
+  7:0 are PIO write credits, 21:8 and 37:24 NACK counters, 41:40 mode, 42 fire and forget, 47:43 overflow count, 48
+  error, 49 read timeout, 50 spurious write, 51 spurious read, 63 multiple errors. Established.
 - `hub_set_piomode` (`6.5.30/unix.IP35`, address 0xc000000000062f70, 240 bytes, 64-byte frame): reprograms the Hub's
   nine per-widget registers (through `hub_setup_prb`) for one node while the node's doubleword at +0x110 of its
   register block is held at zero. `a0` is the NASID and `a1` is passed through as the mode argument of every
@@ -352,7 +384,9 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   a1)`; with it set `hub_setup_prb(a0, 0, 3, a1)`. Then for widget numbers 8 to 15 it calls `hub_setup_prb(a0, n, 3,
   a1)`. It restores the saved value at block +0x110. The return value is the doubleword read back from +0x110 (the
   `ld` in the delay slot at 0xc000000000063008) when this is not the console node, and the result of `putbuf_unlock`
-  when it is. Which hardware feature block +0x20 bit 17 and block +0x110 belong to: unknown here. Established.
+  when it is. Block +0x20 is the II widget control register, whose bit 17 says the Bedrock is wired directly to one widget (a
+  bridge) rather than to a crossbar; block +0x110 is the outbound widget access mask, held at zero so that no
+  programmed I/O leaves while the buffers change. Established.
 - `hub_piomap_free` (`6.5.30/unix.IP35`, address 0xc00000000006252c, 236 bytes, 48-byte frame): gives back a window
   that `hub_piomap_alloc` made, freeing the Hub's window register when the last user lets go. `a0` is the window
   record: its word at +0x20 is the vertex, the halfword at +0x24 the use count, the byte at +0x26 the entry number and
@@ -403,8 +437,7 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   with `mutex_spinlock` (0xc000000000331f6c), reads the doubleword at `0x9200000001c00000` + (the halfword at record
   +10 << 33) + 496 (the pool word 0xc000000001644288 holds the negated base, which the code subtracts), stores it as
   the doubleword at `a1`, and releases the lock with `mutex_spinunlock(record + 792, level)` (0xc000000000331fb8). Its
-  callers are two sites in `xbridge_attach`. The name's "ixtt" and the register at offset 496: unknown here beyond this
-  access. Established.
+  callers are two sites in `xbridge_attach`. The register is the II tail-timeout and read-response timeout register (+0x4001f0), which is what "ixtt" names. Established.
 - `hub_piomap_done` (`6.5.30/unix.IP35`, address 0xc000000000062678, 8 bytes, no stack frame): ends a use of a window
   record from `hub_piomap_alloc`. The body is `jr ra` with a `nop` delay slot: no argument is read, nothing is stored
   and `v0` is untouched, so a use leaves no state to undo. Established.
@@ -443,8 +476,8 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   which the code subtracts), releases the lock with `mutex_spinunlock(record + 792, level)` and returns 0. Established.
 - `hub_widget_id` (`6.5.30/unix.IP35`, address 0xc00000000004141c, 24 bytes, no stack frame): reads a four-bit field of a Hub register
   that the name calls the widget id. `a0` is the NASID. It returns the low four bits (`andi` in the delay slot of the return) of the
-  doubleword at 0x9200000001c00000 (pool word gp+2224) plus `a0` shifted left 33 plus 32. Which Hub register that is: unknown
-  here. Established.
+  doubleword at 0x9200000001c00000 (pool word gp+2224) plus `a0` shifted left 33 plus 32. The register is II widget control (+0x400020), whose bits 3:0 are the Bedrock's own crosstalk port
+  number. Established.
 - `hubio_init` (`6.5.30/unix.IP35`, address 0xc000000000062098, 28 bytes, 16-byte frame): calls
   `early_brl1_port_init()` (0xc0000000002283b0) with no argument set and returns its result. Its 28 bytes end at
   0xc0000000000620b4, where the next routine begins. Established.
@@ -472,7 +505,8 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   0x400 entry 2, 0x800 entry 3,
   0x1000 entry 4, 0x2000 entry 5,
   0x4000 entry 6 and 0x8000 entry 7. When none of the eight bits is set it calls `intr_stray(frame)` (address
-  0xc00000000005ee4c) and returns 0. What the entries' +12 words hold is unknown here. Established.
+  0xc00000000005ee4c) and returns 0. The word at +12 tells the caller whether to check for kernel preemption on the way out (1 for the timers and the
+  level 2 handler, 0 for level 3). Established.
 - `intrnorm` (`6.5.30/unix.IP35`, address 0xc00000000006d680, 620 bytes, no stack frame): the assembly entry for the
   normal processor interrupt. It runs with the interrupted registers live, uses only `k0` and `k1` until it has saved
   state, takes no arguments, and ends by jumping to `ecommon` (0xc00000000006d8f0) or `ecommon_allsaved` (0xc00000000006d940)
@@ -581,8 +615,9 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   released with `hubiio_crb_free(record, crb)` (address 0xc00000000005ac38) and counted. When the kernel flag
   `free_error_crbs_print` is nonzero each release prints "Releasing %s CRB 0x%x[Freed so far %d]" ("Interrupt" or
   "Data" as the name) and, after the walk, "Freed %d CRBS on nasid %d" with `cmn_err` level 6. The routine returns
-  nothing. Which Hub register the doubleword at +0x120 is, and what the bits 41:40 and 42:40 of a CRB word stand for,
-  are unknown here. Inferred.
+  nothing. The doubleword at +0x120 is the II inbound device error mask, eight bits per widget 8 to 15, and bits 44:40 of a
+  CRB's first word are the transaction number, whose low bits give the device. The Linux header says the mask bits are set by
+  writing one, which would make this clear a no-op ([errata](#errata-and-workarounds)). Inferred.
 - `hubii_eint_init` (`6.5.30/unix.IP35`, address 0xc000000000058088, 452 bytes, 48-byte frame): connects the Hub's I/O
   interface error interrupt for one node and programs where the Hub sends it. `a0` is the compact node number and the
   routine returns nothing. It reads the node's Hub vertex from the word at +0x8c80 of the node's per-node block
@@ -612,8 +647,8 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   with the widget vertex; "\tDevices shutdown [ " followed by " %d" for each device number i from 0 to 7 whose bit
   number (8 x widget - 64 + i) is clear in the permission word, and "]"; "\tInbound access ? %s" with "yes" when bit
   number `widget` of the inbound word is set and "no" otherwise; and "\tOutbound access ? %s" the same way with the
-  outbound word. The labels (outbound, inbound) are those of the printed text; which Hub registers the three
-  doublewords are: unknown here. Established.
+  outbound word. The labels (outbound, inbound) are those of the printed text; the three doublewords are the II outbound access (+0x400110), inbound access (+0x400118) and device error mask
+  (+0x400120) registers. Established.
 - `hubni_print_state` (`6.5.30/unix.IP35`, address 0xc0000000000589a8, 332 bytes, 80-byte frame): prints the Hub's
   network-interface error state for one node, once for each requester. `a0` is the node's NASID, `a1` the opaque first
   argument of the print routine, `a2` the print routine (called as `a2(a1, format, ...)`) and `a3` a requester mask.
@@ -627,8 +662,7 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   already set in the old value it returns, so each requester prints at most once. Otherwise it prints "NI ERROR
   STATE:" and the line "/module/%M/node" with the halfword at block +0x861a, and calls `show_ni_port_error` (address
   0xc00000000005600c) with the doubleword read from the Hub register address 0x9200000001e80000 plus the NASID shifted
-  left 33 plus 0x100, `a1` and `a2`. It returns nothing. Which register that doubleword is, beyond the routine name
-  that decodes it: unknown here. Established.
+  left 33 plus 0x100, `a1` and `a2`. It returns nothing. It is the NI port error register (+0x680100), not its clearing alias. Established.
 - `hub_dma_enabled` (`6.5.30/unix.IP35`, address 0xc0000000000790bc, 196 bytes, 48-byte frame): tells whether the
   Hub allows inbound DMA from a crosstalk widget, and reports to the console when it does not. It returns 1 when the
   widget's permission bit is set and 0 otherwise. `a0` is the widget vertex (saved at 8(sp)). It gets the widget
@@ -640,8 +674,8 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   (the branch at 0xc000000000079120). Otherwise it reads the doubleword at `0x9200000001c00000` (pool word
   0xc000000001644020) + (node number << 33) + 280 and tests bit (widget number & 0xff) of it. A set bit returns 1.
   A clear bit calls `cmn_err(6, "No Inbound access\n\tWidget %d(%v)\n\tNode  %d(%v)\n", widget number & 0xff, widget
-  vertex, node number, master vertex)` (0xc0000000002ad048; the string is at 0xc000000001528f78) and returns 0. Which
-  Hub register offset 280 is: unknown here. Established.
+  vertex, node number, master vertex)` (0xc0000000002ad048; the string is at 0xc000000001528f78) and returns 0. Offset
+  280 is the II inbound widget access register (+0x400118). Established.
 - `hub_error_devenable` (`6.5.30/unix.IP35`, address 0xc000000000078d4c, 192 bytes, 48-byte frame): when the
   error kind is 5, re-arms a widget's error reporting at the Hub if the widget's register says so. It always returns 0.
   `a0` is the widget vertex, `a1` is not read and `a2` is the error kind (`s0`). It gets the widget number with
@@ -653,7 +687,9 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   than 5 and 6. For kind 5 it reads the doubleword at `0x9200000001c00000` (pool word 0xc000000001644020) + (node
   number << 33) + 8 x (widget number & 0xff) + 712 and tests its bit 63. When that is set it stores
   `(widget number & 0xff) | 0x10` as the doubleword at the same base + (node number << 33) + 904; when clear it
-  stores nothing. Which two Hub registers these are, and what bit 63 and the 0x10 bit mean: unknown here. Established.
+  stores nothing. The first is the widget's entry in the PIO read address table (+0x400308 up, bit 63 valid) and the second the PIO
+  deallocation register (+0x400388), bit 4 pending, so this releases a read entry left stuck by the failed read.
+  Established.
 - `hub_widgetdev_enable` (`6.5.30/unix.IP35`, address 0xc000000000078e0c, 160 bytes, 48-byte frame): gives one device
   behind a crosstalk widget permission to use the Hub, by setting its bit in the node's permission word; it is the
   counterpart of `hub_widgetdev_shutdown`. It returns no value that a caller can use (`v0` is left holding whatever the last
@@ -666,8 +702,7 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   doubleword at +288 of it. The bit number is `a1 + 8 x (widget number & 0xff) - 64`; the bit is formed with a variable
   shift, which uses only the low six bits of that number. When the bit is already set nothing is written. When it is clear
   the routine stores the old value ORed with the bit (the store is in the delay slot of the branch at
-  0xc000000000078ea4). The same bit numbering is the one `hub_widgetdev_shutdown` clears. Which Hub register +288 is:
-  unknown here. Established.
+  0xc000000000078ea4). The same bit numbering is the one `hub_widgetdev_shutdown` clears. +288 is the II inbound device error mask (+0x400120). Established.
 
 ## Network interface error interrupts
 
@@ -701,12 +736,14 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   (II_ECRAZY) Reason: %s", halfword at record +8, reason)`, where the reason is chosen in this order: bit 9 of the doubleword
   gives "Micro Packet Retry Timeout", else bit 5 "Crosstalk Tail Timeout", else bit 4 "Crosstalk Credit Timeout", else the
   doubleword at the same base + 0x1e8 is read and bit 0 gives "Hub Widget 0 has been Shutdown", bit 4 "BTE 0 has been
-  shutdown", bit 8 "BTE 1 has been shutdown", and none of them gives "Unknown". The listing's code after that
+  shutdown", bit 8 "BTE 1 has been shutdown", and none of them gives "Unknown". The bit 32 register is the II widget status word (+0x400008, where bit 32 is its fatal-error flag),
+  bits 9, 5 and 4 are its transmit retry, tail timeout and credit timeout bits, and +0x1e8 is the miscellaneous error mask.
+  The routine prints the shutdown message for a set bit there, while `hub_xp_error_handler` treats a set bit as still
+  enabled. The listing's code after that
   `cmn_err` runs the same two handlers as above, so the disassembly continues even though the call may not return.
   Both paths then store 0xffffff as the doubleword at the 0x9200000001c00000 base + NASID shifted left 33 + 0x1f8
-  and clear bit 28 of the doubleword at +0x138 of that base (read, AND with 0xffffffffefffffff, write). These are the
-  same two addresses `hub_error_clear` writes, though that routine stores all-ones at the first one. Which hardware
-  fields the tested bits are: unknown here, beyond the text of the messages that name them. Established.
+  and clear bit 28 of the doubleword at +0x138 of that base (read, AND with 0xffffffffefffffff, write): the II error clear register and the sent bit of the interrupt destination. These are the
+  same two addresses `hub_error_clear` writes, though that routine stores all-ones at the first one. The bit 62 test at +0xa0 is PI interrupt pending 1, bit 62, the network interface error. Established.
 - `hubiio_prb_error_handler` (`6.5.30/unix.IP35`, address 0xc00000000005b0b0, 204 bytes, 64-byte frame): looks
   at the Hub's nine per-widget registers (the ones `hub_setup_prb` writes) and reports each widget whose register has
   bit 48 set. `a0` is the Hub vertex and `a1` the node record, whose halfword at +10 is the NASID. It returns the number
@@ -720,8 +757,8 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   routine at 0xc00000000005b068 has no symbol of its own (it occupies the 72 bytes from 0xc00000000005b068 to this routine's start, just after
   `hubii_check_widget_disabled`); it reads the NASID from the halfword at +10 of its second argument, stores `1 << widget` as the doubleword at the same base + NASID shifted left 33 + 504 (in the delay slot of its
   `cmn_err` call, so before the call) and then calls `cmn_err(4, "Hub nasid %d got a PIO Write error from widget %d,
-  cleaning up and continuing", NASID, widget)` (string at 0xc000000001521e60). Which hardware condition bit 48 of
-  those registers reports: unknown here. Established.
+  cleaning up and continuing", NASID, widget)` (string at 0xc000000001521e60). Bit 48 is the request buffer's error bit, and the value written at +504 is the II error clear register, bit 0 for
+  widget 0 and bits 8 to 15 for widgets 8 to 15. Established.
 - `hub_error_count_enable` (`6.5.30/unix.IP35`, address 0xc00000000005b564, 172 bytes, 32-byte frame): turns on the
   periodic error counting of one node, returning 0 when it starts it and -1 when it does not. `a0` is the node's NASID
   (a signed compare, so a negative NASID or one of 128 or more returns -1 at once). The compact node number is the halfword
@@ -732,8 +769,7 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   and `timeout(hub_error_count_update, NASID, 100, 1, record)` (0xc000000000261ca0; `hub_error_count_update`,
   at 0xc00000000005b4f0, comes from the pool word 0xc00000000163de78; the fourth argument is the constant 1 and the
   fifth the record pointer). The store of 1
-  into the enabled flag sits in the delay slot of that call. It then returns 0 (set at 0xc00000000005b60c). The `syssgi` handler calls it. What `hub_error_count_update` counts, and the unit of the 100: unknown here.
-  Established.
+  into the enabled flag sits in the delay slot of that call. It then returns 0 (set at 0xc00000000005b60c). The `syssgi` handler calls it. `hub_error_count_update` counts crosstalk and network link errors; 100 ticks is one second. Established.
 - `hubii_check_widget_disabled` (`6.5.30/unix.IP35`, address 0xc00000000005b000, 104 bytes, no stack frame): says whether
   the Hub's I/O interface has shut down a crosstalk widget, either through the widget's own register or because the
   whole link to crosstalk has failed. It returns 1 or 0. `a0` is the NASID and `a1` the widget number. The register
@@ -742,8 +778,7 @@ Routines of the Hub (node controller) error code in the IRIX 6.5.30 IP35 kernel 
   33) + 408 + 8 x index and returns 1 when any of its bits 51 to 48 (mask 15 << 48) is set. Otherwise it reads the
   doubleword at the same base + (NASID << 33) + 8 and returns 1 when bit 32 of it is set, and 0 when it is clear (the
   value 0 comes from the delay slot at 0xc00000000005b05c, the value 1 from the one at 0xc00000000005b064). The same
-  bit 32 of the +8 doubleword is the one `hubii_eint_handler` reports as a failed link to crosstalk. Which fields
-  bits 51 to 48 of the per-widget registers are: unknown here. Established.
+  bit 32 of the +8 doubleword is the one `hubii_eint_handler` reports as a failed link to crosstalk. Bits 48 to 51 are the request buffer's error, read timeout, spurious write and spurious read flags. Established.
 - `hubni_error_handler` (`6.5.30/unix.IP35`, address 0xc000000000059064, 56 bytes, 32-byte frame): the common front end
   of the Hub network-interface error reports. `a0` is a description string (kept in `s8`) and `a1` a flag (saved at
   sp+16). It calls `get_nasid()` (0xc000000000041434), then the unnamed static routine at 0xc000000000058ea0 with
@@ -783,7 +818,8 @@ The question: when the NI interrupt handler prints "Detected a link reset due to
 
 Grades for what the binary cannot settle:
 
-Whether the level-126 interrupt keeps firing: inferred. The processor-interface datasheet says pending-1 bit 62 only reflects the network interface and cannot be changed by a pending-modify write, and the network interface datasheet says port error bits 52:24 assert that unit's interrupt. If both hold, the clear in `intpend1` does nothing, the line stays asserted until the NI error word has no bit in 52:24, and the processor takes the exception again once the handler returns. The only operation in the level-126 path that could end the assertion is the read of the port error clear word. The datasheet gives that word as read-to-clear and the port error word as non-destructive; both access classes come from public chip headers and a public port's use, not from a measurement or the chip specification, which is not held. `hub_error_clear` (0xc00000000005792c), `init_hub_stats` (0xc00000000006b38c) and `capture_hub_stats` (0xc00000000006b1cc) also read the clear word, which is the kernel's usual way to empty the error word. If the read did not clear, nothing in `intpend1`, the handler or `ni_port_down_reset` would stop the re-entry; no storm guard for level 126 was found (no counter, no mask write, no `intr_disconnect_level` call in the routines read). Why the handler reads the clear word twice: inferred. The two reads sit on either side of the call to `ni_port_down_reset`. With `part_id` zero that call returns at once, so in the shipped kernels the second read adds nothing the first did not do. With `part_id` positive (a build that links the partition code, not held) the call polls the link status, then reads the clear word at 0xc000000000058b30 and stores zero to the port error word at 0xc000000000058b40 (the same two operations again, under a test of the status word). The most direct reading is that the second read in the handler collects any error latched while the call waited for the link, and that the shipped build keeps the pair although it is idle. Unknown: whether the vendor's partitioned build behaves that way; it needs the partition-enabled kernel objects.
+Whether the level-126 interrupt keeps firing: inferred. The processor-interface datasheet says pending-1 bit 62 only reflects the network interface and cannot be changed by a pending-modify write, and the network interface datasheet says port error bits 52:24 assert that unit's interrupt. If both hold, the clear in `intpend1` does nothing, the line stays asserted until the NI error word has no bit in 52:24, and the processor takes the exception again once the handler returns. The only operation in the level-126 path that could end the assertion is the read of the port error clear word. The datasheet gives that word as read-to-clear and the port error word as non-destructive; both access classes come from public chip headers and a public port's use, not from a measurement or the chip specification, which is not held. `hub_error_clear` (0xc00000000005792c), `init_hub_stats` (0xc00000000006b38c) and `capture_hub_stats` (0xc00000000006b1cc) also read the clear word, which is the kernel's usual way to empty the error word. If the read did not clear, nothing in `intpend1`, the handler or `ni_port_down_reset` would stop the re-entry; no storm guard for level 126 was found (no counter, no mask write, no `intr_disconnect_level` call in the routines read). Why the handler reads the clear word twice: inferred. The two reads sit on either side of the call to `ni_port_down_reset`. With `part_id` zero that call returns at once, so in the shipped kernels the second read adds nothing the first did not do. With `part_id` positive (a configured partition) the call polls the link status, then reads the clear word at 0xc000000000058b30 and stores zero to the port error word at 0xc000000000058b40 (the same two operations again, under a test of the status word). The most direct reading is that the second read in the handler collects any error latched while the call waited for the link, and that the shipped build keeps the pair although it is idle. The partitioned build links `partition.o` (`6.5.30/usr/cpu/sysgen/IP35boot/partition.o`), whose `part_id` returns a
+stored byte; the error routines themselves are the same `kernel.o` code, so they behave as described. Established.
 
 The 6.5.22 IP35 kernel has the same level-126 path. `hubni_eint_init` (0xc000000000058b4c), `hubni_eint_handler` (0xc00000000005999c), `hubni_error_handler` (0xc000000000059964), the handler worker (0xc0000000000597a0, 104 instructions) and the error-check worker (0xc0000000000594a4, 191 instructions) match the 6.5.30 routines instruction for instruction in opcode, register and immediate, apart from the global-pointer displacements and the call targets, and the 17 calls of the handler worker name the same routines in the same order (the tolerated-link-reset branch included, with both clear-word reads). Established by a normalised comparison of the two bodies; so the level-126 behaviour described above holds for 6.5.22 IP35.
 
@@ -864,10 +900,11 @@ The 6.5.22 kernels were not read for this section.
 - `hub_provider_startup` (`6.5.30/unix.IP35`, address 0xc000000000062d48, 52 bytes, 16-byte frame): runs the hub's
   start-up steps for a crosstalk provider. It keeps `a0` in `s0` and calls three unnamed static routines with it, in
   order: 0xc0000000000620b4, 0xc000000000062744 and 0xc000000000062924. The last two are each a bare `jr ra` with a
-  `nop` delay slot. The first is a long routine that the symbol table folds into `hubio_init`; it reads the "_node"
-  label of the vertex, fills per-node and per-widget tables, calls `hub_set_piomode(.., 1)`, then `init_sv` and
-  `spinlock_init` on addresses 784 and 792 bytes into the node record. That routine was read only in part, so what the
-  tables hold is not stated here. This routine returns what the last call leaves in `v0`. Inferred.
+  `nop` delay slot. The first is a long routine that the symbol table folds into `hubio_init` (the source's `hub_pio_init`); it reads
+  the "_node" label of the vertex, builds the sixteen small-window records and the six large-window records that
+  `hub_piomap_alloc` searches, disables the II translation entries of the large windows, calls `hub_set_piomode(.., 1)`,
+  then `init_sv` and `spinlock_init` on addresses 784 and 792 bytes into the node record. The other two are the empty DMA
+  and interrupt start-up hooks. This routine returns what the last call leaves in `v0`. Inferred.
 - `hub_dmamap_drain` (`6.5.30/unix.IP35`, address 0xc00000000006290c, 8 bytes, no stack frame): the hub's DMA map drain
   entry for a crosstalk provider. The body is `jr ra` with a `nop` delay slot. It reads no argument, writes nothing and
   leaves `v0` as the caller had it. Established.
@@ -946,3 +983,194 @@ The 6.5.22 copies of the routines above. Each row is a routine whose bytes match
 | Routine | Binary | Address | Size | Note | Label |
 |---|---|---|---|---|---|
 | `hub_dmatrans_addr` | `6.5.22/unix.IP35` | `0xc00000000006315c` | 8 | returns its third argument (`a2`), copied to `v0` in the delay slot of the return; same bytes as the 6.5.30 linked kernel (SHA-256 prefix 0e2e26765928), at a different address; no calls, address constants or gp accesses in the body | Established |
+
+## Registers these routines touch
+
+Offsets are from the start of the node's Hub register space. The local processor reaches it at 0x9200000001000000 and
+any node at 0x9200000001800000 plus the NASID shifted left 33, so an address quoted above is one of those two bases plus
+the offset (II offsets are quoted as block offsets from 0x9200000001c00000, which is +0x400000). Names are the public
+SN1 header ones; full layouts and grades are in the chips Bedrock units. The kernel names none of them.
+
+| Offset | Unit and name | Used by |
+|---|---|---|
+| +0x0, +0x20 | PI CPU protect, CPU number | `hub_ioerror_local`, `hubpi_eint_handler` |
+| +0x40 to +0x58 | PI CPU present and enable, A and B | `hub_error_init` |
+| +0x90, +0x98, +0xa0 to +0xc0 | PI pending modify, pending 0 and 1, level 2 and 3 masks | `intr_connect_level`, `intpend1`, `hubii_eint_handler` |
+| +0xf0 | PI level 1 remap and error forward | `hub_error_init` |
+| +0x400, +0x408, +0x410 | PI error pending, error masks A and B | `hubpi_eint_handler`, `hub_error_init`, `hub_error_clear` |
+| +0x418 to +0x428 | PI error stack addresses and size | `hub_error_init`, `hubpi_spool_get_next` |
+| +0x430 to +0x468 | PI error status records and clear aliases | `hubpi_spool_get_next`, `hub_error_init` |
+| +0x4c8, +0x4d0 | PI spurious message headers | `hubpi_eint_handler`, `hub_error_clear` |
+| +0x200000 and up | the second processor interface, same layout | `hub_error_clear`, `hub_error_init` |
+| +0x400000, +0x400008, +0x400020 | II widget identification, status, control | `hub_widget_id`, `hubii_eint_handler`, `hub_set_piomode` |
+| +0x400110 to +0x400120 | II outbound access, inbound access, device error mask | the access, shutdown and inquiry routines |
+| +0x400128, +0x400130, +0x400138 | II link control and status, link log, interrupt destination | the link and `hubii_eint_init` routines |
+| +0x400160 to +0x400190 | II translation table entries | `hub_piomap_alloc`, `hub_piomap_free`, `hub_ioerror_handler` |
+| +0x400198 to +0x4001d8 | II PIO request buffers (widget 0, then 8 to 15) | `hub_setup_prb`, `hubiio_prb_error_handler` |
+| +0x4001e8, +0x4001f0, +0x4001f8 | II miscellaneous error mask, timeouts, error clear | `hub_xp_error_handler`, `hubii_ixtt_get`, the clearing paths |
+| +0x400308 to +0x400340 | II PIO read address table | `hub_widget_reset`, `hub_error_devenable` |
+| +0x400388, +0x400390 | II PIO deallocation, request-buffer deallocation | `hub_widget_reset`, `hubiio_crb_free` |
+| +0x400400 to +0x4005d8 | II request-buffer table | `hubiio_crb_error_handler`, `hub_widgetdev_shutdown` |
+| +0x604048, +0x604050 | LB error clear, first error header | `hub_error_clear` |
+| +0x680000, +0x680008, +0x680010 | NI port status, port reset, reset enable | the NI routines |
+| +0x680100, +0x680120 | NI port errors and their clearing alias | the NI routines, `hub_error_clear` |
+| +0x700120 to +0x700190 | XB error clear registers | `hub_error_clear` |
+| +0x780058, +0x7c0018, +0x7c0028, +0x7e0018 | MD clear aliases of the miscellaneous, directory, protocol and memory error records | `hub_error_clear` |
+
+## Error record, modes and results
+
+The error record the handlers pass around is the source header's `ioerror_t`. The layout below matches the offsets the
+routines use; inferred from the header and those stores.
+
+| Offset | Field |
+|---|---|
+| +0 | 32-bit valid flags, most significant first: error type (bit 31), widget number (30), widget device (29), source CPU (28), source node (27), error node (26), system I/O address (25), crosstalk address (24) |
+| +4, +6, +8 | error type, widget number, device (16-bit) |
+| +12, +14 | source node and error node (compact numbers) |
+| +16 | hub physical I/O address |
+| +24 | crosstalk address |
+| +48 | virtual address of the access |
+
+Result codes of the handlers are the header's `IOERROR_*`: 0 handled, 4 bad error code, 5 invalid address, 7
+crosstalk level, 8 hardware graph lookup failed, 9 unhandled.
+
+## Error codes and names
+
+The two error routines return codes 0 to 42 from `huberror_process_rrb_error` and `huberror_process_wrb_error`. The string
+table `hub_rw_err_info` (0xc000000001531040) holds 41 strings, 0 to 40: 0 is "No Error", each read type has three
+strings (remote partition page, partition page, neither) at 1 to 24 and 25 is "Invalid RRB in error stack". Write
+timeout is 26 to 28, write error 29 to 31 and write access error 32. From 33 the table has one "Partial write error"
+where the write routine uses three codes, so codes 34 to 40 print the names two places ahead of the intended one and
+41 and 42 lie past the table. The codes run: partial 33 to 35, response data 36 to 38, packet length 39 to 41, invalid
+42. Established for the table and codes. `process_error_spool` ignores the code except to loop, so no panic comes of it
+in that routine.
+
+## Error pending bits
+
+`hubpi_eint_handler` prints the bits from the table that follows `hub_rw_err_info` (+0x148, 16-byte value and name
+pairs). In every two-bit pair the lower bit is CPU B and the upper CPU A. Bits 0 to 34: spool complete (0, 1), spurious message (2, 3), write timeout (4, 5), write error
+response (6, 7), SysState parity (8, 9), SysAD data ECC (10, 11), SysAD address ECC (12, 13), SysCmd data parity (14,
+15), SysCmd address parity (16, 17), error during spool (18, 19), uncorrectable uncached load (20, 21), SysState tag
+(22, 23), memory or directory uncorrectable (24), bad SysAD data (25, 26), uncorrectable cached load (27, 28),
+data-cycle count wrong (29, 30), illegal intervention or invalidate response (31, 32), request-buffer timeout (33, 34).
+Established. The fatal masks are 0x5408aaa00 for CPU A and 0x2a0455500 for CPU B, the others 0x142000aa and 0xa100055.
+
+## Request-buffer entries
+
+Each entry is three doublewords at +0x400400 plus 32 times the entry, with 15 entries scanned. Positions from the
+source's SN1 header and the instructions; where they differ from the header the kernel's use is given.
+
+| Word | Bits | Field |
+|---|---|---|
+| first | 55, 54:52 | error, error type |
+| first | 51, 50, 49 | uncorrectable line data, mark (entry in use), crosstalk packet had the error bit |
+| first | 48:45, 44:40 | widget, transaction number (device in the low bits) |
+| first | 39:2, 1, 0 | address, valid, I/O write |
+| second | 42:41 | message type: 0 crosstalk, 1 block-transfer engine, 2 node network |
+| second | 32:30 | initiator: 0 crosstalk, 1 engine 0, 5 engine 1 |
+| second | 58 | engine number when bit 48 of the third word is set (reserved in the header) |
+| third | 48 | block-transfer operation (reserved in the header) |
+
+Error types: 0 directory, 1 poison, 2 write, 3 access, 4 partial write, 5 partial read, 6 timeout, 7 crosstalk packet
+error. Types 1 to 4 are the recoverable ones.
+
+## Bring-up sequence
+
+At boot `hub_error_init` runs for each node: `hub_error_clear` first, then on node 0 the logs, then for its own node the
+error masks and pending-state saves, the level 6 handler (`hubpi_eint_handler`), `hubii_eint_init` and
+`hubni_eint_init`; for another node only the masks are zeroed and errors forwarded to the II. `hub_pio_init` (inside the
+folded routine that `hub_provider_startup` calls) then sets up the windows and calls `hub_set_piomode`. The order in
+which the boot calls `hub_error_init` and the provider start-up was not read; inferred from the source.
+
+## Interrupts
+
+- PI error: the level 6 (error) interrupt, mask A or B per CPU, handler `hubpi_eint_handler`, connected with
+  `cause_intr_connect(6, ...)`.
+- NI error: PI pending 1 bit 62 (level 126), handler `hubni_eint_handler`; remote NI errors use levels 103 and 104
+  (bits 39 and 40).
+- II error: `hubii_eint_init` reserves a level with `intr_heuristic`, then writes the II interrupt destination (level,
+  PI, node, enable). The II sends a pending-modify write there.
+- Every level 3 handler is entered through `intpend1`, which writes a clear for the bit before calling it.
+
+## Byte order and widths
+
+Big-endian, 64-bit aligned loads and stores throughout; no routine here uses a narrower access to a Hub register.
+Established for the routines described.
+
+## Timing and ordering
+
+`hub_set_piomode` holds the outbound widget access at zero, and the console lock if this is the console node, while it
+rewrites the request buffers. `hubiio_crb_free` and `hub_widget_reset` poll a pending bit that the hardware clears;
+`crb_free` waits 1 microsecond between reads and has no bound. The link counters are sampled every 100 ticks and the
+statistics every 200. The read-and-discard clears in `hub_error_clear` come after the request buffers are written.
+
+## Revision differences
+
+The 6.5.22 IP35 network-interface routines match 6.5.30's instruction for instruction (above). No routine described
+here tests a Bedrock revision; inferred, since only the routines listed were read. Differences from the Origin 2000 Hub
+(IP27): the PI, II and NI layouts differ (the Hub has 3-bit error types with a smaller set), so none of the offsets
+here carries over without checking.
+
+## Software expectations
+
+IRIX assumes: a pending-modify write with bit 8 clear removes that pending bit; reading the MD clear aliases and NI port error clear
+empties those records; `IIO_IPDR` and `IIO_ICDR` pending bits clear by themselves; a zero in the outbound access mask
+stops programmed I/O. Linux and OpenBSD bring up the same registers but do not run these error paths (see the chips
+Bedrock units). Established for the IRIX side from the routines above.
+
+## Errata and workarounds
+
+- `force_fire_and_forget` (1) with `ignore_conveyor_override` (0) turns every PIO conveyor request into fire and forget.
+- The source keeps widget 0 in fire and forget because the crossbar does not answer link-reset programmed writes; the
+  shipped `hub_set_piomode` passes the caller's mode instead, which the override above turns into the same.
+- The II shutdown-message test and `hub_xp_error_handler` read the miscellaneous error mask with opposite senses.
+- IRIX clears a device in the error mask by writing the old value with that bit cleared; under the header's write-one-to-set
+  that changes nothing. Which the chip does is unknown and would be settled by a Bedrock specification.
+- The string-table gap in [error codes and names](#error-codes-and-names) and the CRB-name table mix-up.
+
+## Board wiring
+
+Not a property of the kernel: the II port is the crosstalk link to the XBridge (the Bedrock's own port number is in
+widget control) and the interrupt lines are inside the chip. The level-to-Cause wiring is in the chips PI unit.
+
+## Behaviour checklist
+
+| Section | Answer |
+|---|---|
+| register map | [Registers these routines touch](#registers-these-routines-touch) |
+| reset values | Unknown: the kernel relies on none here (it clears first); would be settled by a Bedrock specification or a PROM read before first write. The PROM table values are in the QEMU page |
+| bring-up sequence | [Bring-up sequence](#bring-up-sequence) |
+| interrupts | [Interrupts](#interrupts) |
+| DMA and descriptor formats | [Request-buffer entries](#request-buffer-entries) |
+| byte order | [Byte order and widths](#byte-order-and-widths) |
+| error behaviour | [Error codes and names](#error-codes-and-names), [Error pending bits](#error-pending-bits) and the routines above |
+| timing and ordering | [Timing and ordering](#timing-and-ordering) |
+| revision differences | [Revision differences](#revision-differences) |
+| software expectations | [Software expectations](#software-expectations) |
+| errata and driver workarounds | [Errata and workarounds](#errata-and-workarounds) |
+| board wiring | [Board wiring](#board-wiring) |
+
+Not applicable (algorithms, pixel formats and arithmetic): the page covers error and I/O-window handling.
+
+Checklist: complete
+
+## Cold read
+
+Last read at 72e56e5 on 2026-12-28: 31 gaps fixed, 6 hardware-only, 7 model approximations listed below.
+
+Hardware-only: the reset values of the registers above; the meaning of the request status E bits; whether the NI port
+error clear alias clears on read; whether a reset the enable word refuses still latches bit 52; the link status a node
+sees while the far end resets; and whether the device error mask can be cleared by writing zero. One software name is
+also open: partition error kind 10. Model source read: `hw/misc/sgi-bedrock-{pi,io,ni,md,xb,lb}.c` on `sgi-origami` at
+`bd78d032e02e`, with its manual page `bedrock.rst`.
+
+- The II error clear register reads zero and ignores writes, logging the ones IRIX makes at boot.
+- The II request buffers are plain storage, so no error, timeout or spurious bit is ever set and the PIO write-error
+  and widget-disabled paths never run.
+- The PIO read table, request-buffer table and both deallocation registers are plain storage: a pending bit written
+  never clears, so `hubiio_crb_free` would poll forever and `hub_widget_reset` would assert if a guest reached them.
+- The device error mask is write-one-to-set, so IRIX's device shutdown changes nothing.
+- The II raises no error interrupt; its destination register is only stored.
+- PI error pending gets only the memory-uncorrectable bit, and nothing is spooled to the error stack.
+- The NI port error and MD clear aliases are read-to-clear by model policy.
+
