@@ -27,14 +27,14 @@ Done is a role written, graded and cited; Partial is located but not yet explain
 | Table | Rows | To do | Partial | Done | % Done | Copies |
 |---|---:|---:|---:|---:|---:|---:|
 | binaries | 7737 | 7735 | 1 | 1 | 0.0 | - |
-| functions | 199425 | 184138 | 13246 | 2041 | 1.0 | 328262 (3106) |
+| functions | 125425 | 110140 | 13244 | 2041 | 1.6 | 242546 (3106) |
 | mmio | 562 | 0 | 560 | 2 | 0.4 | - |
 | tokens | 0 | 0 | 0 | 0 | 0.0 | - |
 | ioctls | 7 | 0 | 5 | 2 | 28.6 | - |
 | ucode | 0 | 0 | 0 | 0 | 0.0 | - |
 | spec-registers | 0 | 0 | 0 | 0 | 0.0 | - |
 
-Checklist key `868eb6960dd7` (7737 files in scope); cross-workspace check: chips 28e1aa25a66a, crime 30abd3e93db1.
+Checklist key `85d05f36d1de` (7737 files in scope); cross-workspace check: chips 28e1aa25a66a, crime 30abd3e93db1.
 <!-- re-status:end -->
 
 Worked out from the shipped kernels (`unix.IP27`, `unix.IP30`, `unix.IP35` and the boot objects), the public

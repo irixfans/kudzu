@@ -1220,12 +1220,7 @@
         "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/R444_8.z.ub",
         "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/SDTI_DV.pb",
         "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/SDTI_DV.ub",
-        "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/divofw",
-        "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/divofw.2925",
-        "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/divofw.dvc",
-        "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/divofw.dvc.log",
         "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/divolog.sym",
-        "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/lincprom",
         "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/rpc2_in.mcs",
         "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/rpc2_out.mcs",
         "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/rpc_out.mcs",
@@ -1245,8 +1240,6 @@
         "dmediapro-dm2-1.1.3ml/tmp/VERSION",
         "dmediapro-dm2-1.1.3ml/tmp/VERSION.1",
         "dmediapro-dm2-1.1.3ml/usr/bin/mlquery",
-        "dmediapro-dm2-1.1.3ml/usr/cpu/sysgen/IP27boot/xtdigvid.o",
-        "dmediapro-dm2-1.1.3ml/usr/cpu/sysgen/IP30boot/xtdigvid.o",
         "dmediapro-dm2-1.1.3ml/usr/cpu/sysgen/IP35boot/xtdigvid.o",
         "dmediapro-dm2-1.1.3ml/usr/diags/ml_xtdigvid/bin/check_ustmsc",
         "dmediapro-dm2-1.1.3ml/usr/diags/ml_xtdigvid/bin/diff_images",
@@ -1406,7 +1399,7 @@
       ],
       "reason": "video-option-products: DM2 and DIVO video option software, read for the DM2 contract and not part of the base platform. Listed before kernel-other-objects so their platform boot objects leave the in-scope set; their functions are out of scope for now, not excluded.",
       "patterns": [
-        "(?!(?:prom_fhdr|prom_user_init|prommain|rpc_prom_program|vidif_prom_program|vidif_prom_program_in|vip2_apacker_init|vip2_vpacker_init|vip_apacker_init|vip_vpacker_init|xtdigvid_init_board|xtdigvid_init_hub)$).+"
+        ".+"
       ]
     },
     {
@@ -1450,7 +1443,6 @@
         "6.5.30/usr/sbin/dprof",
         "6.5.30/usr/sbin/flashmmsc",
         "6.5.30/usr/sbin/l1cmd",
-        "6.5.30/usr/sbin/l2cmd",
         "6.5.30/usr/sbin/miser_jinfo",
         "6.5.30/usr/sbin/miser_kill",
         "6.5.30/usr/sbin/miser_move",
@@ -1510,6 +1502,94 @@
     },
     {
       "binaries": [
+        "6.5.30/lib/rld",
+        "6.5.30/lib32/rld",
+        "6.5.30/lib64/rld",
+        "6.5.30/lib/libc.so.1",
+        "6.5.30/lib32/libc.so.1",
+        "6.5.30/usr/lib32/mips3/libc.so.1",
+        "6.5.30/usr/lib32/mips4/libc.so.1",
+        "6.5.30/usr/lib64/mips3/libc.so.1",
+        "6.5.30/usr/lib64/mips4/libc.so.1",
+        "6.5.30/usr/lib/libm.so",
+        "6.5.30/usr/lib32/mips3/libm.so",
+        "6.5.30/usr/lib32/mips4/libm.so",
+        "6.5.30/usr/lib64/mips3/libm.so",
+        "6.5.30/usr/lib64/mips4/libm.so",
+        "6.5.30/usr/lib/libpthread.so",
+        "6.5.30/usr/lib32/libpthread.so",
+        "6.5.30/usr/lib64/libpthread.so",
+        "6.5.30/usr/lib/libexc.so",
+        "6.5.30/usr/lib32/libCsup.so",
+        "6.5.30/usr/lib32/libC.so.2",
+        "6.5.30/usr/lib/libX11.so.1",
+        "6.5.30/usr/lib32/libX11.so.1",
+        "6.5.30/usr/lib64/libX11.so.1",
+        "6.5.30/usr/lib/libXi.so",
+        "6.5.30/usr/lib32/libXi.so",
+        "6.5.30/usr/lib64/libXi.so",
+        "6.5.30/usr/lib/libaudio.so.1",
+        "6.5.30/usr/lib32/libaudio.so.1",
+        "6.5.30/usr/lib64/libaudio.so.1",
+        "6.5.30/usr/lib/devicelib/dev_cdrom.so",
+        "6.5.30/lib/libcpr.so",
+        "6.5.30/usr/lib32/libcpr.so",
+        "6.5.30/usr/lib64/libcpr.so",
+        "6.5.30/lib32/libcpuset.so",
+        "6.5.30/usr/lib64/libcpuset.so",
+        "6.5.30/usr/lib32/mips4/libdplace.so",
+        "6.5.30/usr/lib32/mips4/libdprof.so",
+        "6.5.30/usr/lib/libperfex.so",
+        "6.5.30/usr/lib32/libperfex.so",
+        "6.5.30/usr/lib64/libperfex.so",
+        "6.5.22/lib/libc.so.1",
+        "6.5.22/lib/libcpr.so",
+        "6.5.22/lib/rld",
+        "6.5.22/lib32/libc.so.1",
+        "6.5.22/lib32/libcpuset.so",
+        "6.5.22/lib32/rld",
+        "6.5.22/lib64/rld",
+        "6.5.22/usr/lib/devicelib/dev_cdrom.so",
+        "6.5.22/usr/lib/libX11.so.1",
+        "6.5.22/usr/lib/libXi.so",
+        "6.5.22/usr/lib/libaudio.so.1",
+        "6.5.22/usr/lib/libexc.so",
+        "6.5.22/usr/lib/libm.so",
+        "6.5.22/usr/lib/libperfex.so",
+        "6.5.22/usr/lib/libpthread.so",
+        "6.5.22/usr/lib32/libC.so.2",
+        "6.5.22/usr/lib32/libCsup.so",
+        "6.5.22/usr/lib32/libX11.so.1",
+        "6.5.22/usr/lib32/libXi.so",
+        "6.5.22/usr/lib32/libaudio.so.1",
+        "6.5.22/usr/lib32/libcpr.so",
+        "6.5.22/usr/lib32/libperfex.so",
+        "6.5.22/usr/lib32/libpthread.so",
+        "6.5.22/usr/lib32/mips3/libc.so.1",
+        "6.5.22/usr/lib32/mips3/libm.so",
+        "6.5.22/usr/lib32/mips4/libc.so.1",
+        "6.5.22/usr/lib32/mips4/libdplace.so",
+        "6.5.22/usr/lib32/mips4/libdprof.so",
+        "6.5.22/usr/lib32/mips4/libm.so",
+        "6.5.22/usr/lib64/libX11.so.1",
+        "6.5.22/usr/lib64/libXi.so",
+        "6.5.22/usr/lib64/libaudio.so.1",
+        "6.5.22/usr/lib64/libcpr.so",
+        "6.5.22/usr/lib64/libcpuset.so",
+        "6.5.22/usr/lib64/libperfex.so",
+        "6.5.22/usr/lib64/libpthread.so",
+        "6.5.22/usr/lib64/mips3/libc.so.1",
+        "6.5.22/usr/lib64/mips3/libm.so",
+        "6.5.22/usr/lib64/mips4/libc.so.1",
+        "6.5.22/usr/lib64/mips4/libm.so"
+      ],
+      "reason": "userland-libraries: The runtime loader and the shared libraries of the installed 6.5.30 and 6.5.22 systems that the open questions name: the loader in the three ABIs, the C and maths libraries in their MIPS III and MIPS IV builds, the thread, unwinder and C++ support libraries, the X11 and XInput client libraries, the audio library and the libraries of the checkpoint, cpuset, data-placement and counter commands. Listed so the inventory counts them; their functions are out of scope for now, not excluded.",
+      "patterns": [
+        ".+"
+      ]
+    },
+    {
+      "binaries": [
         "6.5.30/usr/gfx/arch/GENERIC/Xsgi",
         "6.5.30/usr/gfx/arch/IP22NG1/Xsgi",
         "6.5.30/usr/bin/perfex",
@@ -1550,6 +1630,53 @@
       "reason": "video-option-products: DM2 and DIVO video option software, read for the DM2 contract and not part of the base platform. Listed before kernel-other-objects so their platform boot objects leave the in-scope set; their functions are out of scope for now, not excluded.",
       "patterns": [
         "(?!(?:divo_start_subsys\\Z)).+"
+      ]
+    },
+    {
+      "binaries": [
+        "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/divofw",
+        "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/divofw.dvc",
+        "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/divofw.dvc.log"
+      ],
+      "reason": "video-option-products: DM2 and DIVO video option software, read for the DM2 contract and not part of the base platform. Listed before kernel-other-objects so their platform boot objects leave the in-scope set; their functions are out of scope for now, not excluded.",
+      "patterns": [
+        "(?!(?:prom_user_init\\Z|rpc_prom_program\\Z|vidif_prom_program\\Z|vidif_prom_program_in\\Z|vip2_apacker_init\\Z|vip2_vpacker_init\\Z|vip_apacker_init\\Z|vip_vpacker_init\\Z)).+"
+      ]
+    },
+    {
+      "binaries": [
+        "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/divofw.2925"
+      ],
+      "reason": "video-option-products: DM2 and DIVO video option software, read for the DM2 contract and not part of the base platform. Listed before kernel-other-objects so their platform boot objects leave the in-scope set; their functions are out of scope for now, not excluded.",
+      "patterns": [
+        "(?!(?:prom_user_init\\Z|rpc_prom_program\\Z|vidif_prom_program\\Z|vip_apacker_init\\Z|vip_vpacker_init\\Z)).+"
+      ]
+    },
+    {
+      "binaries": [
+        "divodvc-2.4-6.5.11m/usr/dmedia/ucode/DIVO/lincprom"
+      ],
+      "reason": "video-option-products: DM2 and DIVO video option software, read for the DM2 contract and not part of the base platform. Listed before kernel-other-objects so their platform boot objects leave the in-scope set; their functions are out of scope for now, not excluded.",
+      "patterns": [
+        "(?!(?:prom_fhdr\\Z|prommain\\Z)).+"
+      ]
+    },
+    {
+      "binaries": [
+        "dmediapro-dm2-1.1.3ml/usr/cpu/sysgen/IP27boot/xtdigvid.o"
+      ],
+      "reason": "video-option-products: DM2 and DIVO video option software, read for the DM2 contract and not part of the base platform. Listed before kernel-other-objects so their platform boot objects leave the in-scope set; their functions are out of scope for now, not excluded.",
+      "patterns": [
+        "(?!(?:xtdigvid_init_hub\\Z)).+"
+      ]
+    },
+    {
+      "binaries": [
+        "dmediapro-dm2-1.1.3ml/usr/cpu/sysgen/IP30boot/xtdigvid.o"
+      ],
+      "reason": "video-option-products: DM2 and DIVO video option software, read for the DM2 contract and not part of the base platform. Listed before kernel-other-objects so their platform boot objects leave the in-scope set; their functions are out of scope for now, not excluded.",
+      "patterns": [
+        "(?!(?:xtdigvid_init_board\\Z)).+"
       ]
     }
   ],
